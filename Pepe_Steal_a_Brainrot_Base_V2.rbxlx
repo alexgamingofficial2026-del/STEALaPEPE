@@ -1,0 +1,1015 @@
+<?xml version="1.0" encoding="utf-8"?>
+<roblox version="4">
+<External>null</External><External>nil</External>
+<Item class="Workspace" referent="RBX0"><Properties><string name="Name">Workspace</string></Properties>
+<Item class="Model" referent="RBX1"><Properties><string name="Name">BASE STEAL A BRAINROT V2 - COMPACTA Y DETALLADA</string></Properties>
+<Item class="Part" referent="P1"><Properties>
+<string name="Name">Plataforma principal</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>0</X><Y>1</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>96</X><Y>2</Y><Z>80</Z></Vector3>
+<BrickColor name="BrickColor"><uint>194</uint></BrickColor>
+<token name="Material">Concrete</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P2"><Properties>
+<string name="Name">Suelo interior</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>0</X><Y>2.1</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>92</X><Y>0.3</Y><Z>76</Z></Vector3>
+<BrickColor name="BrickColor"><uint>100</uint></BrickColor>
+<token name="Material">SmoothPlastic</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P3"><Properties>
+<string name="Name">Borde lateral</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>-47</X><Y>2.8</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>1</X><Y>1.4</Y><Z>78</Z></Vector3>
+<BrickColor name="BrickColor"><uint>26</uint></BrickColor>
+<token name="Material">Concrete</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P4"><Properties>
+<string name="Name">Borde lateral</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>47</X><Y>2.8</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>1</X><Y>1.4</Y><Z>78</Z></Vector3>
+<BrickColor name="BrickColor"><uint>26</uint></BrickColor>
+<token name="Material">Concrete</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P5"><Properties>
+<string name="Name">Borde frontal y trasero</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>0</X><Y>2.8</Y><Z>-39</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>94</X><Y>1.4</Y><Z>1</Z></Vector3>
+<BrickColor name="BrickColor"><uint>26</uint></BrickColor>
+<token name="Material">Concrete</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P6"><Properties>
+<string name="Name">Borde frontal y trasero</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>0</X><Y>2.8</Y><Z>39</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>94</X><Y>1.4</Y><Z>1</Z></Vector3>
+<BrickColor name="BrickColor"><uint>26</uint></BrickColor>
+<token name="Material">Concrete</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P7"><Properties>
+<string name="Name">Pared trasera</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>0</X><Y>12</Y><Z>-38</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>94</X><Y>20</Y><Z>2</Z></Vector3>
+<BrickColor name="BrickColor"><uint>21</uint></BrickColor>
+<token name="Material">Concrete</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P8"><Properties>
+<string name="Name">Pared izquierda</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>-46</X><Y>12</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>2</X><Y>20</Y><Z>76</Z></Vector3>
+<BrickColor name="BrickColor"><uint>21</uint></BrickColor>
+<token name="Material">Concrete</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P9"><Properties>
+<string name="Name">Pared derecha</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>46</X><Y>12</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>2</X><Y>20</Y><Z>76</Z></Vector3>
+<BrickColor name="BrickColor"><uint>21</uint></BrickColor>
+<token name="Material">Concrete</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P10"><Properties>
+<string name="Name">Viga superior trasera</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>0</X><Y>22</Y><Z>-37</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>94</X><Y>2</Y><Z>3</Z></Vector3>
+<BrickColor name="BrickColor"><uint>26</uint></BrickColor>
+<token name="Material">Metal</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P11"><Properties>
+<string name="Name">Viga superior izquierda</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>-45</X><Y>22</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>3</X><Y>2</Y><Z>76</Z></Vector3>
+<BrickColor name="BrickColor"><uint>26</uint></BrickColor>
+<token name="Material">Metal</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P12"><Properties>
+<string name="Name">Viga superior derecha</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>45</X><Y>22</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>3</X><Y>2</Y><Z>76</Z></Vector3>
+<BrickColor name="BrickColor"><uint>26</uint></BrickColor>
+<token name="Material">Metal</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P13"><Properties>
+<string name="Name">Columna estructural</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>-45</X><Y>12</Y><Z>-37</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>3.5</X><Y>20</Y><Z>3.5</Z></Vector3>
+<BrickColor name="BrickColor"><uint>26</uint></BrickColor>
+<token name="Material">Metal</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P14"><Properties>
+<string name="Name">Columna estructural</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>-45</X><Y>12</Y><Z>37</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>3.5</X><Y>20</Y><Z>3.5</Z></Vector3>
+<BrickColor name="BrickColor"><uint>26</uint></BrickColor>
+<token name="Material">Metal</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P15"><Properties>
+<string name="Name">Columna estructural</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>45</X><Y>12</Y><Z>-37</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>3.5</X><Y>20</Y><Z>3.5</Z></Vector3>
+<BrickColor name="BrickColor"><uint>26</uint></BrickColor>
+<token name="Material">Metal</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P16"><Properties>
+<string name="Name">Columna estructural</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>45</X><Y>12</Y><Z>37</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>3.5</X><Y>20</Y><Z>3.5</Z></Vector3>
+<BrickColor name="BrickColor"><uint>26</uint></BrickColor>
+<token name="Material">Metal</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P17"><Properties>
+<string name="Name">Tira neon larga</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>0</X><Y>3.5</Y><Z>-35</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>90</X><Y>0.35</Y><Z>0.45</Z></Vector3>
+<BrickColor name="BrickColor"><uint>1003</uint></BrickColor>
+<token name="Material">Neon</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P18"><Properties>
+<string name="Name">Tira neon larga</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>0</X><Y>3.5</Y><Z>35</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>90</X><Y>0.35</Y><Z>0.45</Z></Vector3>
+<BrickColor name="BrickColor"><uint>1003</uint></BrickColor>
+<token name="Material">Neon</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P19"><Properties>
+<string name="Name">Tira neon lateral</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>-43</X><Y>3.5</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>0.45</X><Y>0.35</Y><Z>70</Z></Vector3>
+<BrickColor name="BrickColor"><uint>1003</uint></BrickColor>
+<token name="Material">Neon</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P20"><Properties>
+<string name="Name">Tira neon lateral</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>43</X><Y>3.5</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>0.45</X><Y>0.35</Y><Z>70</Z></Vector3>
+<BrickColor name="BrickColor"><uint>1003</uint></BrickColor>
+<token name="Material">Neon</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P21"><Properties>
+<string name="Name">Soporte cartel</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>0</X><Y>17</Y><Z>-35.8</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>38</X><Y>8</Y><Z>1</Z></Vector3>
+<BrickColor name="BrickColor"><uint>26</uint></BrickColor>
+<token name="Material">Metal</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P22"><Properties>
+<string name="Name">Cartel luminoso</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>0</X><Y>17</Y><Z>-35.1</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>36</X><Y>6.5</Y><Z>0.35</Z></Vector3>
+<BrickColor name="BrickColor"><uint>1003</uint></BrickColor>
+<token name="Material">Neon</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P23"><Properties>
+<string name="Name">Marco de slot 1</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>-34</X><Y>2.65</Y><Z>-17</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>15.5</X><Y>0.6</Y><Z>17</Z></Vector3>
+<BrickColor name="BrickColor"><uint>26</uint></BrickColor>
+<token name="Material">Metal</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P24"><Properties>
+<string name="Name">Plataforma iluminada 1</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>-34</X><Y>3.05</Y><Z>-17</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>14.4</X><Y>0.25</Y><Z>15.8</Z></Vector3>
+<BrickColor name="BrickColor"><uint>1001</uint></BrickColor>
+<token name="Material">Neon</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P25"><Properties>
+<string name="Name">Pedestal 1</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>-34</X><Y>3.85</Y><Z>-17</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>11.5</X><Y>1.3</Y><Z>12.5</Z></Vector3>
+<BrickColor name="BrickColor"><uint>194</uint></BrickColor>
+<token name="Material">Concrete</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P26"><Properties>
+<string name="Name">Frente pedestal 1</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>-34</X><Y>4.35</Y><Z>-10.5</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>12</X><Y>1.2</Y><Z>0.6</Z></Vector3>
+<BrickColor name="BrickColor"><uint>26</uint></BrickColor>
+<token name="Material">Metal</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P27"><Properties>
+<string name="Name">Panel indicador 1</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>-34</X><Y>6.8</Y><Z>-23.7</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>10</X><Y>3.8</Y><Z>0.5</Z></Vector3>
+<BrickColor name="BrickColor"><uint>1003</uint></BrickColor>
+<token name="Material">Neon</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P28"><Properties>
+<string name="Name">Marco de slot 2</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>-17</X><Y>2.65</Y><Z>-17</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>15.5</X><Y>0.6</Y><Z>17</Z></Vector3>
+<BrickColor name="BrickColor"><uint>26</uint></BrickColor>
+<token name="Material">Metal</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P29"><Properties>
+<string name="Name">Plataforma iluminada 2</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>-17</X><Y>3.05</Y><Z>-17</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>14.4</X><Y>0.25</Y><Z>15.8</Z></Vector3>
+<BrickColor name="BrickColor"><uint>1001</uint></BrickColor>
+<token name="Material">Neon</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P30"><Properties>
+<string name="Name">Pedestal 2</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>-17</X><Y>3.85</Y><Z>-17</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>11.5</X><Y>1.3</Y><Z>12.5</Z></Vector3>
+<BrickColor name="BrickColor"><uint>194</uint></BrickColor>
+<token name="Material">Concrete</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P31"><Properties>
+<string name="Name">Frente pedestal 2</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>-17</X><Y>4.35</Y><Z>-10.5</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>12</X><Y>1.2</Y><Z>0.6</Z></Vector3>
+<BrickColor name="BrickColor"><uint>26</uint></BrickColor>
+<token name="Material">Metal</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P32"><Properties>
+<string name="Name">Panel indicador 2</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>-17</X><Y>6.8</Y><Z>-23.7</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>10</X><Y>3.8</Y><Z>0.5</Z></Vector3>
+<BrickColor name="BrickColor"><uint>1003</uint></BrickColor>
+<token name="Material">Neon</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P33"><Properties>
+<string name="Name">Marco de slot 3</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>0</X><Y>2.65</Y><Z>-17</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>15.5</X><Y>0.6</Y><Z>17</Z></Vector3>
+<BrickColor name="BrickColor"><uint>26</uint></BrickColor>
+<token name="Material">Metal</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P34"><Properties>
+<string name="Name">Plataforma iluminada 3</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>0</X><Y>3.05</Y><Z>-17</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>14.4</X><Y>0.25</Y><Z>15.8</Z></Vector3>
+<BrickColor name="BrickColor"><uint>1001</uint></BrickColor>
+<token name="Material">Neon</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P35"><Properties>
+<string name="Name">Pedestal 3</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>0</X><Y>3.85</Y><Z>-17</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>11.5</X><Y>1.3</Y><Z>12.5</Z></Vector3>
+<BrickColor name="BrickColor"><uint>194</uint></BrickColor>
+<token name="Material">Concrete</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P36"><Properties>
+<string name="Name">Frente pedestal 3</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>0</X><Y>4.35</Y><Z>-10.5</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>12</X><Y>1.2</Y><Z>0.6</Z></Vector3>
+<BrickColor name="BrickColor"><uint>26</uint></BrickColor>
+<token name="Material">Metal</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P37"><Properties>
+<string name="Name">Panel indicador 3</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>0</X><Y>6.8</Y><Z>-23.7</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>10</X><Y>3.8</Y><Z>0.5</Z></Vector3>
+<BrickColor name="BrickColor"><uint>1003</uint></BrickColor>
+<token name="Material">Neon</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P38"><Properties>
+<string name="Name">Marco de slot 4</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>17</X><Y>2.65</Y><Z>-17</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>15.5</X><Y>0.6</Y><Z>17</Z></Vector3>
+<BrickColor name="BrickColor"><uint>26</uint></BrickColor>
+<token name="Material">Metal</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P39"><Properties>
+<string name="Name">Plataforma iluminada 4</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>17</X><Y>3.05</Y><Z>-17</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>14.4</X><Y>0.25</Y><Z>15.8</Z></Vector3>
+<BrickColor name="BrickColor"><uint>1001</uint></BrickColor>
+<token name="Material">Neon</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P40"><Properties>
+<string name="Name">Pedestal 4</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>17</X><Y>3.85</Y><Z>-17</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>11.5</X><Y>1.3</Y><Z>12.5</Z></Vector3>
+<BrickColor name="BrickColor"><uint>194</uint></BrickColor>
+<token name="Material">Concrete</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P41"><Properties>
+<string name="Name">Frente pedestal 4</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>17</X><Y>4.35</Y><Z>-10.5</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>12</X><Y>1.2</Y><Z>0.6</Z></Vector3>
+<BrickColor name="BrickColor"><uint>26</uint></BrickColor>
+<token name="Material">Metal</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P42"><Properties>
+<string name="Name">Panel indicador 4</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>17</X><Y>6.8</Y><Z>-23.7</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>10</X><Y>3.8</Y><Z>0.5</Z></Vector3>
+<BrickColor name="BrickColor"><uint>1003</uint></BrickColor>
+<token name="Material">Neon</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P43"><Properties>
+<string name="Name">Marco de slot 5</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>34</X><Y>2.65</Y><Z>-17</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>15.5</X><Y>0.6</Y><Z>17</Z></Vector3>
+<BrickColor name="BrickColor"><uint>26</uint></BrickColor>
+<token name="Material">Metal</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P44"><Properties>
+<string name="Name">Plataforma iluminada 5</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>34</X><Y>3.05</Y><Z>-17</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>14.4</X><Y>0.25</Y><Z>15.8</Z></Vector3>
+<BrickColor name="BrickColor"><uint>1001</uint></BrickColor>
+<token name="Material">Neon</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P45"><Properties>
+<string name="Name">Pedestal 5</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>34</X><Y>3.85</Y><Z>-17</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>11.5</X><Y>1.3</Y><Z>12.5</Z></Vector3>
+<BrickColor name="BrickColor"><uint>194</uint></BrickColor>
+<token name="Material">Concrete</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P46"><Properties>
+<string name="Name">Frente pedestal 5</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>34</X><Y>4.35</Y><Z>-10.5</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>12</X><Y>1.2</Y><Z>0.6</Z></Vector3>
+<BrickColor name="BrickColor"><uint>26</uint></BrickColor>
+<token name="Material">Metal</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P47"><Properties>
+<string name="Name">Panel indicador 5</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>34</X><Y>6.8</Y><Z>-23.7</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>10</X><Y>3.8</Y><Z>0.5</Z></Vector3>
+<BrickColor name="BrickColor"><uint>1003</uint></BrickColor>
+<token name="Material">Neon</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P48"><Properties>
+<string name="Name">Marco de slot 6</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>-34</X><Y>2.65</Y><Z>4</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>15.5</X><Y>0.6</Y><Z>17</Z></Vector3>
+<BrickColor name="BrickColor"><uint>26</uint></BrickColor>
+<token name="Material">Metal</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P49"><Properties>
+<string name="Name">Plataforma iluminada 6</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>-34</X><Y>3.05</Y><Z>4</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>14.4</X><Y>0.25</Y><Z>15.8</Z></Vector3>
+<BrickColor name="BrickColor"><uint>1001</uint></BrickColor>
+<token name="Material">Neon</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P50"><Properties>
+<string name="Name">Pedestal 6</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>-34</X><Y>3.85</Y><Z>4</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>11.5</X><Y>1.3</Y><Z>12.5</Z></Vector3>
+<BrickColor name="BrickColor"><uint>194</uint></BrickColor>
+<token name="Material">Concrete</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P51"><Properties>
+<string name="Name">Frente pedestal 6</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>-34</X><Y>4.35</Y><Z>10.5</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>12</X><Y>1.2</Y><Z>0.6</Z></Vector3>
+<BrickColor name="BrickColor"><uint>26</uint></BrickColor>
+<token name="Material">Metal</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P52"><Properties>
+<string name="Name">Panel indicador 6</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>-34</X><Y>6.8</Y><Z>-2.7</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>10</X><Y>3.8</Y><Z>0.5</Z></Vector3>
+<BrickColor name="BrickColor"><uint>1003</uint></BrickColor>
+<token name="Material">Neon</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P53"><Properties>
+<string name="Name">Marco de slot 7</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>-17</X><Y>2.65</Y><Z>4</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>15.5</X><Y>0.6</Y><Z>17</Z></Vector3>
+<BrickColor name="BrickColor"><uint>26</uint></BrickColor>
+<token name="Material">Metal</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P54"><Properties>
+<string name="Name">Plataforma iluminada 7</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>-17</X><Y>3.05</Y><Z>4</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>14.4</X><Y>0.25</Y><Z>15.8</Z></Vector3>
+<BrickColor name="BrickColor"><uint>1001</uint></BrickColor>
+<token name="Material">Neon</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P55"><Properties>
+<string name="Name">Pedestal 7</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>-17</X><Y>3.85</Y><Z>4</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>11.5</X><Y>1.3</Y><Z>12.5</Z></Vector3>
+<BrickColor name="BrickColor"><uint>194</uint></BrickColor>
+<token name="Material">Concrete</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P56"><Properties>
+<string name="Name">Frente pedestal 7</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>-17</X><Y>4.35</Y><Z>10.5</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>12</X><Y>1.2</Y><Z>0.6</Z></Vector3>
+<BrickColor name="BrickColor"><uint>26</uint></BrickColor>
+<token name="Material">Metal</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P57"><Properties>
+<string name="Name">Panel indicador 7</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>-17</X><Y>6.8</Y><Z>-2.7</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>10</X><Y>3.8</Y><Z>0.5</Z></Vector3>
+<BrickColor name="BrickColor"><uint>1003</uint></BrickColor>
+<token name="Material">Neon</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P58"><Properties>
+<string name="Name">Marco de slot 8</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>0</X><Y>2.65</Y><Z>4</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>15.5</X><Y>0.6</Y><Z>17</Z></Vector3>
+<BrickColor name="BrickColor"><uint>26</uint></BrickColor>
+<token name="Material">Metal</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P59"><Properties>
+<string name="Name">Plataforma iluminada 8</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>0</X><Y>3.05</Y><Z>4</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>14.4</X><Y>0.25</Y><Z>15.8</Z></Vector3>
+<BrickColor name="BrickColor"><uint>1001</uint></BrickColor>
+<token name="Material">Neon</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P60"><Properties>
+<string name="Name">Pedestal 8</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>0</X><Y>3.85</Y><Z>4</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>11.5</X><Y>1.3</Y><Z>12.5</Z></Vector3>
+<BrickColor name="BrickColor"><uint>194</uint></BrickColor>
+<token name="Material">Concrete</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P61"><Properties>
+<string name="Name">Frente pedestal 8</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>0</X><Y>4.35</Y><Z>10.5</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>12</X><Y>1.2</Y><Z>0.6</Z></Vector3>
+<BrickColor name="BrickColor"><uint>26</uint></BrickColor>
+<token name="Material">Metal</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P62"><Properties>
+<string name="Name">Panel indicador 8</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>0</X><Y>6.8</Y><Z>-2.7</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>10</X><Y>3.8</Y><Z>0.5</Z></Vector3>
+<BrickColor name="BrickColor"><uint>1003</uint></BrickColor>
+<token name="Material">Neon</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P63"><Properties>
+<string name="Name">Marco de slot 9</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>17</X><Y>2.65</Y><Z>4</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>15.5</X><Y>0.6</Y><Z>17</Z></Vector3>
+<BrickColor name="BrickColor"><uint>26</uint></BrickColor>
+<token name="Material">Metal</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P64"><Properties>
+<string name="Name">Plataforma iluminada 9</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>17</X><Y>3.05</Y><Z>4</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>14.4</X><Y>0.25</Y><Z>15.8</Z></Vector3>
+<BrickColor name="BrickColor"><uint>1001</uint></BrickColor>
+<token name="Material">Neon</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P65"><Properties>
+<string name="Name">Pedestal 9</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>17</X><Y>3.85</Y><Z>4</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>11.5</X><Y>1.3</Y><Z>12.5</Z></Vector3>
+<BrickColor name="BrickColor"><uint>194</uint></BrickColor>
+<token name="Material">Concrete</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P66"><Properties>
+<string name="Name">Frente pedestal 9</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>17</X><Y>4.35</Y><Z>10.5</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>12</X><Y>1.2</Y><Z>0.6</Z></Vector3>
+<BrickColor name="BrickColor"><uint>26</uint></BrickColor>
+<token name="Material">Metal</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P67"><Properties>
+<string name="Name">Panel indicador 9</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>17</X><Y>6.8</Y><Z>-2.7</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>10</X><Y>3.8</Y><Z>0.5</Z></Vector3>
+<BrickColor name="BrickColor"><uint>1003</uint></BrickColor>
+<token name="Material">Neon</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P68"><Properties>
+<string name="Name">Marco de slot 10</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>34</X><Y>2.65</Y><Z>4</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>15.5</X><Y>0.6</Y><Z>17</Z></Vector3>
+<BrickColor name="BrickColor"><uint>26</uint></BrickColor>
+<token name="Material">Metal</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P69"><Properties>
+<string name="Name">Plataforma iluminada 10</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>34</X><Y>3.05</Y><Z>4</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>14.4</X><Y>0.25</Y><Z>15.8</Z></Vector3>
+<BrickColor name="BrickColor"><uint>1001</uint></BrickColor>
+<token name="Material">Neon</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P70"><Properties>
+<string name="Name">Pedestal 10</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>34</X><Y>3.85</Y><Z>4</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>11.5</X><Y>1.3</Y><Z>12.5</Z></Vector3>
+<BrickColor name="BrickColor"><uint>194</uint></BrickColor>
+<token name="Material">Concrete</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P71"><Properties>
+<string name="Name">Frente pedestal 10</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>34</X><Y>4.35</Y><Z>10.5</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>12</X><Y>1.2</Y><Z>0.6</Z></Vector3>
+<BrickColor name="BrickColor"><uint>26</uint></BrickColor>
+<token name="Material">Metal</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P72"><Properties>
+<string name="Name">Panel indicador 10</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>34</X><Y>6.8</Y><Z>-2.7</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>10</X><Y>3.8</Y><Z>0.5</Z></Vector3>
+<BrickColor name="BrickColor"><uint>1003</uint></BrickColor>
+<token name="Material">Neon</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P73"><Properties>
+<string name="Name">Pasillo central</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>0</X><Y>2.35</Y><Z>-6.5</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>88</X><Y>0.2</Y><Z>4</Z></Vector3>
+<BrickColor name="BrickColor"><uint>194</uint></BrickColor>
+<token name="Material">Concrete</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P74"><Properties>
+<string name="Name">Linea central pasillo</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>0</X><Y>2.5</Y><Z>-6.5</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>86</X><Y>0.12</Y><Z>0.25</Z></Vector3>
+<BrickColor name="BrickColor"><uint>1003</uint></BrickColor>
+<token name="Material">Neon</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P75"><Properties>
+<string name="Name">Cinta transportadora estructura</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>0</X><Y>3.0</Y><Z>25</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>84</X><Y>1</Y><Z>9</Z></Vector3>
+<BrickColor name="BrickColor"><uint>26</uint></BrickColor>
+<token name="Material">Metal</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P76"><Properties>
+<string name="Name">Superficie cinta</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>0</X><Y>3.58</Y><Z>25</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>82</X><Y>0.18</Y><Z>8</Z></Vector3>
+<BrickColor name="BrickColor"><uint>1001</uint></BrickColor>
+<token name="Material">Neon</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P77"><Properties>
+<string name="Name">Segmento cinta</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>-39</X><Y>3.7</Y><Z>25</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>0.45</X><Y>0.08</Y><Z>7.3</Z></Vector3>
+<BrickColor name="BrickColor"><uint>1003</uint></BrickColor>
+<token name="Material">Neon</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P78"><Properties>
+<string name="Name">Segmento cinta</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>-35</X><Y>3.7</Y><Z>25</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>0.45</X><Y>0.08</Y><Z>7.3</Z></Vector3>
+<BrickColor name="BrickColor"><uint>1003</uint></BrickColor>
+<token name="Material">Neon</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P79"><Properties>
+<string name="Name">Segmento cinta</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>-31</X><Y>3.7</Y><Z>25</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>0.45</X><Y>0.08</Y><Z>7.3</Z></Vector3>
+<BrickColor name="BrickColor"><uint>1003</uint></BrickColor>
+<token name="Material">Neon</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P80"><Properties>
+<string name="Name">Segmento cinta</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>-27</X><Y>3.7</Y><Z>25</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>0.45</X><Y>0.08</Y><Z>7.3</Z></Vector3>
+<BrickColor name="BrickColor"><uint>1003</uint></BrickColor>
+<token name="Material">Neon</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P81"><Properties>
+<string name="Name">Segmento cinta</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>-23</X><Y>3.7</Y><Z>25</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>0.45</X><Y>0.08</Y><Z>7.3</Z></Vector3>
+<BrickColor name="BrickColor"><uint>1003</uint></BrickColor>
+<token name="Material">Neon</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P82"><Properties>
+<string name="Name">Segmento cinta</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>-19</X><Y>3.7</Y><Z>25</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>0.45</X><Y>0.08</Y><Z>7.3</Z></Vector3>
+<BrickColor name="BrickColor"><uint>1003</uint></BrickColor>
+<token name="Material">Neon</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P83"><Properties>
+<string name="Name">Segmento cinta</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>-15</X><Y>3.7</Y><Z>25</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>0.45</X><Y>0.08</Y><Z>7.3</Z></Vector3>
+<BrickColor name="BrickColor"><uint>1003</uint></BrickColor>
+<token name="Material">Neon</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P84"><Properties>
+<string name="Name">Segmento cinta</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>-11</X><Y>3.7</Y><Z>25</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>0.45</X><Y>0.08</Y><Z>7.3</Z></Vector3>
+<BrickColor name="BrickColor"><uint>1003</uint></BrickColor>
+<token name="Material">Neon</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P85"><Properties>
+<string name="Name">Segmento cinta</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>-7</X><Y>3.7</Y><Z>25</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>0.45</X><Y>0.08</Y><Z>7.3</Z></Vector3>
+<BrickColor name="BrickColor"><uint>1003</uint></BrickColor>
+<token name="Material">Neon</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P86"><Properties>
+<string name="Name">Segmento cinta</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>-3</X><Y>3.7</Y><Z>25</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>0.45</X><Y>0.08</Y><Z>7.3</Z></Vector3>
+<BrickColor name="BrickColor"><uint>1003</uint></BrickColor>
+<token name="Material">Neon</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P87"><Properties>
+<string name="Name">Segmento cinta</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>1</X><Y>3.7</Y><Z>25</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>0.45</X><Y>0.08</Y><Z>7.3</Z></Vector3>
+<BrickColor name="BrickColor"><uint>1003</uint></BrickColor>
+<token name="Material">Neon</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P88"><Properties>
+<string name="Name">Segmento cinta</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>5</X><Y>3.7</Y><Z>25</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>0.45</X><Y>0.08</Y><Z>7.3</Z></Vector3>
+<BrickColor name="BrickColor"><uint>1003</uint></BrickColor>
+<token name="Material">Neon</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P89"><Properties>
+<string name="Name">Segmento cinta</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>9</X><Y>3.7</Y><Z>25</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>0.45</X><Y>0.08</Y><Z>7.3</Z></Vector3>
+<BrickColor name="BrickColor"><uint>1003</uint></BrickColor>
+<token name="Material">Neon</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P90"><Properties>
+<string name="Name">Segmento cinta</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>13</X><Y>3.7</Y><Z>25</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>0.45</X><Y>0.08</Y><Z>7.3</Z></Vector3>
+<BrickColor name="BrickColor"><uint>1003</uint></BrickColor>
+<token name="Material">Neon</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P91"><Properties>
+<string name="Name">Segmento cinta</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>17</X><Y>3.7</Y><Z>25</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>0.45</X><Y>0.08</Y><Z>7.3</Z></Vector3>
+<BrickColor name="BrickColor"><uint>1003</uint></BrickColor>
+<token name="Material">Neon</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P92"><Properties>
+<string name="Name">Segmento cinta</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>21</X><Y>3.7</Y><Z>25</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>0.45</X><Y>0.08</Y><Z>7.3</Z></Vector3>
+<BrickColor name="BrickColor"><uint>1003</uint></BrickColor>
+<token name="Material">Neon</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P93"><Properties>
+<string name="Name">Segmento cinta</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>25</X><Y>3.7</Y><Z>25</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>0.45</X><Y>0.08</Y><Z>7.3</Z></Vector3>
+<BrickColor name="BrickColor"><uint>1003</uint></BrickColor>
+<token name="Material">Neon</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P94"><Properties>
+<string name="Name">Segmento cinta</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>29</X><Y>3.7</Y><Z>25</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>0.45</X><Y>0.08</Y><Z>7.3</Z></Vector3>
+<BrickColor name="BrickColor"><uint>1003</uint></BrickColor>
+<token name="Material">Neon</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P95"><Properties>
+<string name="Name">Segmento cinta</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>33</X><Y>3.7</Y><Z>25</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>0.45</X><Y>0.08</Y><Z>7.3</Z></Vector3>
+<BrickColor name="BrickColor"><uint>1003</uint></BrickColor>
+<token name="Material">Neon</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P96"><Properties>
+<string name="Name">Segmento cinta</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>37</X><Y>3.7</Y><Z>25</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>0.45</X><Y>0.08</Y><Z>7.3</Z></Vector3>
+<BrickColor name="BrickColor"><uint>1003</uint></BrickColor>
+<token name="Material">Neon</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P97"><Properties>
+<string name="Name">Recolector base</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>0</X><Y>5.1</Y><Z>31</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>13</X><Y>4</Y><Z>4.5</Z></Vector3>
+<BrickColor name="BrickColor"><uint>26</uint></BrickColor>
+<token name="Material">Metal</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P98"><Properties>
+<string name="Name">Pantalla recolector</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>0</X><Y>5.2</Y><Z>28.65</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>11</X><Y>2.7</Y><Z>0.3</Z></Vector3>
+<BrickColor name="BrickColor"><uint>1003</uint></BrickColor>
+<token name="Material">Neon</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P99"><Properties>
+<string name="Name">Techo recolector</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>0</X><Y>7.2</Y><Z>31</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>14</X><Y>0.5</Y><Z>5.5</Z></Vector3>
+<BrickColor name="BrickColor"><uint>1001</uint></BrickColor>
+<token name="Material">Neon</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P100"><Properties>
+<string name="Name">Plataforma mejoras</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>-32</X><Y>2.8</Y><Z>25</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>18</X><Y>0.7</Y><Z>13</Z></Vector3>
+<BrickColor name="BrickColor"><uint>26</uint></BrickColor>
+<token name="Material">Metal</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P101"><Properties>
+<string name="Name">Suelo mejoras neon</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>-32</X><Y>3.2</Y><Z>25</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>16.5</X><Y>0.2</Y><Z>11</Z></Vector3>
+<BrickColor name="BrickColor"><uint>1003</uint></BrickColor>
+<token name="Material">Neon</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P102"><Properties>
+<string name="Name">Terminal mejoras</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>-32</X><Y>5.2</Y><Z>25</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>6</X><Y>4</Y><Z>4.5</Z></Vector3>
+<BrickColor name="BrickColor"><uint>194</uint></BrickColor>
+<token name="Material">Concrete</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P103"><Properties>
+<string name="Name">Pantalla terminal</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>-32</X><Y>5.4</Y><Z>22.6</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>5</X><Y>2.8</Y><Z>0.3</Z></Vector3>
+<BrickColor name="BrickColor"><uint>1001</uint></BrickColor>
+<token name="Material">Neon</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P104"><Properties>
+<string name="Name">Pilar barrera</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>-16</X><Y>6</Y><Z>37</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>2.5</X><Y>7</Y><Z>2.5</Z></Vector3>
+<BrickColor name="BrickColor"><uint>26</uint></BrickColor>
+<token name="Material">Metal</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P105"><Properties>
+<string name="Name">Pilar barrera</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>16</X><Y>6</Y><Z>37</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>2.5</X><Y>7</Y><Z>2.5</Z></Vector3>
+<BrickColor name="BrickColor"><uint>26</uint></BrickColor>
+<token name="Material">Metal</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P106"><Properties>
+<string name="Name">Barra de acceso</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>0</X><Y>5.5</Y><Z>37</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>30</X><Y>1.4</Y><Z>1.8</Z></Vector3>
+<BrickColor name="BrickColor"><uint>1003</uint></BrickColor>
+<token name="Material">Neon</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P107"><Properties>
+<string name="Name">Carcasa luz</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>-32</X><Y>21</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>6</X><Y>0.8</Y><Z>2.5</Z></Vector3>
+<BrickColor name="BrickColor"><uint>26</uint></BrickColor>
+<token name="Material">Metal</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P108"><Properties>
+<string name="Name">Panel luz</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>-32</X><Y>20.45</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>5</X><Y>0.2</Y><Z>1.8</Z></Vector3>
+<BrickColor name="BrickColor"><uint>1001</uint></BrickColor>
+<token name="Material">Neon</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P109"><Properties>
+<string name="Name">Carcasa luz</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>-11</X><Y>21</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>6</X><Y>0.8</Y><Z>2.5</Z></Vector3>
+<BrickColor name="BrickColor"><uint>26</uint></BrickColor>
+<token name="Material">Metal</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P110"><Properties>
+<string name="Name">Panel luz</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>-11</X><Y>20.45</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>5</X><Y>0.2</Y><Z>1.8</Z></Vector3>
+<BrickColor name="BrickColor"><uint>1001</uint></BrickColor>
+<token name="Material">Neon</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P111"><Properties>
+<string name="Name">Carcasa luz</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>11</X><Y>21</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>6</X><Y>0.8</Y><Z>2.5</Z></Vector3>
+<BrickColor name="BrickColor"><uint>26</uint></BrickColor>
+<token name="Material">Metal</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P112"><Properties>
+<string name="Name">Panel luz</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>11</X><Y>20.45</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>5</X><Y>0.2</Y><Z>1.8</Z></Vector3>
+<BrickColor name="BrickColor"><uint>1001</uint></BrickColor>
+<token name="Material">Neon</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P113"><Properties>
+<string name="Name">Carcasa luz</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>32</X><Y>21</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>6</X><Y>0.8</Y><Z>2.5</Z></Vector3>
+<BrickColor name="BrickColor"><uint>26</uint></BrickColor>
+<token name="Material">Metal</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P114"><Properties>
+<string name="Name">Panel luz</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>32</X><Y>20.45</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>5</X><Y>0.2</Y><Z>1.8</Z></Vector3>
+<BrickColor name="BrickColor"><uint>1001</uint></BrickColor>
+<token name="Material">Neon</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P115"><Properties>
+<string name="Name">Panel decorativo trasero</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>-36</X><Y>11</Y><Z>-36.8</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>8</X><Y>9</Y><Z>0.25</Z></Vector3>
+<BrickColor name="BrickColor"><uint>1001</uint></BrickColor>
+<token name="Material">Neon</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P116"><Properties>
+<string name="Name">Panel decorativo trasero</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>-24</X><Y>11</Y><Z>-36.8</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>8</X><Y>9</Y><Z>0.25</Z></Vector3>
+<BrickColor name="BrickColor"><uint>1001</uint></BrickColor>
+<token name="Material">Neon</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P117"><Properties>
+<string name="Name">Panel decorativo trasero</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>-12</X><Y>11</Y><Z>-36.8</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>8</X><Y>9</Y><Z>0.25</Z></Vector3>
+<BrickColor name="BrickColor"><uint>1001</uint></BrickColor>
+<token name="Material">Neon</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P118"><Properties>
+<string name="Name">Panel decorativo trasero</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>0</X><Y>11</Y><Z>-36.8</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>8</X><Y>9</Y><Z>0.25</Z></Vector3>
+<BrickColor name="BrickColor"><uint>1001</uint></BrickColor>
+<token name="Material">Neon</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P119"><Properties>
+<string name="Name">Panel decorativo trasero</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>12</X><Y>11</Y><Z>-36.8</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>8</X><Y>9</Y><Z>0.25</Z></Vector3>
+<BrickColor name="BrickColor"><uint>1001</uint></BrickColor>
+<token name="Material">Neon</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P120"><Properties>
+<string name="Name">Panel decorativo trasero</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>24</X><Y>11</Y><Z>-36.8</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>8</X><Y>9</Y><Z>0.25</Z></Vector3>
+<BrickColor name="BrickColor"><uint>1001</uint></BrickColor>
+<token name="Material">Neon</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P121"><Properties>
+<string name="Name">Panel decorativo trasero</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>36</X><Y>11</Y><Z>-36.8</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>8</X><Y>9</Y><Z>0.25</Z></Vector3>
+<BrickColor name="BrickColor"><uint>1001</uint></BrickColor>
+<token name="Material">Neon</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P122"><Properties>
+<string name="Name">Jardinera</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>-39</X><Y>3.5</Y><Z>15</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>7</X><Y>1.4</Y><Z>4</Z></Vector3>
+<BrickColor name="BrickColor"><uint>26</uint></BrickColor>
+<token name="Material">Concrete</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P123"><Properties>
+<string name="Name">Seto rectangular</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>-39</X><Y>5</Y><Z>15</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>5.8</X><Y>1.8</Y><Z>3</Z></Vector3>
+<BrickColor name="BrickColor"><uint>1001</uint></BrickColor>
+<token name="Material">Grass</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P124"><Properties>
+<string name="Name">Jardinera</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>39</X><Y>3.5</Y><Z>15</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>7</X><Y>1.4</Y><Z>4</Z></Vector3>
+<BrickColor name="BrickColor"><uint>26</uint></BrickColor>
+<token name="Material">Concrete</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P125"><Properties>
+<string name="Name">Seto rectangular</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>39</X><Y>5</Y><Z>15</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>5.8</X><Y>1.8</Y><Z>3</Z></Vector3>
+<BrickColor name="BrickColor"><uint>1001</uint></BrickColor>
+<token name="Material">Grass</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item><Item class="Part" referent="P126"><Properties>
+<string name="Name">Plataforma spawn</string>
+<bool name="Anchored">true</bool><bool name="CanCollide">true</bool>
+<CoordinateFrame name="CFrame"><X>0</X><Y>2.45</Y><Z>34</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<Vector3 name="Size"><X>12</X><Y>0.3</Y><Z>5</Z></Vector3>
+<BrickColor name="BrickColor"><uint>1001</uint></BrickColor>
+<token name="Material">Neon</token><token name="Shape">Block</token>
+<float name="Transparency">0</float><float name="Reflectance">0</float>
+</Properties></Item>
+</Item></Item></roblox>
