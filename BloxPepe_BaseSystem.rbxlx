@@ -1,0 +1,662 @@
+<?xml version="1.0" encoding="utf-8"?>
+<roblox version="4">
+  <Item class="DataModel" referent="RBX0">
+    <Properties>
+      <string name="Name">BloxPepeBaseSystem</string>
+    </Properties>
+    <Item class="Workspace" referent="RBX1">
+      <Properties>
+        <string name="Name">Workspace</string>
+        <bool name="FilteringEnabled">true</bool>
+      </Properties>
+    </Item>
+    <Item class="ServerStorage" referent="RBX2">
+      <Properties>
+        <string name="Name">ServerStorage</string>
+      </Properties>
+    </Item>
+    <Item class="ServerScriptService" referent="RBX3">
+      <Properties>
+        <string name="Name">ServerScriptService</string>
+      </Properties>
+      <Item class="Script" referent="RBX4">
+        <Properties>
+          <string name="Name">BloxPepeBaseSystem</string>
+          <bool name="Disabled">false</bool>
+          <ProtectedString name="Source"><![CDATA[-- BLOX PEPE - COMPLETE BASE SYSTEM
+-- Place: ServerScriptService > BloxPepeBaseSystem
+-- Self-contained: creates the six bases, NPC templates, shop lane and UI.
+-- Currency and owned NPCs are session-only (no DataStore configured).
+
+local Players = game:GetService("Players")
+local ServerStorage = game:GetService("ServerStorage")
+local Workspace = game:GetService("Workspace")
+local PhysicsService = game:GetService("PhysicsService")
+local TweenService = game:GetService("TweenService")
+local PathfindingService = game:GetService("PathfindingService")
+local RunService = game:GetService("RunService")
+
+local CONFIG = {
+    SpawnInterval = 10,
+    MaxWorldNPCs = 7,
+    LockSeconds = 30,
+    StartingCash = 500,
+    SlotCount = 8,
+    BaseSpacing = 115,
+}
+
+local rng = Random.new()
+local basesFolder = Instance.new("Folder")
+basesFolder.Name = "BloxPepeBases"
+basesFolder.Parent = Workspace
+
+local worldNPCFolder = Instance.new("Folder")
+worldNPCFolder.Name = "BloxPepeWorldNPCs"
+worldNPCFolder.Parent = Workspace
+
+local templatesFolder = ServerStorage:FindFirstChild("Personajes")
+if not templatesFolder then
+    templatesFolder = Instance.new("Folder")
+    templatesFolder.Name = "Personajes"
+    templatesFolder.Parent = ServerStorage
+end
+
+local baseList = {}
+local playerBase = {}
+local ownedNPCs = {}
+local worldNPCs = {}
+local slotOwners = {}
+local lockedUntil = {}
+local baseByPlayer = {}
+local baseDoor = {}
+
+local function makePart(parent, name, size, cframe, color, material)
+    local p = Instance.new("Part")
+    p.Name = name
+    p.Size = size
+    p.CFrame = cframe
+    p.Anchored = true
+    p.TopSurface = Enum.SurfaceType.Smooth
+    p.BottomSurface = Enum.SurfaceType.Smooth
+    p.Color = color
+    p.Material = material or Enum.Material.SmoothPlastic
+    p.Parent = parent
+    return p
+end
+
+local function makeBillboard(part, title, text, color, width, height)
+    local gui = Instance.new("BillboardGui")
+    gui.Name = "Display"
+    gui.Size = UDim2.fromOffset(width or 260, height or 90)
+    gui.StudsOffset = Vector3.new(0, 3.5, 0)
+    gui.AlwaysOnTop = true
+    gui.MaxDistance = 150
+    gui.Parent = part
+
+    local frame = Instance.new("Frame")
+    frame.Size = UDim2.fromScale(1, 1)
+    frame.BackgroundColor3 = Color3.fromRGB(18, 25, 34)
+    frame.BackgroundTransparency = 0.12
+    frame.BorderSizePixel = 0
+    frame.Parent = gui
+    local corner = Instance.new("UICorner")
+    corner.CornerRadius = UDim.new(0, 12)
+    corner.Parent = frame
+    local stroke = Instance.new("UIStroke")
+    stroke.Color = color or Color3.fromRGB(80, 220, 135)
+    stroke.Thickness = 2
+    stroke.Parent = frame
+
+    local top = Instance.new("TextLabel")
+    top.Name = "Title"
+    top.BackgroundTransparency = 1
+    top.Size = UDim2.new(1, -12, 0.42, 0)
+    top.Position = UDim2.fromOffset(6, 3)
+    top.Font = Enum.Font.GothamBlack
+    top.Text = title
+    top.TextColor3 = color or Color3.new(1,1,1)
+    top.TextScaled = true
+    top.Parent = frame
+
+    local bottom = Instance.new("TextLabel")
+    bottom.Name = "Text"
+    bottom.BackgroundTransparency = 1
+    bottom.Size = UDim2.new(1, -12, 0.48, 0)
+    bottom.Position = UDim2.new(0, 6, 0.46, 0)
+    bottom.Font = Enum.Font.GothamBold
+    bottom.Text = text
+    bottom.TextColor3 = Color3.fromRGB(245,245,245)
+    bottom.TextScaled = true
+    bottom.Parent = frame
+    return gui
+end
+
+local function setBillboardText(part, text)
+    local gui = part:FindFirstChild("Display")
+    if gui and gui:FindFirstChild("Frame") then
+        local label = gui.Frame:FindFirstChild("Text")
+        if label then label.Text = text end
+    end
+end
+
+local function createTemplate(name, price, cashRate, bodyColor, accent)
+    if templatesFolder:FindFirstChild(name) then return end
+    local model = Instance.new("Model")
+    model.Name = name
+    model:SetAttribute("Price", price)
+    model:SetAttribute("CashPerSecond", cashRate)
+
+    local root = Instance.new("Part")
+    root.Name = "HumanoidRootPart"
+    root.Size = Vector3.new(2, 2, 1)
+    root.Transparency = 1
+    root.CanCollide = false
+    root.Anchored = false
+    root.Position = Vector3.new(0, 5, 0)
+    root.Parent = model
+
+    local torso = Instance.new("Part")
+    torso.Name = "Torso"
+    torso.Size = Vector3.new(2, 2, 1)
+    torso.Color = bodyColor
+    torso.Material = Enum.Material.Neon
+    torso.CanCollide = true
+    torso.Anchored = false
+    torso.Position = root.Position
+    torso.Parent = model
+
+    local head = Instance.new("Part")
+    head.Name = "Head"
+    head.Shape = Enum.PartType.Ball
+    head.Size = Vector3.new(1.35, 1.35, 1.35)
+    head.Color = accent
+    head.Material = Enum.Material.Neon
+    head.CanCollide = false
+    head.Anchored = false
+    head.Position = root.Position + Vector3.new(0, 1.65, 0)
+    head.Parent = model
+
+    local weld1 = Instance.new("WeldConstraint")
+    weld1.Part0 = root
+    weld1.Part1 = torso
+    weld1.Parent = root
+    local weld2 = Instance.new("WeldConstraint")
+    weld2.Part0 = root
+    weld2.Part1 = head
+    weld2.Parent = root
+
+    local humanoid = Instance.new("Humanoid")
+    humanoid.Name = "Humanoid"
+    humanoid.WalkSpeed = 11
+    humanoid.MaxHealth = 100
+    humanoid.Health = 100
+    humanoid.Parent = model
+
+    model.PrimaryPart = root
+    model.Parent = templatesFolder
+end
+
+-- Starter NPC templates. Replace these models with your own NPCs at any time.
+createTemplate("Pepe Comun", 100, 5, Color3.fromRGB(70, 190, 110), Color3.fromRGB(255, 220, 70))
+createTemplate("Pepe Dorado", 500, 25, Color3.fromRGB(220, 170, 45), Color3.fromRGB(255, 245, 150))
+createTemplate("Pepe Neon", 1500, 90, Color3.fromRGB(65, 160, 255), Color3.fromRGB(180, 90, 255))
+createTemplate("Pepe Diamante", 5000, 300, Color3.fromRGB(70, 230, 230), Color3.fromRGB(230, 255, 255))
+
+-- Each player gets a private collision group, so only that base's owner
+-- can pass its locked door.
+local function registerGroup(groupName)
+    pcall(function() PhysicsService:RegisterCollisionGroup(groupName) end)
+end
+
+local function setCharacterGroup(character, group)
+    for _, obj in ipairs(character:GetDescendants()) do
+        if obj:IsA("BasePart") then obj.CollisionGroup = group end
+    end
+    character.DescendantAdded:Connect(function(obj)
+        if obj:IsA("BasePart") then obj.CollisionGroup = group end
+    end)
+end
+
+local function configurePlayerCollision(player, base)
+    local playerGroup = "BP_P" .. tostring(player.UserId)
+    registerGroup(playerGroup)
+    for _, candidate in ipairs(baseList) do
+        local doorGroup = candidate:GetAttribute("DoorCollisionGroup")
+        if doorGroup then
+            pcall(function()
+                PhysicsService:CollisionGroupSetCollidable(playerGroup, doorGroup, candidate == base)
+            end)
+        end
+    end
+    return playerGroup
+end
+
+local function makeBase(name, side, index)
+    local x = (index - 2) * CONFIG.BaseSpacing
+    local z = side == "DERECHAS" and 75 or -75
+    local model = Instance.new("Model")
+    model.Name = name
+    model:SetAttribute("Side", side)
+    model.Parent = basesFolder
+
+    local center = CFrame.new(x, 0, z)
+    local floor = makePart(model, "Floor", Vector3.new(90, 2, 76), center, Color3.fromRGB(38, 48, 59), Enum.Material.Slate)
+    floor.Position = Vector3.new(x, -1, z)
+
+    local trim = makePart(model, "Trim", Vector3.new(90, 0.5, 76), CFrame.new(x, 0.25, z), Color3.fromRGB(65, 166, 100), Enum.Material.Neon)
+    trim.CanCollide = false
+
+    local spawn = makePart(model, "PlayerSpawn", Vector3.new(7, 1, 7), CFrame.new(x, 1, z + 28), Color3.fromRGB(70, 170, 110), Enum.Material.Neon)
+    spawn.Transparency = 0.2
+    spawn.CanCollide = false
+
+    local sign = makePart(model, "Cartel", Vector3.new(13, 7, 1), CFrame.new(x, 7, z + 36), Color3.fromRGB(18, 25, 34), Enum.Material.Metal)
+    makeBillboard(sign, name, "BASE LIBRE", Color3.fromRGB(80, 220, 135), 270, 95)
+
+    local door = makePart(model, "LockDoor", Vector3.new(18, 12, 1.5), CFrame.new(x, 5, z + 17), Color3.fromRGB(255, 80, 80), Enum.Material.ForceField)
+    door.Transparency = 1
+    door.CanCollide = false
+    local doorGroup = "BP_D" .. tostring(#baseList + 1)
+    pcall(function() PhysicsService:RegisterCollisionGroup(doorGroup) end)
+    door.CollisionGroup = doorGroup
+    model:SetAttribute("DoorCollisionGroup", doorGroup)
+    baseDoor[model] = door
+
+    local lockPad = makePart(model, "LockBase", Vector3.new(8, 1, 8), CFrame.new(x - 30, 0.5, z + 27), Color3.fromRGB(190, 65, 65), Enum.Material.Neon)
+    makeBillboard(lockPad, "LOCK BASE", "DESBLOQUEADA", Color3.fromRGB(255, 120, 120), 210, 70)
+    local lockPrompt = Instance.new("ProximityPrompt")
+    lockPrompt.ActionText = "Bloquear / Desbloquear"
+    lockPrompt.ObjectText = "LOCK BASE"
+    lockPrompt.HoldDuration = 0.5
+    lockPrompt.MaxActivationDistance = 12
+    lockPrompt.RequiresLineOfSight = false
+    lockPrompt.Parent = lockPad
+
+    local slotsFolder = Instance.new("Folder")
+    slotsFolder.Name = "Slots"
+    slotsFolder.Parent = model
+    for slot = 1, CONFIG.SlotCount do
+        local col = (slot - 1) % 4
+        local row = math.floor((slot - 1) / 4)
+        local slotPart = makePart(
+            slotsFolder,
+            "Slot" .. slot,
+            Vector3.new(12, 0.6, 12),
+            CFrame.new(x - 27 + col * 18, 0.4, z - 19 + row * 22),
+            Color3.fromRGB(55, 75, 88),
+            Enum.Material.Metal
+        )
+        slotPart:SetAttribute("Occupied", false)
+        makeBillboard(slotPart, "SLOT " .. slot, "VACÍO", Color3.fromRGB(170, 200, 210), 150, 55)
+    end
+
+    local cashSign = makePart(model, "CashDisplay", Vector3.new(10, 4, 1), CFrame.new(x + 30, 4, z + 26), Color3.fromRGB(20, 90, 55), Enum.Material.Neon)
+    makeBillboard(cashSign, "CASH", "$0", Color3.fromRGB(90, 255, 150), 180, 65)
+
+    lockPrompt.Triggered:Connect(function(player)
+        if playerBase[player] ~= model then return end
+        local now = os.clock()
+        local untilTime = lockedUntil[model] or 0
+        if untilTime > now then
+            lockedUntil[model] = 0
+            door.CanCollide = false
+            door.Transparency = 1
+            setBillboardText(lockPad, "DESBLOQUEADA")
+            lockPad.Color = Color3.fromRGB(65, 166, 100)
+        else
+            lockedUntil[model] = now + CONFIG.LockSeconds
+            door.CanCollide = true
+            door.Transparency = 0.45
+            setBillboardText(lockPad, "BLOQUEADA 30s")
+            lockPad.Color = Color3.fromRGB(190, 65, 65)
+            task.delay(CONFIG.LockSeconds, function()
+                if model.Parent and (lockedUntil[model] or 0) <= os.clock() then
+                    door.CanCollide = false
+                    door.Transparency = 1
+                    setBillboardText(lockPad, "DESBLOQUEADA")
+                    lockPad.Color = Color3.fromRGB(65, 166, 100)
+                end
+            end)
+        end
+    end)
+
+    table.insert(baseList, model)
+    return model
+end
+
+for i = 1, 3 do makeBase("BASE" .. i, "DERECHAS", i) end
+for i = 1, 3 do makeBase("BASE" .. i, "IZQUIERDAS", i) end
+
+-- Central NPC arrival platform and illuminated path.
+local spawnPad = Instance.new("Part")
+spawnPad.Name = "ItemSpawn"
+spawnPad.Size = Vector3.new(22, 1, 22)
+spawnPad.Position = Vector3.new(0, 1, 0)
+spawnPad.Anchored = true
+spawnPad.Material = Enum.Material.Neon
+spawnPad.Color = Color3.fromRGB(65, 166, 100)
+spawnPad.Parent = Workspace
+makeBillboard(spawnPad, "BLOX PEPE", "PERSONAJES EN VENTA", Color3.fromRGB(100, 255, 160), 300, 90)
+
+local function cashValue(player)
+    local stats = player:FindFirstChild("leaderstats")
+    return stats and stats:FindFirstChild("CASH")
+end
+
+local function assignBase(player)
+    local available = {}
+    for _, base in ipairs(baseList) do
+        if not baseOwners[base] then table.insert(available, base) end
+    end
+    if #available == 0 then return end
+    local chosen = available[rng:NextInteger(1, #available)]
+    baseOwners[chosen] = player
+    playerBase[player] = chosen
+    baseByPlayer[player] = chosen
+    player:SetAttribute("BloxPepePlayerCollisionGroup", configurePlayerCollision(player, chosen))
+    local sign = chosen:FindFirstChild("Cartel")
+    if sign then setBillboardText(sign, player.DisplayName) end
+    local gui = sign and sign:FindFirstChild("Display")
+    if gui and gui:FindFirstChild("Frame") then
+        gui.Frame.Title.Text = "PROPIEDAD DE"
+    end
+    return chosen
+end
+
+local function freeBase(player)
+    local base = playerBase[player]
+    if not base then return end
+    baseOwners[base] = nil
+    playerBase[player] = nil
+    baseByPlayer[player] = nil
+    lockedUntil[base] = 0
+    local door = baseDoor[base]
+    if door then door.CanCollide = false door.Transparency = 1 end
+    local sign = base:FindFirstChild("Cartel")
+    if sign then
+        local gui = sign:FindFirstChild("Display")
+        if gui and gui:FindFirstChild("Frame") then
+            gui.Frame.Title.Text = base.Name
+            gui.Frame.Text.Text = "BASE LIBRE"
+        end
+    end
+    for _, slot in ipairs(base.Slots:GetChildren()) do
+        slot:SetAttribute("Occupied", false)
+        setBillboardText(slot, "VACÍO")
+    end
+    if ownedNPCs[player] then
+        for _, npc in ipairs(ownedNPCs[player]) do
+            if npc and npc.Parent then npc:Destroy() end
+        end
+    end
+    ownedNPCs[player] = nil
+end
+
+local function teleportToBase(player, character)
+    local base = playerBase[player] or assignBase(player)
+    if not base then return end
+    local spawn = base:FindFirstChild("PlayerSpawn")
+    local root = character:WaitForChild("HumanoidRootPart", 10)
+    if root and spawn then
+        character:PivotTo(spawn.CFrame + Vector3.new(0, 4, 0))
+    end
+    local group = player:GetAttribute("BloxPepePlayerCollisionGroup") or "Default"
+    setCharacterGroup(character, group)
+end
+
+Players.PlayerAdded:Connect(function(player)
+    local stats = Instance.new("Folder")
+    stats.Name = "leaderstats"
+    stats.Parent = player
+    local cash = Instance.new("IntValue")
+    cash.Name = "CASH"
+    cash.Value = CONFIG.StartingCash
+    cash.Parent = stats
+
+    ownedNPCs[player] = {}
+    assignBase(player)
+    player.CharacterAdded:Connect(function(character)
+        teleportToBase(player, character)
+    end)
+    if player.Character then teleportToBase(player, player.Character) end
+end)
+
+Players.PlayerRemoving:Connect(function(player)
+    freeBase(player)
+end)
+
+for _, player in ipairs(Players:GetPlayers()) do
+    if not player:FindFirstChild("leaderstats") then
+        local stats = Instance.new("Folder")
+        stats.Name = "leaderstats"
+        stats.Parent = player
+        local cash = Instance.new("IntValue")
+        cash.Name = "CASH"
+        cash.Value = CONFIG.StartingCash
+        cash.Parent = stats
+    end
+    ownedNPCs[player] = {}
+    assignBase(player)
+    if player.Character then teleportToBase(player, player.Character) end
+end
+
+local function freeSlot(base)
+    if not base then return nil end
+    for _, slot in ipairs(base.Slots:GetChildren()) do
+        if not slot:GetAttribute("Occupied") then return slot end
+    end
+    return nil
+end
+
+local function addNPCDisplay(npc, title, subtitle)
+    local root = npc:FindFirstChild("HumanoidRootPart")
+    if not root then return end
+    makeBillboard(root, title, subtitle, Color3.fromRGB(255, 220, 90), 230, 75)
+end
+
+local function walkTo(npc, destination)
+    local humanoid = npc:FindFirstChildOfClass("Humanoid")
+    local root = npc:FindFirstChild("HumanoidRootPart")
+    if not humanoid or not root then return false end
+
+    local path
+    local ok = pcall(function()
+        path = PathfindingService:CreatePath({
+            AgentRadius = 2,
+            AgentHeight = 5,
+            AgentCanJump = true,
+            WaypointSpacing = 4,
+        })
+        path:ComputeAsync(root.Position, destination)
+    end)
+
+    if ok and path and path.Status == Enum.PathStatus.Success then
+        for _, waypoint in ipairs(path:GetWaypoints()) do
+            if not npc.Parent then return false end
+            if waypoint.Action == Enum.PathWaypointAction.Jump then humanoid.Jump = true end
+            humanoid:MoveTo(waypoint.Position)
+            local reached = humanoid.MoveToFinished:Wait()
+            if not reached then break end
+        end
+    end
+
+    if (root.Position - destination).Magnitude > 5 then
+        humanoid:MoveTo(destination)
+        local reached = humanoid.MoveToFinished:Wait()
+        return reached
+    end
+    return true
+end
+
+local function placeOwnedNPC(player, npc, slot, base, cashRate)
+    if not npc.Parent or not slot.Parent then return end
+    local root = npc:FindFirstChild("HumanoidRootPart")
+    local humanoid = npc:FindFirstChildOfClass("Humanoid")
+    if not root or not humanoid then return end
+
+    local reached = walkTo(npc, slot.Position + Vector3.new(0, 3, 0))
+    if not npc.Parent then return end
+    npc:PivotTo(slot.CFrame + Vector3.new(0, 3, 0))
+    humanoid.WalkSpeed = 0
+    humanoid.AutoRotate = false
+    for _, part in ipairs(npc:GetDescendants()) do
+        if part:IsA("BasePart") then
+            part.Anchored = true
+            part.CanCollide = false
+        end
+    end
+    slot:SetAttribute("Occupied", true)
+    setBillboardText(slot, npc.Name)
+    addNPCDisplay(npc, npc.Name, "+" .. tostring(cashRate) .. " CASH / SEC")
+
+    local cashSign = base:FindFirstChild("CashDisplay")
+    local total = 0
+    task.spawn(function()
+        while npc.Parent and player.Parent and playerBase[player] == base do
+            task.wait(1)
+            local cash = cashValue(player)
+            if cash then
+                cash.Value += cashRate
+                total += cashRate
+                if cashSign and cashSign:FindFirstChild("Display") then
+                    local frame = cashSign.Display:FindFirstChild("Frame")
+                    if frame and frame:FindFirstChild("Text") then
+                        frame.Text.Text = "$" .. tostring(total) .. " GENERADO"
+                    end
+                end
+            end
+        end
+    end)
+end
+
+local function spawnNPC()
+    local templates = templatesFolder:GetChildren()
+    if #templates == 0 then return end
+    local current = #worldNPCFolder:GetChildren()
+    if current >= CONFIG.MaxWorldNPCs then return end
+
+    local template = templates[rng:NextInteger(1, #templates)]
+    local npc = template:Clone()
+    npc.Name = template.Name
+    npc.Parent = worldNPCFolder
+    local root = npc:FindFirstChild("HumanoidRootPart")
+    local humanoid = npc:FindFirstChildOfClass("Humanoid")
+    if not root or not humanoid then npc:Destroy() return end
+
+    local price = npc:GetAttribute("Price") or DEFAULT_PRICE
+    local rate = npc:GetAttribute("CashPerSecond") or DEFAULT_CASH
+    npc:PivotTo(spawnPad.CFrame + Vector3.new(0, 1, 0))
+    root.Anchored = true
+    humanoid.WalkSpeed = 0
+    local rise = TweenService:Create(
+        root,
+        TweenInfo.new(1.15, Enum.EasingStyle.Back, Enum.EasingDirection.Out),
+        {CFrame = root.CFrame + Vector3.new(0, 4, 0)}
+    )
+    rise:Play()
+    rise.Completed:Wait()
+    if not npc.Parent then return end
+    root.Anchored = false
+    addNPCDisplay(npc, npc.Name, "$" .. price .. " | +" .. rate .. "/s")
+
+    -- Cinematic appearance: rise, glow pulse and particle burst.
+    local highlight = Instance.new("Highlight")
+    highlight.FillColor = Color3.fromRGB(80, 255, 160)
+    highlight.OutlineColor = Color3.fromRGB(255, 225, 100)
+    highlight.FillTransparency = 0.2
+    highlight.Parent = npc
+    local particles = Instance.new("ParticleEmitter")
+    particles.Name = "SpawnSparkles"
+    particles.Texture = "rbxasset://textures/particles/sparkles_main.dds"
+    particles.Rate = 35
+    particles.Lifetime = NumberRange.new(0.5, 1.2)
+    particles.Speed = NumberRange.new(3, 8)
+    particles.SpreadAngle = Vector2.new(180, 180)
+    particles.Parent = root
+    task.delay(2, function()
+        if particles.Parent then particles.Enabled = false end
+    end)
+
+    local prompt = Instance.new("ProximityPrompt")
+    prompt.ActionText = "COMPRAR $" .. tostring(price)
+    prompt.ObjectText = npc.Name
+    prompt.HoldDuration = 0.7
+    prompt.MaxActivationDistance = 12
+    prompt.RequiresLineOfSight = false
+    prompt.Parent = root
+
+    local bought = false
+    prompt.Triggered:Connect(function(player)
+        if bought then return end
+        local base = playerBase[player]
+        if not base then return end
+        local slot = freeSlot(base)
+        if not slot then
+            prompt.ActionText = "BASE LLENA"
+            task.delay(2, function()
+                if prompt.Parent then prompt.ActionText = "COMPRAR $" .. tostring(price) end
+            end)
+            return
+        end
+        local cash = cashValue(player)
+        if not cash or cash.Value < price then
+            prompt.ActionText = "CASH INSUFICIENTE"
+            task.delay(2, function()
+                if prompt.Parent then prompt.ActionText = "COMPRAR $" .. tostring(price) end
+            end)
+            return
+        end
+
+        bought = true
+        prompt.Enabled = false
+        cash.Value -= price
+        worldNPCs[npc] = nil
+        if ownedNPCs[player] then table.insert(ownedNPCs[player], npc) end
+        highlight.FillColor = Color3.fromRGB(255, 220, 70)
+        highlight.FillTransparency = 0.05
+        task.spawn(function()
+            placeOwnedNPC(player, npc, slot, base, rate)
+        end)
+    end)
+
+    -- Idle walk-in-place animation is supplied by the Humanoid's natural rig movement.
+    task.delay(90, function()
+        if npc.Parent and not bought then npc:Destroy() end
+    end)
+    worldNPCs[npc] = true
+end
+
+-- Spawn loop
+task.spawn(function()
+    while true do
+        task.wait(CONFIG.SpawnInterval)
+        spawnNPC()
+    end
+end)
+
+-- Refresh player collision group after respawn.
+Players.PlayerAdded:Connect(function(player)
+    player.CharacterAdded:Connect(function(character)
+        task.wait(0.5)
+        local group = player:GetAttribute("BloxPepePlayerCollisionGroup") or "Default"
+    setCharacterGroup(character, group)
+    end)
+end)
+
+print("BLOX PEPE BASE SYSTEM LOADED")
+]]></ProtectedString>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Lighting" referent="RBX5">
+      <Properties>
+        <string name="Name">Lighting</string>
+      </Properties>
+    </Item>
+    <Item class="ReplicatedStorage" referent="RBX6">
+      <Properties>
+        <string name="Name">ReplicatedStorage</string>
+      </Properties>
+    </Item>
+  </Item>
+</roblox>
