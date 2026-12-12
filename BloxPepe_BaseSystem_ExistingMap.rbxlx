@@ -1,0 +1,512 @@
+<?xml version="1.0" encoding="utf-8"?>
+<roblox version="4">
+  <Item class="DataModel" referent="RBX0">
+    <Item class="ServerScriptService" referent="RBX1">
+      <Properties><string name="Name">ServerScriptService</string></Properties>
+      <Item class="Script" referent="RBX2">
+        <Properties>
+          <string name="Name">BloxPepeBaseSystem</string>
+          <bool name="Disabled">false</bool>
+          <ProtectedString name="Source"><![CDATA[-- BLOX PEPE - BASES + NPC SHOP SYSTEM
+-- One Script: ServerScriptService > BloxPepeBaseSystem
+-- Uses existing map objects. Does NOT create or replace bases.
+--
+-- Required:
+-- Workspace:
+--   BASES DERECHAS (Model/Folder) > BASE1, BASE2, BASE3
+--   BASES IZQUIERDAS (Model/Folder) > BASE1, BASE2, BASE3
+--   SPAWN (BasePart), DESPAWN (BasePart)
+-- ServerStorage:
+--   Personajes (Folder) containing NPC Models with Humanoid + HumanoidRootPart
+--
+-- Each base should contain:
+--   LockBase, WallLock, Lasers, Sign, Owner, Center (or any BasePart named Center)
+--   Platform parts named Platform1, Platform2, Platform3... (any numbered Platform)
+--
+-- NPC attributes (optional): Price (number), CashPerSecond (number)
+
+local Players = game:GetService("Players")
+local ServerStorage = game:GetService("ServerStorage")
+local Workspace = game:GetService("Workspace")
+local PhysicsService = game:GetService("PhysicsService")
+local PathfindingService = game:GetService("PathfindingService")
+local TweenService = game:GetService("TweenService")
+local Debris = game:GetService("Debris")
+
+local CONFIG = {
+    CASH_START = 500,
+    SPAWN_INTERVAL = 8,
+    MAX_NPCS_ON_TRACK = 8,
+    DEFAULT_PRICE = 100,
+    DEFAULT_CASH_PER_SECOND = 5,
+    LOCK_SECONDS = 30,
+    PROMPT_DISTANCE = 12,
+}
+
+local rightFolder = Workspace:WaitForChild("BASES DERECHAS")
+local leftFolder = Workspace:WaitForChild("BASES IZQUIERDAS")
+local npcFolder = ServerStorage:WaitForChild("Personajes")
+local spawnPart = Workspace:WaitForChild("SPAWN")
+local despawnPart = Workspace:WaitForChild("DESPAWN")
+
+assert(spawnPart:IsA("BasePart"), "SPAWN debe ser un Part")
+assert(despawnPart:IsA("BasePart"), "DESPAWN debe ser un Part")
+
+local bases = {}
+local ownerOfBase = {}
+local baseOfPlayer = {}
+local ownedModels = {}
+local lockedUntil = {}
+local npcOnTrack = {}
+local rng = Random.new()
+
+local trackFolder = Workspace:FindFirstChild("BloxPepeNPCTrack")
+if not trackFolder then
+    trackFolder = Instance.new("Folder")
+    trackFolder.Name = "BloxPepeNPCTrack"
+    trackFolder.Parent = Workspace
+end
+
+local function findBasePart(root, name)
+    local obj = root:FindFirstChild(name, true)
+    if obj and obj:IsA("BasePart") then return obj end
+    return nil
+end
+
+local function getBasePlatforms(base)
+    local result = {}
+    for _, obj in ipairs(base:GetDescendants()) do
+        if obj:IsA("BasePart") and obj.Name:match("^Platform%d+$") then
+            table.insert(result, obj)
+        end
+    end
+    table.sort(result, function(a, b)
+        return (tonumber(a.Name:match("%d+")) or 0) < (tonumber(b.Name:match("%d+")) or 0)
+    end)
+    return result
+end
+
+local function setSign(base, ownerName)
+    local sign = base:FindFirstChild("Sign", true)
+    if not sign then return end
+    for _, obj in ipairs(sign:GetDescendants()) do
+        if obj:IsA("TextLabel") or obj:IsA("TextButton") then
+            if obj.Name == "SignTextLabel" then
+                obj.Text = ownerName and (ownerName .. "'s BASE") or "BASE LIBRE"
+            elseif obj.Name:lower():find("owner") then
+                obj.Text = ownerName or "SIN DUEÑO"
+            end
+        end
+    end
+end
+
+local function setOwnerValue(base, player)
+    base:SetAttribute("OwnerName", player and player.Name or "")
+    base:SetAttribute("OwnerUserId", player and player.UserId or 0)
+    local owner = base:FindFirstChild("Owner", true)
+    if not owner then return end
+    if owner:IsA("StringValue") then
+        owner.Value = player and player.Name or ""
+    elseif owner:IsA("ObjectValue") then
+        owner.Value = player
+    elseif owner:IsA("IntValue") then
+        owner.Value = player and player.UserId or 0
+    elseif owner:IsA("BoolValue") then
+        owner.Value = player ~= nil
+    end
+end
+
+local function getCash(player)
+    local stats = player:FindFirstChild("leaderstats")
+    if not stats then
+        stats = Instance.new("Folder")
+        stats.Name = "leaderstats"
+        stats.Parent = player
+    end
+    local cash = stats:FindFirstChild("CASH")
+    if not cash then
+        cash = Instance.new("IntValue")
+        cash.Name = "CASH"
+        cash.Value = CONFIG.CASH_START
+        cash.Parent = stats
+    end
+    return cash
+end
+
+local function setBaseBarrier(base, enabled)
+    local targets = {}
+    for _, name in ipairs({"WallLock", "Lasers"}) do
+        local obj = base:FindFirstChild(name, true)
+        if obj then
+            if obj:IsA("BasePart") then table.insert(targets, obj) end
+            for _, d in ipairs(obj:GetDescendants()) do
+                if d:IsA("BasePart") then table.insert(targets, d) end
+            end
+        end
+    end
+    for _, part in ipairs(targets) do
+        part.CanCollide = enabled
+        part.Transparency = enabled and math.min(part.Transparency, 0.25) or 1
+    end
+end
+
+-- Collision groups let the owner pass their own locked barrier while other players cannot.
+local function safeRegisterGroup(name)
+    pcall(function() PhysicsService:RegisterCollisionGroup(name) end)
+end
+
+local function setupCollisionGroups()
+    for i, base in ipairs(bases) do
+        local doorGroup = "BP_Door_" .. i
+        safeRegisterGroup(doorGroup)
+        base:SetAttribute("BP_DoorGroup", doorGroup)
+        for j = 1, #bases do
+            local playerGroup = "BP_Player_" .. j
+            safeRegisterGroup(playerGroup)
+            pcall(function()
+                PhysicsService:CollisionGroupSetCollidable(playerGroup, doorGroup, i ~= j)
+            end)
+        end
+    end
+end
+
+local function applyPlayerGroup(player, character)
+    local base = baseOfPlayer[player]
+    if not base then return end
+    local index = table.find(bases, base)
+    if not index then return end
+    local groupName = "BP_Player_" .. index
+    for _, obj in ipairs(character:GetDescendants()) do
+        if obj:IsA("BasePart") then obj.CollisionGroup = groupName end
+    end
+    character.DescendantAdded:Connect(function(obj)
+        if obj:IsA("BasePart") then obj.CollisionGroup = groupName end
+    end)
+end
+
+local function setupBase(base)
+    assert(base:IsA("Model") or base:IsA("Folder"), base:GetFullName() .. " debe ser Model o Folder")
+    local lock = base:FindFirstChild("LockBase", true)
+    if lock and not lock:IsA("BasePart") then
+        lock = lock:FindFirstChildWhichIsA("BasePart", true)
+    end
+    if lock and lock:IsA("BasePart") then
+        local prompt = lock:FindFirstChildOfClass("ProximityPrompt")
+        if not prompt then
+            prompt = Instance.new("ProximityPrompt")
+            prompt.Name = "BaseLockPrompt"
+            prompt.ActionText = "BLOQUEAR BASE"
+            prompt.ObjectText = "LOCK BASE"
+            prompt.HoldDuration = 0.5
+            prompt.MaxActivationDistance = CONFIG.PROMPT_DISTANCE
+            prompt.RequiresLineOfSight = false
+            prompt.Parent = lock
+        end
+        prompt.Triggered:Connect(function(player)
+            if baseOfPlayer[player] ~= base then return end
+            local untilAt = lockedUntil[base] or 0
+            if untilAt > os.clock() then
+                lockedUntil[base] = 0
+                setBaseBarrier(base, false)
+                prompt.ActionText = "BLOQUEAR BASE"
+            else
+                lockedUntil[base] = os.clock() + CONFIG.LOCK_SECONDS
+                setBaseBarrier(base, true)
+                prompt.ActionText = "DESBLOQUEAR BASE"
+                task.delay(CONFIG.LOCK_SECONDS, function()
+                    if base.Parent and (lockedUntil[base] or 0) <= os.clock() then
+                        setBaseBarrier(base, false)
+                        prompt.ActionText = "BLOQUEAR BASE"
+                    end
+                end)
+            end
+        end)
+    end
+end
+
+for _, folder in ipairs({rightFolder, leftFolder}) do
+    for _, baseName in ipairs({"BASE1", "BASE2", "BASE3"}) do
+        local base = folder:WaitForChild(baseName)
+        table.insert(bases, base)
+        setupBase(base)
+        setSign(base, nil)
+        setOwnerValue(base, nil)
+    end
+end
+setupCollisionGroups()
+
+local function assignBase(player)
+    local free = {}
+    for _, base in ipairs(bases) do
+        if not ownerOfBase[base] then table.insert(free, base) end
+    end
+    if #free == 0 then return nil end
+    local base = free[rng:NextInteger(1, #free)]
+    ownerOfBase[base] = player
+    baseOfPlayer[player] = base
+    ownedModels[player] = {}
+    setSign(base, player.DisplayName)
+    setOwnerValue(base, player)
+
+    local center = findBasePart(base, "Center")
+    if center and player.Character then
+        player.Character:PivotTo(center.CFrame + Vector3.new(0, 4, 0))
+    end
+    if player.Character then applyPlayerGroup(player, player.Character) end
+    return base
+end
+
+local function releaseBase(player)
+    local base = baseOfPlayer[player]
+    if not base then return end
+    for _, model in ipairs(ownedModels[player] or {}) do
+        if model and model.Parent then model:Destroy() end
+    end
+    ownedModels[player] = nil
+    ownerOfBase[base] = nil
+    baseOfPlayer[player] = nil
+    lockedUntil[base] = 0
+    setBaseBarrier(base, false)
+    setSign(base, nil)
+    setOwnerValue(base, nil)
+    for _, platform in ipairs(getBasePlatforms(base)) do
+        platform:SetAttribute("Occupied", false)
+    end
+end
+
+local function moveNPC(model, destination, stopIfPurchased)
+    local humanoid = model:FindFirstChildOfClass("Humanoid")
+    local root = model:FindFirstChild("HumanoidRootPart")
+    if not humanoid or not root then return false end
+
+    local path = PathfindingService:CreatePath({
+        AgentRadius = 2,
+        AgentHeight = 5,
+        AgentCanJump = true,
+        WaypointSpacing = 4,
+    })
+    local ok = pcall(function() path:ComputeAsync(root.Position, destination) end)
+    if ok and path.Status == Enum.PathStatus.Success then
+        for _, waypoint in ipairs(path:GetWaypoints()) do
+            if not model.Parent or (stopIfPurchased and model:GetAttribute("Purchased")) then return false end
+            if waypoint.Action == Enum.PathWaypointAction.Jump then humanoid.Jump = true end
+            humanoid:MoveTo(waypoint.Position)
+            local reached = humanoid.MoveToFinished:Wait()
+            if not reached then break end
+        end
+    end
+    if not model.Parent or (stopIfPurchased and model:GetAttribute("Purchased")) then return false end
+    humanoid:MoveTo(destination)
+    return humanoid.MoveToFinished:Wait()
+end
+
+local function addSpawnEffects(model)
+    local root = model:FindFirstChild("HumanoidRootPart")
+    if not root then return end
+    local highlight = Instance.new("Highlight")
+    highlight.FillColor = Color3.fromRGB(70, 255, 150)
+    highlight.OutlineColor = Color3.fromRGB(255, 220, 80)
+    highlight.FillTransparency = 0.25
+    highlight.Parent = model
+
+    local emitter = Instance.new("ParticleEmitter")
+    emitter.Name = "SpawnBurst"
+    emitter.Texture = "rbxasset://textures/particles/sparkles_main.dds"
+    emitter.Rate = 0
+    emitter.Lifetime = NumberRange.new(0.6, 1.1)
+    emitter.Speed = NumberRange.new(5, 10)
+    emitter.SpreadAngle = Vector2.new(180, 180)
+    emitter.Parent = root
+    emitter:Emit(45)
+    local original = model:GetPivot()
+    model:PivotTo(original - Vector3.new(0, 4, 0))
+    local value = Instance.new("CFrameValue")
+    value.Value = model:GetPivot()
+    local connection = value:GetPropertyChangedSignal("Value"):Connect(function()
+        if model.Parent then model:PivotTo(value.Value) end
+    end)
+    local tween = TweenService:Create(value, TweenInfo.new(1.1, Enum.EasingStyle.Back, Enum.EasingDirection.Out), {Value = original})
+    tween:Play()
+    tween.Completed:Connect(function()
+        connection:Disconnect()
+        value:Destroy()
+    end)
+    Debris:AddItem(emitter, 3)
+end
+
+local function chooseFreePlatform(base)
+    for _, platform in ipairs(getBasePlatforms(base)) do
+        if not platform:GetAttribute("Occupied") then
+            platform:SetAttribute("Occupied", true)
+            return platform
+        end
+    end
+    return nil
+end
+
+local function purchaseNPC(player, model, prompt, price, rate)
+    if model:GetAttribute("Purchased") then return end
+    local base = baseOfPlayer[player]
+    if not base then return end
+    local cash = getCash(player)
+    if cash.Value < price then
+        prompt.ActionText = "CASH INSUFICIENTE"
+        task.delay(1.5, function()
+            if prompt.Parent and not model:GetAttribute("Purchased") then
+                prompt.ActionText = "COMPRAR $" .. price
+            end
+        end)
+        return
+    end
+
+    local platform = chooseFreePlatform(base)
+    if not platform then
+        prompt.ActionText = "BASE LLENA"
+        task.delay(1.5, function()
+            if prompt.Parent and not model:GetAttribute("Purchased") then
+                prompt.ActionText = "COMPRAR $" .. price
+            end
+        end)
+        return
+    end
+
+    cash.Value -= price
+    model:SetAttribute("Purchased", true)
+    prompt.Enabled = false
+    local root = model:FindFirstChild("HumanoidRootPart")
+    if root then
+        local highlight = model:FindFirstChildOfClass("Highlight")
+        if highlight then
+            highlight.FillColor = Color3.fromRGB(255, 220, 70)
+            highlight.FillTransparency = 0.1
+        end
+    end
+
+    task.spawn(function()
+        local reached = moveNPC(model, platform.Position + Vector3.new(0, 3, 0), false)
+        if not model.Parent then return end
+        local humanoid = model:FindFirstChildOfClass("Humanoid")
+        model:PivotTo(platform.CFrame + Vector3.new(0, 3, 0))
+        model.Parent = base
+        if humanoid then
+            humanoid:MoveTo(platform.Position)
+            humanoid.WalkSpeed = 0
+            humanoid.AutoRotate = false
+        end
+        for _, part in ipairs(model:GetDescendants()) do
+            if part:IsA("BasePart") then
+                part.Anchored = true
+                part.CanCollide = false
+            end
+        end
+        table.insert(ownedModels[player], model)
+        local rateLabel = model:FindFirstChild("HumanoidRootPart")
+        if rateLabel then
+            local billboard = Instance.new("BillboardGui")
+            billboard.Size = UDim2.fromOffset(180, 45)
+            billboard.StudsOffset = Vector3.new(0, 3, 0)
+            billboard.AlwaysOnTop = true
+            billboard.Parent = rateLabel
+            local label = Instance.new("TextLabel")
+            label.Size = UDim2.fromScale(1, 1)
+            label.BackgroundTransparency = 1
+            label.Font = Enum.Font.GothamBold
+            label.TextScaled = true
+            label.TextColor3 = Color3.fromRGB(100, 255, 150)
+            label.Text = "+" .. rate .. " CASH/s"
+            label.Parent = billboard
+        end
+
+        task.spawn(function()
+            while model.Parent and player.Parent and baseOfPlayer[player] == base do
+                task.wait(1)
+                local currentCash = getCash(player)
+                currentCash.Value += rate
+            end
+        end)
+    end)
+end
+
+local function spawnOneNPC()
+    if #trackFolder:GetChildren() >= CONFIG.MAX_NPCS_ON_TRACK then return end
+    local templates = npcFolder:GetChildren()
+    local valid = {}
+    for _, template in ipairs(templates) do
+        if template:IsA("Model")
+            and template:FindFirstChildOfClass("Humanoid")
+            and template:FindFirstChild("HumanoidRootPart") then
+            table.insert(valid, template)
+        end
+    end
+    if #valid == 0 then return end
+
+    local template = valid[rng:NextInteger(1, #valid)]
+    local model = template:Clone()
+    model.Name = template.Name
+    model:SetAttribute("Purchased", false)
+    model.Parent = trackFolder
+    model:PivotTo(spawnPart.CFrame + Vector3.new(0, 3, 0))
+
+    local humanoid = model:FindFirstChildOfClass("Humanoid")
+    local root = model:FindFirstChild("HumanoidRootPart")
+    local price = model:GetAttribute("Price") or CONFIG.DEFAULT_PRICE
+    local rate = model:GetAttribute("CashPerSecond") or CONFIG.DEFAULT_CASH_PER_SECOND
+    humanoid.WalkSpeed = 10
+    root.Anchored = false
+    addSpawnEffects(model)
+
+    local prompt = Instance.new("ProximityPrompt")
+    prompt.Name = "BuyNPC"
+    prompt.ActionText = "COMPRAR $" .. tostring(price)
+    prompt.ObjectText = model.Name .. " | +" .. tostring(rate) .. " CASH/s"
+    prompt.HoldDuration = 0.6
+    prompt.MaxActivationDistance = CONFIG.PROMPT_DISTANCE
+    prompt.RequiresLineOfSight = false
+    prompt.Parent = root
+
+    prompt.Triggered:Connect(function(player)
+        purchaseNPC(player, model, prompt, price, rate)
+    end)
+
+    task.spawn(function()
+        moveNPC(model, despawnPart.Position, true)
+        if model.Parent and not model:GetAttribute("Purchased") then
+            model:Destroy()
+        end
+    end)
+end
+
+Players.PlayerAdded:Connect(function(player)
+    getCash(player)
+    local base = assignBase(player)
+    player.CharacterAdded:Connect(function(character)
+        task.wait(0.25)
+        if not baseOfPlayer[player] then base = assignBase(player) end
+        local currentBase = baseOfPlayer[player]
+        local center = currentBase and findBasePart(currentBase, "Center")
+        if center then character:PivotTo(center.CFrame + Vector3.new(0, 4, 0)) end
+        applyPlayerGroup(player, character)
+    end)
+end)
+
+Players.PlayerRemoving:Connect(releaseBase)
+
+for _, player in ipairs(Players:GetPlayers()) do
+    getCash(player)
+    assignBase(player)
+end
+
+task.spawn(function()
+    while true do
+        task.wait(CONFIG.SPAWN_INTERVAL)
+        spawnOneNPC()
+    end
+end)
+
+print("Blox Pepe Base + NPC Shop System iniciado correctamente.")
+]]></ProtectedString>
+        </Properties>
+      </Item>
+    </Item>
+  </Item>
+</roblox>
