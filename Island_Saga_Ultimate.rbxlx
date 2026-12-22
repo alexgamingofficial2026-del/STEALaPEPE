@@ -1,0 +1,945 @@
+<?xml version="1.0" encoding="utf-8"?>
+<roblox version="4">
+  <Item class="Workspace" referent="Workspace">
+    <Properties>
+      <string name="Name">Workspace</string>
+    </Properties>
+    <Item class="Part" referent="R1">
+      <Properties>
+        <string name="Name">MainIsland</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <Vector3 name="Position">
+          <X>0</X>
+          <Y>-3</Y>
+          <Z>0</Z>
+        </Vector3>
+        <Vector3 name="Size">
+          <X>190</X>
+          <Y>6</Y>
+          <Z>190</Z>
+        </Vector3>
+        <Color3 name="Color">
+          <R>0.2</R>
+          <G>0.55</G>
+          <B>0.3</B>
+        </Color3>
+        <token name="Material">Grass</token>
+        <token name="TopSurface">Smooth</token>
+        <token name="BottomSurface">Smooth</token>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="R2">
+      <Properties>
+        <string name="Name">BeachRing</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <Vector3 name="Position">
+          <X>0</X>
+          <Y>-2.5</Y>
+          <Z>0</Z>
+        </Vector3>
+        <Vector3 name="Size">
+          <X>202</X>
+          <Y>1</Y>
+          <Z>202</Z>
+        </Vector3>
+        <Color3 name="Color">
+          <R>0.86</R>
+          <G>0.75</G>
+          <B>0.52</B>
+        </Color3>
+        <token name="Material">Sand</token>
+        <token name="TopSurface">Smooth</token>
+        <token name="BottomSurface">Smooth</token>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="R3">
+      <Properties>
+        <string name="Name">CentralPlaza</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <Vector3 name="Position">
+          <X>0</X>
+          <Y>0.2</Y>
+          <Z>0</Z>
+        </Vector3>
+        <Vector3 name="Size">
+          <X>54</X>
+          <Y>1</Y>
+          <Z>54</Z>
+        </Vector3>
+        <Color3 name="Color">
+          <R>0.55</R>
+          <G>0.66</G>
+          <B>0.75</B>
+        </Color3>
+        <token name="Material">Slate</token>
+        <token name="TopSurface">Smooth</token>
+        <token name="BottomSurface">Smooth</token>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="R4">
+      <Properties>
+        <string name="Name">SpawnPlatform</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <Vector3 name="Position">
+          <X>0</X>
+          <Y>1</Y>
+          <Z>0</Z>
+        </Vector3>
+        <Vector3 name="Size">
+          <X>16</X>
+          <Y>1</Y>
+          <Z>16</Z>
+        </Vector3>
+        <Color3 name="Color">
+          <R>0.1</R>
+          <G>0.75</G>
+          <B>1</B>
+        </Color3>
+        <token name="Material">Neon</token>
+        <token name="TopSurface">Smooth</token>
+        <token name="BottomSurface">Smooth</token>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="R5">
+      <Properties>
+        <string name="Name">QuestGuild</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <Vector3 name="Position">
+          <X>-48</X>
+          <Y>8</Y>
+          <Z>-30</Z>
+        </Vector3>
+        <Vector3 name="Size">
+          <X>26</X>
+          <Y>16</Y>
+          <Z>22</Z>
+        </Vector3>
+        <Color3 name="Color">
+          <R>0.85</R>
+          <G>0.7</G>
+          <B>0.45</B>
+        </Color3>
+        <token name="Material">WoodPlanks</token>
+        <token name="TopSurface">Smooth</token>
+        <token name="BottomSurface">Smooth</token>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="R6">
+      <Properties>
+        <string name="Name">FruitBazaar</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <Vector3 name="Position">
+          <X>48</X>
+          <Y>7</Y>
+          <Z>-30</Z>
+        </Vector3>
+        <Vector3 name="Size">
+          <X>24</X>
+          <Y>14</Y>
+          <Z>22</Z>
+        </Vector3>
+        <Color3 name="Color">
+          <R>0.55</R>
+          <G>0.32</G>
+          <B>0.82</B>
+        </Color3>
+        <token name="Material">Brick</token>
+        <token name="TopSurface">Smooth</token>
+        <token name="BottomSurface">Smooth</token>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="R7">
+      <Properties>
+        <string name="Name">Dojo</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <Vector3 name="Position">
+          <X>-48</X>
+          <Y>7</Y>
+          <Z>32</Z>
+        </Vector3>
+        <Vector3 name="Size">
+          <X>24</X>
+          <Y>14</Y>
+          <Z>22</Z>
+        </Vector3>
+        <Color3 name="Color">
+          <R>0.62</R>
+          <G>0.7</G>
+          <B>0.78</B>
+        </Color3>
+        <token name="Material">Concrete</token>
+        <token name="TopSurface">Smooth</token>
+        <token name="BottomSurface">Smooth</token>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="R8">
+      <Properties>
+        <string name="Name">Harbor</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <Vector3 name="Position">
+          <X>48</X>
+          <Y>4</Y>
+          <Z>34</Z>
+        </Vector3>
+        <Vector3 name="Size">
+          <X>30</X>
+          <Y>8</Y>
+          <Z>24</Z>
+        </Vector3>
+        <Color3 name="Color">
+          <R>0.45</R>
+          <G>0.3</G>
+          <B>0.18</B>
+        </Color3>
+        <token name="Material">WoodPlanks</token>
+        <token name="TopSurface">Smooth</token>
+        <token name="BottomSurface">Smooth</token>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="R9">
+      <Properties>
+        <string name="Name">PalmTrunk0</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <Vector3 name="Position">
+          <X>-76</X>
+          <Y>4</Y>
+          <Z>-65</Z>
+        </Vector3>
+        <Vector3 name="Size">
+          <X>3</X>
+          <Y>10</Y>
+          <Z>3</Z>
+        </Vector3>
+        <Color3 name="Color">
+          <R>0.36</R>
+          <G>0.22</G>
+          <B>0.12</B>
+        </Color3>
+        <token name="Material">Wood</token>
+        <token name="TopSurface">Smooth</token>
+        <token name="BottomSurface">Smooth</token>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="R10">
+      <Properties>
+        <string name="Name">PalmCanopy0</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <Vector3 name="Position">
+          <X>-76</X>
+          <Y>12</Y>
+          <Z>-65</Z>
+        </Vector3>
+        <Vector3 name="Size">
+          <X>14</X>
+          <Y>12</Y>
+          <Z>14</Z>
+        </Vector3>
+        <Color3 name="Color">
+          <R>0.12</R>
+          <G>0.45</G>
+          <B>0.2</B>
+        </Color3>
+        <token name="Material">Grass</token>
+        <token name="TopSurface">Smooth</token>
+        <token name="BottomSurface">Smooth</token>
+        <token name="Shape">Ball</token>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="R11">
+      <Properties>
+        <string name="Name">PalmTrunk1</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <Vector3 name="Position">
+          <X>-68</X>
+          <Y>4</Y>
+          <Z>58</Z>
+        </Vector3>
+        <Vector3 name="Size">
+          <X>3</X>
+          <Y>10</Y>
+          <Z>3</Z>
+        </Vector3>
+        <Color3 name="Color">
+          <R>0.36</R>
+          <G>0.22</G>
+          <B>0.12</B>
+        </Color3>
+        <token name="Material">Wood</token>
+        <token name="TopSurface">Smooth</token>
+        <token name="BottomSurface">Smooth</token>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="R12">
+      <Properties>
+        <string name="Name">PalmCanopy1</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <Vector3 name="Position">
+          <X>-68</X>
+          <Y>12</Y>
+          <Z>58</Z>
+        </Vector3>
+        <Vector3 name="Size">
+          <X>14</X>
+          <Y>12</Y>
+          <Z>14</Z>
+        </Vector3>
+        <Color3 name="Color">
+          <R>0.12</R>
+          <G>0.45</G>
+          <B>0.2</B>
+        </Color3>
+        <token name="Material">Grass</token>
+        <token name="TopSurface">Smooth</token>
+        <token name="BottomSurface">Smooth</token>
+        <token name="Shape">Ball</token>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="R13">
+      <Properties>
+        <string name="Name">PalmTrunk2</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <Vector3 name="Position">
+          <X>70</X>
+          <Y>4</Y>
+          <Z>-64</Z>
+        </Vector3>
+        <Vector3 name="Size">
+          <X>3</X>
+          <Y>10</Y>
+          <Z>3</Z>
+        </Vector3>
+        <Color3 name="Color">
+          <R>0.36</R>
+          <G>0.22</G>
+          <B>0.12</B>
+        </Color3>
+        <token name="Material">Wood</token>
+        <token name="TopSurface">Smooth</token>
+        <token name="BottomSurface">Smooth</token>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="R14">
+      <Properties>
+        <string name="Name">PalmCanopy2</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <Vector3 name="Position">
+          <X>70</X>
+          <Y>12</Y>
+          <Z>-64</Z>
+        </Vector3>
+        <Vector3 name="Size">
+          <X>14</X>
+          <Y>12</Y>
+          <Z>14</Z>
+        </Vector3>
+        <Color3 name="Color">
+          <R>0.12</R>
+          <G>0.45</G>
+          <B>0.2</B>
+        </Color3>
+        <token name="Material">Grass</token>
+        <token name="TopSurface">Smooth</token>
+        <token name="BottomSurface">Smooth</token>
+        <token name="Shape">Ball</token>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="R15">
+      <Properties>
+        <string name="Name">PalmTrunk3</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <Vector3 name="Position">
+          <X>76</X>
+          <Y>4</Y>
+          <Z>60</Z>
+        </Vector3>
+        <Vector3 name="Size">
+          <X>3</X>
+          <Y>10</Y>
+          <Z>3</Z>
+        </Vector3>
+        <Color3 name="Color">
+          <R>0.36</R>
+          <G>0.22</G>
+          <B>0.12</B>
+        </Color3>
+        <token name="Material">Wood</token>
+        <token name="TopSurface">Smooth</token>
+        <token name="BottomSurface">Smooth</token>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="R16">
+      <Properties>
+        <string name="Name">PalmCanopy3</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <Vector3 name="Position">
+          <X>76</X>
+          <Y>12</Y>
+          <Z>60</Z>
+        </Vector3>
+        <Vector3 name="Size">
+          <X>14</X>
+          <Y>12</Y>
+          <Z>14</Z>
+        </Vector3>
+        <Color3 name="Color">
+          <R>0.12</R>
+          <G>0.45</G>
+          <B>0.2</B>
+        </Color3>
+        <token name="Material">Grass</token>
+        <token name="TopSurface">Smooth</token>
+        <token name="BottomSurface">Smooth</token>
+        <token name="Shape">Ball</token>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="R17">
+      <Properties>
+        <string name="Name">PalmTrunk4</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <Vector3 name="Position">
+          <X>-80</X>
+          <Y>4</Y>
+          <Z>0</Z>
+        </Vector3>
+        <Vector3 name="Size">
+          <X>3</X>
+          <Y>10</Y>
+          <Z>3</Z>
+        </Vector3>
+        <Color3 name="Color">
+          <R>0.36</R>
+          <G>0.22</G>
+          <B>0.12</B>
+        </Color3>
+        <token name="Material">Wood</token>
+        <token name="TopSurface">Smooth</token>
+        <token name="BottomSurface">Smooth</token>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="R18">
+      <Properties>
+        <string name="Name">PalmCanopy4</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <Vector3 name="Position">
+          <X>-80</X>
+          <Y>12</Y>
+          <Z>0</Z>
+        </Vector3>
+        <Vector3 name="Size">
+          <X>14</X>
+          <Y>12</Y>
+          <Z>14</Z>
+        </Vector3>
+        <Color3 name="Color">
+          <R>0.12</R>
+          <G>0.45</G>
+          <B>0.2</B>
+        </Color3>
+        <token name="Material">Grass</token>
+        <token name="TopSurface">Smooth</token>
+        <token name="BottomSurface">Smooth</token>
+        <token name="Shape">Ball</token>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="R19">
+      <Properties>
+        <string name="Name">PalmTrunk5</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <Vector3 name="Position">
+          <X>82</X>
+          <Y>4</Y>
+          <Z>2</Z>
+        </Vector3>
+        <Vector3 name="Size">
+          <X>3</X>
+          <Y>10</Y>
+          <Z>3</Z>
+        </Vector3>
+        <Color3 name="Color">
+          <R>0.36</R>
+          <G>0.22</G>
+          <B>0.12</B>
+        </Color3>
+        <token name="Material">Wood</token>
+        <token name="TopSurface">Smooth</token>
+        <token name="BottomSurface">Smooth</token>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="R20">
+      <Properties>
+        <string name="Name">PalmCanopy5</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <Vector3 name="Position">
+          <X>82</X>
+          <Y>12</Y>
+          <Z>2</Z>
+        </Vector3>
+        <Vector3 name="Size">
+          <X>14</X>
+          <Y>12</Y>
+          <Z>14</Z>
+        </Vector3>
+        <Color3 name="Color">
+          <R>0.12</R>
+          <G>0.45</G>
+          <B>0.2</B>
+        </Color3>
+        <token name="Material">Grass</token>
+        <token name="TopSurface">Smooth</token>
+        <token name="BottomSurface">Smooth</token>
+        <token name="Shape">Ball</token>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="R21">
+      <Properties>
+        <string name="Name">PalmTrunk6</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <Vector3 name="Position">
+          <X>-5</X>
+          <Y>4</Y>
+          <Z>78</Z>
+        </Vector3>
+        <Vector3 name="Size">
+          <X>3</X>
+          <Y>10</Y>
+          <Z>3</Z>
+        </Vector3>
+        <Color3 name="Color">
+          <R>0.36</R>
+          <G>0.22</G>
+          <B>0.12</B>
+        </Color3>
+        <token name="Material">Wood</token>
+        <token name="TopSurface">Smooth</token>
+        <token name="BottomSurface">Smooth</token>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="R22">
+      <Properties>
+        <string name="Name">PalmCanopy6</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <Vector3 name="Position">
+          <X>-5</X>
+          <Y>12</Y>
+          <Z>78</Z>
+        </Vector3>
+        <Vector3 name="Size">
+          <X>14</X>
+          <Y>12</Y>
+          <Z>14</Z>
+        </Vector3>
+        <Color3 name="Color">
+          <R>0.12</R>
+          <G>0.45</G>
+          <B>0.2</B>
+        </Color3>
+        <token name="Material">Grass</token>
+        <token name="TopSurface">Smooth</token>
+        <token name="BottomSurface">Smooth</token>
+        <token name="Shape">Ball</token>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="R23">
+      <Properties>
+        <string name="Name">PalmTrunk7</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <Vector3 name="Position">
+          <X>8</X>
+          <Y>4</Y>
+          <Z>-78</Z>
+        </Vector3>
+        <Vector3 name="Size">
+          <X>3</X>
+          <Y>10</Y>
+          <Z>3</Z>
+        </Vector3>
+        <Color3 name="Color">
+          <R>0.36</R>
+          <G>0.22</G>
+          <B>0.12</B>
+        </Color3>
+        <token name="Material">Wood</token>
+        <token name="TopSurface">Smooth</token>
+        <token name="BottomSurface">Smooth</token>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="R24">
+      <Properties>
+        <string name="Name">PalmCanopy7</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <Vector3 name="Position">
+          <X>8</X>
+          <Y>12</Y>
+          <Z>-78</Z>
+        </Vector3>
+        <Vector3 name="Size">
+          <X>14</X>
+          <Y>12</Y>
+          <Z>14</Z>
+        </Vector3>
+        <Color3 name="Color">
+          <R>0.12</R>
+          <G>0.45</G>
+          <B>0.2</B>
+        </Color3>
+        <token name="Material">Grass</token>
+        <token name="TopSurface">Smooth</token>
+        <token name="BottomSurface">Smooth</token>
+        <token name="Shape">Ball</token>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="R25">
+      <Properties>
+        <string name="Name">Ocean</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <Vector3 name="Position">
+          <X>0</X>
+          <Y>-9</Y>
+          <Z>0</Z>
+        </Vector3>
+        <Vector3 name="Size">
+          <X>1400</X>
+          <Y>2</Y>
+          <Z>1400</Z>
+        </Vector3>
+        <Color3 name="Color">
+          <R>0.04</R>
+          <G>0.32</G>
+          <B>0.6</B>
+        </Color3>
+        <token name="Material">Water</token>
+        <token name="TopSurface">Smooth</token>
+        <token name="BottomSurface">Smooth</token>
+      </Properties>
+    </Item>
+    <Item class="SpawnLocation" referent="Spawn">
+      <Properties>
+        <string name="Name">PlayerSpawn</string>
+        <bool name="Anchored">true</bool>
+        <bool name="Neutral">true</bool>
+        <float name="Duration">0</float>
+        <Vector3 name="Position">
+          <X>0</X>
+          <Y>2</Y>
+          <Z>0</Z>
+        </Vector3>
+        <Vector3 name="Size">
+          <X>8</X>
+          <Y>1</Y>
+          <Z>8</Z>
+        </Vector3>
+        <Color3 name="Color">
+          <R>0.1</R>
+          <G>0.8</G>
+          <B>1</B>
+        </Color3>
+        <token name="Material">Neon</token>
+      </Properties>
+    </Item>
+  </Item>
+  <Item class="Lighting" referent="Lighting">
+    <Properties>
+      <string name="Name">Lighting</string>
+      <float name="Brightness">2.1</float>
+      <double name="ClockTime">14.2</double>
+      <Color3 name="Ambient">
+        <R>0.42</R>
+        <G>0.48</G>
+        <B>0.6</B>
+      </Color3>
+      <Color3 name="OutdoorAmbient">
+        <R>0.58</R>
+        <G>0.65</G>
+        <B>0.75</B>
+      </Color3>
+    </Properties>
+  </Item>
+  <Item class="ServerScriptService" referent="ServerScripts">
+    <Properties>
+      <string name="Name">ServerScriptService</string>
+    </Properties>
+    <Item class="Script" referent="R26">
+      <Properties>
+        <string name="Name">SagaServer</string>
+        <ProtectedString name="Source">-- ISLAND SAGA: server-authoritative gameplay prototype
+local Players = game:GetService("Players")
+local RS = game:GetService("ReplicatedStorage")
+local Debris = game:GetService("Debris")
+
+local remotes = Instance.new("Folder"); remotes.Name = "SagaRemotes"; remotes.Parent = RS
+local action = Instance.new("RemoteEvent"); action.Name = "Action"; action.Parent = remotes
+local feedback = Instance.new("RemoteEvent"); feedback.Name = "Feedback"; feedback.Parent = remotes
+
+local FRUITS = {
+    Flame={rarity="Rare",color=Color3.fromRGB(255,95,35),skills={"FlameBurst","FireDash"}},
+    Ice={rarity="Rare",color=Color3.fromRGB(90,220,255),skills={"IceNova","FrostBolt"}},
+    Light={rarity="Legendary",color=Color3.fromRGB(255,240,100),skills={"LightBeam","FlashStep"}},
+    Smoke={rarity="Common",color=Color3.fromRGB(180,190,205),skills={"SmokeRing","MistRush"}},
+}
+local function statsFor(p)
+    local ls=p:FindFirstChild("leaderstats")
+    return ls, ls and ls:FindFirstChild("Level"), ls and ls:FindFirstChild("Beli")
+end
+local function xpNeed(level) return 100 + (level-1)*65 end
+local function addXP(p,n)
+    local ls,l,b=statsFor(p); local xp=p:FindFirstChild("XP")
+    if not xp then return end
+    xp.Value += n
+    while xp.Value &gt;= xpNeed(l.Value) do
+        xp.Value -= xpNeed(l.Value); l.Value += 1
+        feedback:FireClient(p,"Toast","LEVEL UP!  Level "..l.Value)
+    end
+end
+local function setup(p)
+    local ls=Instance.new("Folder"); ls.Name="leaderstats"; ls.Parent=p
+    local level=Instance.new("IntValue"); level.Name="Level"; level.Value=1; level.Parent=ls
+    local beli=Instance.new("IntValue"); beli.Name="Beli"; beli.Value=500; beli.Parent=ls
+    local xp=Instance.new("IntValue"); xp.Name="XP"; xp.Value=0; xp.Parent=p
+    local fruit=Instance.new("StringValue"); fruit.Name="EquippedFruit"; fruit.Value="None"; fruit.Parent=p
+    local mastery=Instance.new("IntValue"); mastery.Name="Mastery"; mastery.Value=1; mastery.Parent=p
+    local kills=Instance.new("IntValue"); kills.Name="QuestKills"; kills.Value=0; kills.Parent=p
+    local quest=Instance.new("StringValue"); quest.Name="Quest"; quest.Value=""; quest.Parent=p
+    p:SetAttribute("LastAction",0)
+end
+Players.PlayerAdded:Connect(setup)
+
+local function vfxBall(pos,color,size,life)
+    local part=Instance.new("Part"); part.Shape=Enum.PartType.Ball; part.Anchored=true; part.CanCollide=false
+    part.Material=Enum.Material.Neon; part.Color=color; part.Size=Vector3.new(size,size,size); part.Position=pos; part.Parent=workspace
+    local light=Instance.new("PointLight"); light.Color=color; light.Brightness=2; light.Range=16; light.Parent=part
+    Debris:AddItem(part,life or 0.5)
+end
+local function makeFruit(name,pos)
+    local data=FRUITS[name]
+    local model=Instance.new("Model"); model.Name=name.."Fruit"; model:SetAttribute("FruitName",name); model.Parent=workspace
+    local orb=Instance.new("Part"); orb.Name="FruitBody"; orb.Shape=Enum.PartType.Ball; orb.Size=Vector3.new(3,3,3)
+    orb.Position=pos; orb.Anchored=true; orb.CanCollide=false; orb.Material=Enum.Material.Neon; orb.Color=data.color; orb.Parent=model
+    local stem=Instance.new("Part"); stem.Name="Stem"; stem.Size=Vector3.new(.35,1,.35); stem.Position=pos+Vector3.new(0,1.8,0)
+    stem.Anchored=true; stem.CanCollide=false; stem.Color=Color3.fromRGB(70,150,55); stem.Material=Enum.Material.Grass; stem.Parent=model
+    local prompt=Instance.new("ProximityPrompt"); prompt.ActionText="Eat fruit"; prompt.ObjectText=name.." Fruit"; prompt.HoldDuration=.4; prompt.MaxActivationDistance=12; prompt.Parent=orb
+    prompt.Triggered:Connect(function(player)
+        if player.EquippedFruit.Value ~= "None" then feedback:FireClient(player,"Toast","You already have a fruit equipped!"); return end
+        player.EquippedFruit.Value=name; player.Mastery.Value=1; feedback:FireClient(player,"Toast","You obtained "..name.." Fruit!")
+        model:Destroy()
+    end)
+end
+makeFruit("Flame",Vector3.new(-18,4,18))
+makeFruit("Ice",Vector3.new(20,4,-18))
+makeFruit("Smoke",Vector3.new(58,4,18))
+makeFruit("Light",Vector3.new(-58,4,-18))
+
+local function rollFruit()
+    local roll=math.random(1,100)
+    if roll &lt;= 48 then return "Smoke" elseif roll &lt;= 83 then return "Flame" elseif roll &lt;= 97 then return "Ice" else return "Light" end
+end
+local function getRoot(p) return p.Character and p.Character:FindFirstChild("HumanoidRootPart") end
+local function damageNearby(p,range,damage)
+    local root=getRoot(p); if not root then return end
+    for _,m in ipairs(workspace:GetChildren()) do
+        if m:IsA("Model") and m:GetAttribute("SagaEnemy") then
+            local hum=m:FindFirstChildOfClass("Humanoid"); local r=m:FindFirstChild("HumanoidRootPart")
+            if hum and r and hum.Health&gt;0 and (r.Position-root.Position).Magnitude&lt;=range then
+                hum:TakeDamage(damage)
+                if hum.Health&lt;=0 and not m:GetAttribute("Rewarded") then
+                    m:SetAttribute("Rewarded",true); local _,l,b=statsFor(p); b.Value+=35; addXP(p,45)
+                    if p.Quest.Value=="Bandit Hunt" then p.QuestKills.Value+=1 end
+                end
+            end
+        end
+    end
+end
+local function ability(p,skill)
+    local fruit=p.EquippedFruit.Value; local data=FRUITS[fruit]; if not data or not table.find(data.skills,skill) then return end
+    local root=getRoot(p); if not root then return end
+    local color=data.color; local pos=root.Position
+    if skill=="FlameBurst" or skill=="IceNova" or skill=="SmokeRing" then
+        for i=1,10 do
+            local angle=i*math.pi/5; vfxBall(pos+Vector3.new(math.cos(angle)*7,1,math.sin(angle)*7),color,2.4,.45)
+        end
+        damageNearby(p,17,35)
+    elseif skill=="FrostBolt" or skill=="LightBeam" then
+        local look=root.CFrame.LookVector
+        for i=1,8 do vfxBall(pos+look*(i*4)+Vector3.new(0,1,0),color,2,.25) end
+        damageNearby(p,34,30)
+    elseif skill=="FireDash" or skill=="FlashStep" or skill=="MistRush" then
+        local look=root.CFrame.LookVector
+        for i=1,6 do vfxBall(pos+look*(i*2),color,1.6,.35) end
+        root.AssemblyLinearVelocity=look*85+Vector3.new(0,12,0)
+        damageNearby(p,12,20)
+    end
+    p.Mastery.Value+=1
+end
+action.OnServerEvent:Connect(function(p,kind,arg)
+    local now=os.clock(); if now-(p:GetAttribute("LastAction") or 0)&lt;.18 then return end
+    p:SetAttribute("LastAction",now)
+    local _,level,beli=statsFor(p); if not level then return end
+    if kind=="Gacha" then
+        if beli.Value&lt;250 then feedback:FireClient(p,"Toast","Need 250 Beli for a spin."); return end
+        beli.Value-=250
+        local fruit=rollFruit(); feedback:FireClient(p,"Gacha",fruit,FRUITS[fruit].rarity)
+    elseif kind=="Equip" and FRUITS[arg] then
+        p.EquippedFruit.Value=arg; p.Mastery.Value=1; feedback:FireClient(p,"Toast",arg.." equipped!")
+    elseif kind=="Ability" and typeof(arg)=="string" then
+        ability(p,arg)
+    elseif kind=="Quest" then
+        if p.Quest.Value=="" then p.Quest.Value="Bandit Hunt"; p.QuestKills.Value=0; feedback:FireClient(p,"Toast","Quest started: defeat 3 Bandits!")
+        elseif p.QuestKills.Value&gt;=3 then
+            p.Quest.Value=""; p.QuestKills.Value=0; beli.Value+=300; addXP(p,180); feedback:FireClient(p,"Toast","Quest complete! +300 Beli, +180 XP")
+        else feedback:FireClient(p,"Toast","Bandits defeated: "..p.QuestKills.Value.."/3") end
+    elseif kind=="Train" then
+        addXP(p,15); beli.Value+=5; feedback:FireClient(p,"Toast","+15 XP • +5 Beli")
+    end
+end)
+
+local function enemy(name,pos)
+    local m=Instance.new("Model"); m.Name=name; m:SetAttribute("SagaEnemy",true); m.Parent=workspace
+    local root=Instance.new("Part"); root.Name="HumanoidRootPart"; root.Size=Vector3.new(2,2,1); root.Position=pos; root.Anchored=true; root.Transparency=1; root.Parent=m
+    local torso=Instance.new("Part"); torso.Name="Torso"; torso.Size=Vector3.new(2,2,1); torso.Position=pos+Vector3.new(0,1.5,0); torso.Anchored=true; torso.Color=Color3.fromRGB(155,75,65); torso.Parent=m
+    local head=Instance.new("Part"); head.Name="Head"; head.Shape=Enum.PartType.Ball; head.Size=Vector3.new(1.4,1.4,1.4); head.Position=pos+Vector3.new(0,3.2,0); head.Anchored=true; head.Color=Color3.fromRGB(235,190,145); head.Parent=m
+    local h=Instance.new("Humanoid"); h.MaxHealth=120; h.Health=120; h.DisplayName="Bandit"; h.Parent=m
+end
+for i,pos in ipairs({Vector3.new(18,3,18),Vector3.new(26,3,18),Vector3.new(18,3,27),Vector3.new(-28,3,30),Vector3.new(-35,3,28)}) do enemy("Bandit"..i,pos) end
+</ProtectedString>
+      </Properties>
+    </Item>
+  </Item>
+  <Item class="StarterPlayer" referent="StarterPlayer">
+    <Properties>
+      <string name="Name">StarterPlayer</string>
+    </Properties>
+    <Item class="StarterPlayerScripts" referent="StarterPlayerScripts">
+      <Properties>
+        <string name="Name">StarterPlayerScripts</string>
+      </Properties>
+      <Item class="LocalScript" referent="R27">
+        <Properties>
+          <string name="Name">SagaClient</string>
+          <ProtectedString name="Source">-- ISLAND SAGA HUD + fruit menu + abilities
+local Players=game:GetService("Players")
+local RS=game:GetService("ReplicatedStorage")
+local UIS=game:GetService("UserInputService")
+local TweenService=game:GetService("TweenService")
+local player=Players.LocalPlayer
+local remote=RS:WaitForChild("SagaRemotes")
+local action=remote:WaitForChild("Action")
+local feedback=remote:WaitForChild("Feedback")
+local gui=Instance.new("ScreenGui"); gui.Name="IslandSagaUltimateUI"; gui.ResetOnSpawn=false; gui.Parent=player:WaitForChild("PlayerGui")
+
+local function corner(obj,r) local c=Instance.new("UICorner"); c.CornerRadius=UDim.new(0,r or 10); c.Parent=obj end
+local function stroke(obj,col,thick) local s=Instance.new("UIStroke"); s.Color=col; s.Thickness=thick or 1.5; s.Parent=obj end
+local function label(parent,text,size,pos,color,font)
+    local l=Instance.new("TextLabel"); l.BackgroundTransparency=1; l.Text=text; l.Size=size; l.Position=pos
+    l.TextColor3=color or Color3.new(1,1,1); l.Font=font or Enum.Font.GothamBold; l.TextScaled=true; l.Parent=parent; return l
+end
+local function button(parent,text,size,pos,color)
+    local b=Instance.new("TextButton"); b.Text=text; b.Size=size; b.Position=pos; b.BackgroundColor3=color or Color3.fromRGB(35,65,95)
+    b.TextColor3=Color3.new(1,1,1); b.Font=Enum.Font.GothamBold; b.TextScaled=true; b.AutoButtonColor=true; b.Parent=parent; corner(b,9); return b
+end
+local navy=Color3.fromRGB(10,22,42); local cyan=Color3.fromRGB(65,205,255); local gold=Color3.fromRGB(255,196,70)
+local top=Instance.new("Frame"); top.Size=UDim2.new(0,500,0,86); top.Position=UDim2.new(0,18,0,16); top.BackgroundColor3=navy; top.BackgroundTransparency=.08; top.Parent=gui; corner(top,14); stroke(top,cyan,2)
+label(top,"ISLAND SAGA  •  FIRST SEA",UDim2.new(1,-20,0,28),UDim2.new(0,10,0,4),cyan)
+local stat=label(top,"LEVEL 1   •   500 BELI",UDim2.new(1,-20,0,25),UDim2.new(0,10,0,32),gold)
+local xpBack=Instance.new("Frame"); xpBack.Size=UDim2.new(1,-24,0,12); xpBack.Position=UDim2.new(0,12,1,-17); xpBack.BackgroundColor3=Color3.fromRGB(35,48,65); xpBack.Parent=top; corner(xpBack,6)
+local xpFill=Instance.new("Frame"); xpFill.Size=UDim2.new(0,0,1,0); xpFill.BackgroundColor3=cyan; xpFill.Parent=xpBack; corner(xpFill,6)
+local health=Instance.new("Frame"); health.Size=UDim2.new(0,250,0,22); health.Position=UDim2.new(0,18,1,-48); health.BackgroundColor3=Color3.fromRGB(45,25,30); health.Parent=gui; corner(health,8)
+local hpFill=Instance.new("Frame"); hpFill.Size=UDim2.new(1,0,1,0); hpFill.BackgroundColor3=Color3.fromRGB(55,220,115); hpFill.Parent=health; corner(hpFill,8)
+local hpText=label(health,"HP",UDim2.new(1,0,1,0),UDim2.new(),Color3.new(1,1,1))
+local panel=Instance.new("Frame"); panel.Size=UDim2.new(0,255,0,245); panel.Position=UDim2.new(1,-275,0,18); panel.BackgroundColor3=navy; panel.BackgroundTransparency=.06; panel.Parent=gui; corner(panel,14); stroke(panel,Color3.fromRGB(90,125,170),1.5)
+label(panel,"ADVENTURER MENU",UDim2.new(1,-16,0,32),UDim2.new(0,8,0,8),cyan)
+local fruitText=label(panel,"Fruit: None  |  Mastery: 1",UDim2.new(1,-16,0,27),UDim2.new(0,8,0,42),gold)
+local gacha=button(panel,"🎲  FRUIT GACHA  •  250 BELI",UDim2.new(1,-20,0,38),UDim2.new(0,10,0,78),Color3.fromRGB(120,70,180))
+local quest=button(panel,"📜  QUEST: BANDIT HUNT",UDim2.new(1,-20,0,38),UDim2.new(0,10,0,122),Color3.fromRGB(30,115,100))
+local train=button(panel,"＋  TRAIN (+XP)",UDim2.new(1,-20,0,34),UDim2.new(0,10,0,166),Color3.fromRGB(40,75,115))
+local notice=label(gui,"Explore the island and find glowing fruits!",UDim2.new(0,440,0,34),UDim2.new(.5,-220,1,-42),gold)
+local function toast(text)
+    notice.Text=text; notice.TextTransparency=0
+    task.delay(3,function() if notice.Text==text then TweenService:Create(notice,TweenInfo.new(.5),{TextTransparency=1}):Play() end end)
+end
+gacha.MouseButton1Click:Connect(function() action:FireServer("Gacha") end)
+quest.MouseButton1Click:Connect(function() action:FireServer("Quest") end)
+train.MouseButton1Click:Connect(function() action:FireServer("Train") end)
+
+local skillNames={"FlameBurst","FireDash","IceNova","FrostBolt","LightBeam","FlashStep","SmokeRing","MistRush"}
+local skillButtons={}
+for i,name in ipairs(skillNames) do
+    local b=button(gui,name,UDim2.new(0,112,0,34),UDim2.new(0,18,1,-150-(i-1)*39),Color3.fromRGB(28,48,75))
+    b.Visible=false; b.MouseButton1Click:Connect(function() action:FireServer("Ability",name) end); skillButtons[name]=b
+end
+local function updateSkills()
+    local fruit=player:FindFirstChild("EquippedFruit")
+    for name,b in pairs(skillButtons) do b.Visible=fruit and ((fruit.Value=="Flame" and (name=="FlameBurst" or name=="FireDash")) or (fruit.Value=="Ice" and (name=="IceNova" or name=="FrostBolt")) or (fruit.Value=="Light" and (name=="LightBeam" or name=="FlashStep")) or (fruit.Value=="Smoke" and (name=="SmokeRing" or name=="MistRush"))) or false end
+    fruitText.Text="Fruit: "..(fruit and fruit.Value or "None").."  |  Mastery: "..(player:FindFirstChild("Mastery") and player.Mastery.Value or 1)
+end
+local function refresh()
+    local ls=player:FindFirstChild("leaderstats"); local xp=player:FindFirstChild("XP")
+    if ls and xp then
+        stat.Text="LEVEL "..ls.Level.Value.."   •   "..ls.Beli.Value.." BELI"
+        local need=100+(ls.Level.Value-1)*65; xpFill.Size=UDim2.new(math.clamp(xp.Value/need,0,1),0,1,0)
+    end
+    updateSkills()
+end
+task.spawn(function()
+    local ls=player:WaitForChild("leaderstats"); local xp=player:WaitForChild("XP")
+    ls.Level.Changed:Connect(refresh); ls.Beli.Changed:Connect(refresh); xp.Changed:Connect(refresh)
+    player:WaitForChild("EquippedFruit").Changed:Connect(refresh); player:WaitForChild("Mastery").Changed:Connect(refresh); refresh()
+end)
+local function bindHealth(char)
+    local hum=char:WaitForChild("Humanoid")
+    local function h()
+        local ratio=math.clamp(hum.Health/math.max(hum.MaxHealth,1),0,1)
+        hpFill.Size=UDim2.new(ratio,0,1,0); hpText.Text="HP  "..math.floor(hum.Health).." / "..math.floor(hum.MaxHealth)
+    end
+    hum.HealthChanged:Connect(h); h()
+end
+if player.Character then task.spawn(bindHealth,player.Character) end
+player.CharacterAdded:Connect(bindHealth)
+feedback.OnClientEvent:Connect(function(kind,a,b)
+    if kind=="Toast" then toast(a)
+    elseif kind=="Gacha" then
+        toast("GACHA RESULT: "..a.."  ["..b.."]  — click Equip in chat? Use fruit pickup or menu!")
+        action:FireServer("Equip",a)
+    end
+end)
+UIS.InputBegan:Connect(function(input,processed)
+    if processed then return end
+    local keys={ [Enum.KeyCode.Z]=1,[Enum.KeyCode.X]=2 }
+    local idx=keys[input.KeyCode]
+    if idx then
+        local fruit=player:FindFirstChild("EquippedFruit")
+        if fruit then
+            local map={Flame={"FlameBurst","FireDash"},Ice={"IceNova","FrostBolt"},Light={"LightBeam","FlashStep"},Smoke={"SmokeRing","MistRush"}}
+            local skills=map[fruit.Value]; if skills then action:FireServer("Ability",skills[idx]) end
+        end
+    end
+end)
+</ProtectedString>
+        </Properties>
+      </Item>
+    </Item>
+  </Item>
+</roblox>
