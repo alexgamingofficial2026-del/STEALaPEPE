@@ -1,0 +1,663 @@
+<?xml version="1.0" encoding="utf-8"?>
+<roblox version="4">
+  <Item class="Workspace" referent="DR1">
+    <Properties>
+      <string name="Name">Workspace</string>
+    </Properties>
+    <Item class="Part" referent="DR2">
+      <Properties>
+        <string name="Name">FirstSeaIsland</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <Vector3 name="Position">
+          <X>0</X>
+          <Y>-3</Y>
+          <Z>0</Z>
+        </Vector3>
+        <Vector3 name="Size">
+          <X>190</X>
+          <Y>6</Y>
+          <Z>190</Z>
+        </Vector3>
+        <Color3 name="Color">
+          <R>0.18</R>
+          <G>0.5</G>
+          <B>0.28</B>
+        </Color3>
+        <token name="Material">Grass</token>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="DR3">
+      <Properties>
+        <string name="Name">SandyShore</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <Vector3 name="Position">
+          <X>0</X>
+          <Y>-2.5</Y>
+          <Z>0</Z>
+        </Vector3>
+        <Vector3 name="Size">
+          <X>202</X>
+          <Y>1</Y>
+          <Z>202</Z>
+        </Vector3>
+        <Color3 name="Color">
+          <R>0.86</R>
+          <G>0.74</G>
+          <B>0.5</B>
+        </Color3>
+        <token name="Material">Sand</token>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="DR4">
+      <Properties>
+        <string name="Name">CentralPlaza</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <Vector3 name="Position">
+          <X>0</X>
+          <Y>0.5</Y>
+          <Z>0</Z>
+        </Vector3>
+        <Vector3 name="Size">
+          <X>50</X>
+          <Y>1</Y>
+          <Z>50</Z>
+        </Vector3>
+        <Color3 name="Color">
+          <R>0.45</R>
+          <G>0.58</G>
+          <B>0.7</B>
+        </Color3>
+        <token name="Material">Slate</token>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="DR5">
+      <Properties>
+        <string name="Name">SpawnGlow</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <Vector3 name="Position">
+          <X>0</X>
+          <Y>1.2</Y>
+          <Z>0</Z>
+        </Vector3>
+        <Vector3 name="Size">
+          <X>14</X>
+          <Y>1</Y>
+          <Z>14</Z>
+        </Vector3>
+        <Color3 name="Color">
+          <R>0.1</R>
+          <G>0.75</G>
+          <B>1</B>
+        </Color3>
+        <token name="Material">Neon</token>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="DR6">
+      <Properties>
+        <string name="Name">QuestHall</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <Vector3 name="Position">
+          <X>-43</X>
+          <Y>7</Y>
+          <Z>-28</Z>
+        </Vector3>
+        <Vector3 name="Size">
+          <X>24</X>
+          <Y>14</Y>
+          <Z>20</Z>
+        </Vector3>
+        <Color3 name="Color">
+          <R>0.75</R>
+          <G>0.48</G>
+          <B>0.25</B>
+        </Color3>
+        <token name="Material">WoodPlanks</token>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="DR7">
+      <Properties>
+        <string name="Name">GachaTemple</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <Vector3 name="Position">
+          <X>43</X>
+          <Y>7</Y>
+          <Z>-28</Z>
+        </Vector3>
+        <Vector3 name="Size">
+          <X>24</X>
+          <Y>14</Y>
+          <Z>20</Z>
+        </Vector3>
+        <Color3 name="Color">
+          <R>0.4</R>
+          <G>0.3</G>
+          <B>0.68</B>
+        </Color3>
+        <token name="Material">Slate</token>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="DR8">
+      <Properties>
+        <string name="Name">Dojo</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <Vector3 name="Position">
+          <X>-43</X>
+          <Y>7</Y>
+          <Z>30</Z>
+        </Vector3>
+        <Vector3 name="Size">
+          <X>24</X>
+          <Y>14</Y>
+          <Z>20</Z>
+        </Vector3>
+        <Color3 name="Color">
+          <R>0.65</R>
+          <G>0.7</G>
+          <B>0.76</B>
+        </Color3>
+        <token name="Material">Concrete</token>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="DR9">
+      <Properties>
+        <string name="Name">Ocean</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <Vector3 name="Position">
+          <X>0</X>
+          <Y>-9</Y>
+          <Z>0</Z>
+        </Vector3>
+        <Vector3 name="Size">
+          <X>1300</X>
+          <Y>2</Y>
+          <Z>1300</Z>
+        </Vector3>
+        <Color3 name="Color">
+          <R>0.04</R>
+          <G>0.3</G>
+          <B>0.58</B>
+        </Color3>
+        <token name="Material">Water</token>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="DR10">
+      <Properties>
+        <string name="Name">PalmTrunk0</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <Vector3 name="Position">
+          <X>-70</X>
+          <Y>4</Y>
+          <Z>-60</Z>
+        </Vector3>
+        <Vector3 name="Size">
+          <X>3</X>
+          <Y>10</Y>
+          <Z>3</Z>
+        </Vector3>
+        <Color3 name="Color">
+          <R>0.35</R>
+          <G>0.2</G>
+          <B>0.1</B>
+        </Color3>
+        <token name="Material">Wood</token>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="DR11">
+      <Properties>
+        <string name="Name">PalmCrown0</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <Vector3 name="Position">
+          <X>-70</X>
+          <Y>12</Y>
+          <Z>-60</Z>
+        </Vector3>
+        <Vector3 name="Size">
+          <X>13</X>
+          <Y>12</Y>
+          <Z>13</Z>
+        </Vector3>
+        <Color3 name="Color">
+          <R>0.1</R>
+          <G>0.43</G>
+          <B>0.18</B>
+        </Color3>
+        <token name="Material">Grass</token>
+        <token name="Shape">Ball</token>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="DR12">
+      <Properties>
+        <string name="Name">PalmTrunk1</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <Vector3 name="Position">
+          <X>-70</X>
+          <Y>4</Y>
+          <Z>60</Z>
+        </Vector3>
+        <Vector3 name="Size">
+          <X>3</X>
+          <Y>10</Y>
+          <Z>3</Z>
+        </Vector3>
+        <Color3 name="Color">
+          <R>0.35</R>
+          <G>0.2</G>
+          <B>0.1</B>
+        </Color3>
+        <token name="Material">Wood</token>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="DR13">
+      <Properties>
+        <string name="Name">PalmCrown1</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <Vector3 name="Position">
+          <X>-70</X>
+          <Y>12</Y>
+          <Z>60</Z>
+        </Vector3>
+        <Vector3 name="Size">
+          <X>13</X>
+          <Y>12</Y>
+          <Z>13</Z>
+        </Vector3>
+        <Color3 name="Color">
+          <R>0.1</R>
+          <G>0.43</G>
+          <B>0.18</B>
+        </Color3>
+        <token name="Material">Grass</token>
+        <token name="Shape">Ball</token>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="DR14">
+      <Properties>
+        <string name="Name">PalmTrunk2</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <Vector3 name="Position">
+          <X>70</X>
+          <Y>4</Y>
+          <Z>-60</Z>
+        </Vector3>
+        <Vector3 name="Size">
+          <X>3</X>
+          <Y>10</Y>
+          <Z>3</Z>
+        </Vector3>
+        <Color3 name="Color">
+          <R>0.35</R>
+          <G>0.2</G>
+          <B>0.1</B>
+        </Color3>
+        <token name="Material">Wood</token>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="DR15">
+      <Properties>
+        <string name="Name">PalmCrown2</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <Vector3 name="Position">
+          <X>70</X>
+          <Y>12</Y>
+          <Z>-60</Z>
+        </Vector3>
+        <Vector3 name="Size">
+          <X>13</X>
+          <Y>12</Y>
+          <Z>13</Z>
+        </Vector3>
+        <Color3 name="Color">
+          <R>0.1</R>
+          <G>0.43</G>
+          <B>0.18</B>
+        </Color3>
+        <token name="Material">Grass</token>
+        <token name="Shape">Ball</token>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="DR16">
+      <Properties>
+        <string name="Name">PalmTrunk3</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <Vector3 name="Position">
+          <X>70</X>
+          <Y>4</Y>
+          <Z>60</Z>
+        </Vector3>
+        <Vector3 name="Size">
+          <X>3</X>
+          <Y>10</Y>
+          <Z>3</Z>
+        </Vector3>
+        <Color3 name="Color">
+          <R>0.35</R>
+          <G>0.2</G>
+          <B>0.1</B>
+        </Color3>
+        <token name="Material">Wood</token>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="DR17">
+      <Properties>
+        <string name="Name">PalmCrown3</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <Vector3 name="Position">
+          <X>70</X>
+          <Y>12</Y>
+          <Z>60</Z>
+        </Vector3>
+        <Vector3 name="Size">
+          <X>13</X>
+          <Y>12</Y>
+          <Z>13</Z>
+        </Vector3>
+        <Color3 name="Color">
+          <R>0.1</R>
+          <G>0.43</G>
+          <B>0.18</B>
+        </Color3>
+        <token name="Material">Grass</token>
+        <token name="Shape">Ball</token>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="DR18">
+      <Properties>
+        <string name="Name">PalmTrunk4</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <Vector3 name="Position">
+          <X>-78</X>
+          <Y>4</Y>
+          <Z>0</Z>
+        </Vector3>
+        <Vector3 name="Size">
+          <X>3</X>
+          <Y>10</Y>
+          <Z>3</Z>
+        </Vector3>
+        <Color3 name="Color">
+          <R>0.35</R>
+          <G>0.2</G>
+          <B>0.1</B>
+        </Color3>
+        <token name="Material">Wood</token>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="DR19">
+      <Properties>
+        <string name="Name">PalmCrown4</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <Vector3 name="Position">
+          <X>-78</X>
+          <Y>12</Y>
+          <Z>0</Z>
+        </Vector3>
+        <Vector3 name="Size">
+          <X>13</X>
+          <Y>12</Y>
+          <Z>13</Z>
+        </Vector3>
+        <Color3 name="Color">
+          <R>0.1</R>
+          <G>0.43</G>
+          <B>0.18</B>
+        </Color3>
+        <token name="Material">Grass</token>
+        <token name="Shape">Ball</token>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="DR20">
+      <Properties>
+        <string name="Name">PalmTrunk5</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <Vector3 name="Position">
+          <X>78</X>
+          <Y>4</Y>
+          <Z>0</Z>
+        </Vector3>
+        <Vector3 name="Size">
+          <X>3</X>
+          <Y>10</Y>
+          <Z>3</Z>
+        </Vector3>
+        <Color3 name="Color">
+          <R>0.35</R>
+          <G>0.2</G>
+          <B>0.1</B>
+        </Color3>
+        <token name="Material">Wood</token>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="DR21">
+      <Properties>
+        <string name="Name">PalmCrown5</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <Vector3 name="Position">
+          <X>78</X>
+          <Y>12</Y>
+          <Z>0</Z>
+        </Vector3>
+        <Vector3 name="Size">
+          <X>13</X>
+          <Y>12</Y>
+          <Z>13</Z>
+        </Vector3>
+        <Color3 name="Color">
+          <R>0.1</R>
+          <G>0.43</G>
+          <B>0.18</B>
+        </Color3>
+        <token name="Material">Grass</token>
+        <token name="Shape">Ball</token>
+      </Properties>
+    </Item>
+    <Item class="SpawnLocation" referent="DR22">
+      <Properties>
+        <string name="Name">PlayerSpawn</string>
+        <bool name="Anchored">true</bool>
+        <bool name="Neutral">true</bool>
+        <Vector3 name="Position">
+          <X>0</X>
+          <Y>2</Y>
+          <Z>0</Z>
+        </Vector3>
+        <Vector3 name="Size">
+          <X>8</X>
+          <Y>1</Y>
+          <Z>8</Z>
+        </Vector3>
+      </Properties>
+    </Item>
+  </Item>
+  <Item class="ServerScriptService" referent="DR23">
+    <Properties>
+      <string name="Name">ServerScriptService</string>
+    </Properties>
+    <Item class="Script" referent="DR24">
+      <Properties>
+        <string name="Name">DragonRealmServer</string>
+        <ProtectedString name="Source">local Players=game:GetService("Players")
+local RS=game:GetService("ReplicatedStorage")
+local Debris=game:GetService("Debris")
+local folder=Instance.new("Folder",RS); folder.Name="DragonRemotes"
+local action=Instance.new("RemoteEvent",folder); action.Name="Action"
+local feedback=Instance.new("RemoteEvent",folder); feedback.Name="Feedback"
+local fruits={
+ Dragon={rarity="Mythic",color=Color3.fromRGB(255,90,10),skills={"DragonForm","InfernoRing","DragonBreath"}},
+ Flame={rarity="Rare",color=Color3.fromRGB(255,75,25),skills={"FlameBurst","FireDash"}},
+ Ice={rarity="Rare",color=Color3.fromRGB(80,210,255),skills={"IceNova","FrostBolt"}},
+ Light={rarity="Legendary",color=Color3.fromRGB(255,235,90),skills={"LightBeam","FlashStep"}},
+ Smoke={rarity="Common",color=Color3.fromRGB(170,180,195),skills={"SmokeRing","MistRush"}}}
+local function stats(p) local l=p:FindFirstChild("leaderstats"); return l,l and l.Level,l and l.Beli end
+local function giveXP(p,num)
+ local _,lv=p and stats(p); local xp=p:FindFirstChild("XP"); if not lv or not xp then return end
+ xp.Value+=num
+ while xp.Value&gt;=100+(lv.Value-1)*65 do xp.Value-=100+(lv.Value-1)*65; lv.Value+=1; feedback:FireClient(p,"Toast","LEVEL UP! Level "..lv.Value) end
+end
+Players.PlayerAdded:Connect(function(p)
+ local ls=Instance.new("Folder",p); ls.Name="leaderstats"
+ local l=Instance.new("IntValue",ls); l.Name="Level"; l.Value=1
+ local b=Instance.new("IntValue",ls); b.Name="Beli"; b.Value=750
+ local x=Instance.new("IntValue",p); x.Name="XP"
+ local f=Instance.new("StringValue",p); f.Name="EquippedFruit"; f.Value="None"
+ local m=Instance.new("IntValue",p); m.Name="Mastery"; m.Value=1
+ local q=Instance.new("StringValue",p); q.Name="Quest"; q.Value=""
+ local k=Instance.new("IntValue",p); k.Name="QuestKills"
+ p:SetAttribute("ActionAt",0)
+end)
+local function vfx(pos,col,size,life)
+ local a=Instance.new("Part"); a.Shape=Enum.PartType.Ball; a.Anchored=true; a.CanCollide=false
+ a.Material=Enum.Material.Neon; a.Color=col; a.Size=Vector3.one*size; a.Position=pos; a.Parent=workspace
+ local light=Instance.new("PointLight",a); light.Color=col; light.Brightness=3; light.Range=18
+ Debris:AddItem(a,life or .4)
+end
+local function ring(pos,col,r)
+ local model=Instance.new("Model",workspace); model.Name="InfernoVFX"
+ for i=1,32 do local a=i*math.pi*2/32; vfx(pos+Vector3.new(math.cos(a)*r,2+math.sin(a*3),math.sin(a)*r),col,2.1,1) end
+ Debris:AddItem(model,1.1)
+end
+local function fruit(name,pos)
+ local model=Instance.new("Model",workspace); model.Name=name.."Fruit"
+ local b=Instance.new("Part",model); b.Name="FruitBody"; b.Shape=Enum.PartType.Ball; b.Size=Vector3.new(3,3,3)
+ b.Position=pos; b.Anchored=true; b.CanCollide=false; b.Material=Enum.Material.Neon; b.Color=fruits[name].color
+ local stem=Instance.new("Part",model); stem.Size=Vector3.new(.4,1,.4); stem.Position=pos+Vector3.new(0,1.8,0); stem.Anchored=true; stem.CanCollide=false; stem.Color=Color3.fromRGB(60,150,55)
+ local prompt=Instance.new("ProximityPrompt",b); prompt.ActionText="Eat"; prompt.ObjectText=name.." Fruit"; prompt.HoldDuration=.4
+ prompt.Triggered:Connect(function(p) if p.EquippedFruit.Value=="None" then p.EquippedFruit.Value=name; p.Mastery.Value=1; model:Destroy(); feedback:FireClient(p,"Toast","You got "..name.." Fruit!") else feedback:FireClient(p,"Toast","You already have a fruit. Use Gacha.") end end)
+end
+fruit("Dragon",Vector3.new(-18,4,18)); fruit("Flame",Vector3.new(20,4,-18)); fruit("Ice",Vector3.new(55,4,18)); fruit("Smoke",Vector3.new(-55,4,-18))
+local function roll() local r=math.random(100); if r&lt;=45 then return "Smoke" elseif r&lt;=75 then return "Flame" elseif r&lt;=93 then return "Ice" elseif r&lt;=99 then return "Light" else return "Dragon" end end
+local function root(p) return p.Character and p.Character:FindFirstChild("HumanoidRootPart") end
+local function hit(p,range,dmg)
+ local r=root(p); if not r then return end
+ for _,m in ipairs(workspace:GetChildren()) do if m:IsA("Model") and m:GetAttribute("SagaEnemy") then
+  local h=m:FindFirstChildOfClass("Humanoid"); local er=m:FindFirstChild("HumanoidRootPart")
+  if h and er and h.Health&gt;0 and (er.Position-r.Position).Magnitude&lt;=range then h:TakeDamage(dmg)
+   if h.Health&lt;=0 and not m:GetAttribute("Paid") then m:SetAttribute("Paid",true); local _,_,b=stats(p); b.Value+=40; giveXP(p,50); if p.Quest.Value=="Bandit Hunt" then p.QuestKills.Value+=1 end end
+  end
+ end end
+end
+local function dragon(p)
+ local char=p.Character; local r=root(p); if not char or not r then return end
+ local old=char:FindFirstChild("DragonAvatar"); if old then old:Destroy(); return end
+ local model=Instance.new("Model",char); model.Name="DragonAvatar"
+ local function weld(name,size,offset,col,shape)
+  local a=Instance.new("Part"); a.Name=name; a.Size=size; a.Shape=shape or Enum.PartType.Block; a.Color=col
+  a.Material=Enum.Material.Neon; a.CanCollide=false; a.Massless=true; a.CFrame=r.CFrame*CFrame.new(offset); a.Parent=model
+  local w=Instance.new("WeldConstraint",a); w.Part0=r; w.Part1=a
+ end
+ local dark=Color3.fromRGB(15,10,20); local fire=Color3.fromRGB(255,75,5); local gold=Color3.fromRGB(255,205,40)
+ weld("DragonBody",Vector3.new(5,5,7),Vector3.new(0,0,1),dark,Enum.PartType.Ball)
+ weld("DragonHead",Vector3.new(3,2.5,3),Vector3.new(0,1,-5),dark,Enum.PartType.Ball)
+ weld("FireMuzzle",Vector3.new(2.4,1.3,2),Vector3.new(0,.5,-6.5),fire)
+ weld("LeftWing",Vector3.new(8,.35,4),Vector3.new(-5,2,-1),dark)
+ weld("RightWing",Vector3.new(8,.35,4),Vector3.new(5,2,-1),dark)
+ weld("LeftEye",Vector3.new(.4,.4,.4),Vector3.new(-1,1.6,-6),gold,Enum.PartType.Ball)
+ weld("RightEye",Vector3.new(.4,.4,.4),Vector3.new(1,1.6,-6),gold,Enum.PartType.Ball)
+ for i=1,8 do weld("Spine"..i,Vector3.new(.7,1.5,.7),Vector3.new(0,2.5,-4+i*.8),fire,Enum.PartType.Ball) end
+end
+local function ability(p,s)
+ local f=p.EquippedFruit.Value; local data=fruits[f]; if not data or not table.find(data.skills,s) then return end
+ local r=root(p); if not r then return end; local pos=r.Position; local col=data.color
+ if s=="DragonForm" then dragon(p); ring(pos,col,11); feedback:FireClient(p,"Toast","DRAGON FORM!")
+ elseif s=="InfernoRing" then for i=1,3 do ring(pos+Vector3.new(0,i,0),Color3.fromRGB(255,100+i*35,5),10+i*4) end; hit(p,26,65)
+ elseif s=="DragonBreath" then local look=r.CFrame.LookVector; for i=1,18 do vfx(pos+look*i*3+Vector3.new(0,2,0),Color3.fromRGB(255,100+math.random(70),5),3,.35) end; hit(p,55,80)
+ elseif s=="FlameBurst" or s=="IceNova" or s=="SmokeRing" then ring(pos,col,11); hit(p,19,35)
+ elseif s=="FrostBolt" or s=="LightBeam" then local look=r.CFrame.LookVector; for i=1,12 do vfx(pos+look*i*3,col,2,.25) end; hit(p,42,35)
+ else local look=r.CFrame.LookVector; r.AssemblyLinearVelocity=look*85+Vector3.new(0,12,0); for i=1,8 do vfx(pos+look*i*2,col,1.8,.3) end; hit(p,16,25) end
+ p.Mastery.Value+=1
+end
+action.OnServerEvent:Connect(function(p,kind,arg)
+ local now=os.clock(); if now-(p:GetAttribute("ActionAt") or 0)&lt;.2 then return end; p:SetAttribute("ActionAt",now)
+ local _,lv,b=stats(p); if not lv then return end
+ if kind=="Gacha" then if b.Value&lt;250 then feedback:FireClient(p,"Toast","Need 250 Beli") else b.Value-=250; local f=roll(); p.EquippedFruit.Value=f; p.Mastery.Value=1; feedback:FireClient(p,"Gacha",f,fruits[f].rarity) end
+ elseif kind=="Ability" then ability(p,arg)
+ elseif kind=="Train" then giveXP(p,15); b.Value+=5; feedback:FireClient(p,"Toast","+15 XP • +5 Beli")
+ elseif kind=="Quest" then if p.Quest.Value=="" then p.Quest.Value="Bandit Hunt"; p.QuestKills.Value=0; feedback:FireClient(p,"Toast","Defeat 3 Bandits!") elseif p.QuestKills.Value&gt;=3 then p.Quest.Value=""; p.QuestKills.Value=0; b.Value+=300; giveXP(p,180); feedback:FireClient(p,"Toast","Quest complete +300 Beli +180 XP") else feedback:FireClient(p,"Toast","Bandits "..p.QuestKills.Value.."/3") end end
+end)
+local function enemy(pos)
+ local m=Instance.new("Model",workspace); m.Name="Bandit"; m:SetAttribute("SagaEnemy",true)
+ local r=Instance.new("Part",m); r.Name="HumanoidRootPart"; r.Size=Vector3.new(2,2,1); r.Position=pos; r.Anchored=true; r.Transparency=1
+ local t=Instance.new("Part",m); t.Name="Torso"; t.Size=Vector3.new(2,2,1); t.Position=pos+Vector3.new(0,1.5,0); t.Anchored=true; t.Color=Color3.fromRGB(150,70,60)
+ local h=Instance.new("Part",m); h.Name="Head"; h.Shape=Enum.PartType.Ball; h.Size=Vector3.new(1.4,1.4,1.4); h.Position=pos+Vector3.new(0,3.2,0); h.Anchored=true; h.Color=Color3.fromRGB(230,185,145)
+ local hum=Instance.new("Humanoid",m); hum.MaxHealth=140; hum.Health=140
+end
+for _,v in ipairs({Vector3.new(18,3,18),Vector3.new(26,3,18),Vector3.new(18,3,27),Vector3.new(-28,3,30),Vector3.new(-35,3,28)}) do enemy(v) end
+</ProtectedString>
+      </Properties>
+    </Item>
+  </Item>
+  <Item class="StarterPlayer" referent="DR25">
+    <Properties>
+      <string name="Name">StarterPlayer</string>
+    </Properties>
+    <Item class="StarterPlayerScripts" referent="DR26">
+      <Properties>
+        <string name="Name">StarterPlayerScripts</string>
+      </Properties>
+      <Item class="LocalScript" referent="DR27">
+        <Properties>
+          <string name="Name">DragonRealmClient</string>
+          <ProtectedString name="Source">local P=game:GetService("Players"); local RS=game:GetService("ReplicatedStorage"); local UIS=game:GetService("UserInputService")
+local p=P.LocalPlayer; local rem=RS:WaitForChild("DragonRemotes"); local action=rem.Action; local feedback=rem.Feedback
+local gui=Instance.new("ScreenGui",p:WaitForChild("PlayerGui")); gui.Name="DragonRealmHUD"; gui.ResetOnSpawn=false
+local navy=Color3.fromRGB(9,20,40); local cyan=Color3.fromRGB(65,205,255); local gold=Color3.fromRGB(255,195,65)
+local function round(o) local c=Instance.new("UICorner",o); c.CornerRadius=UDim.new(0,9) end
+local function label(parent,text,size,pos,color) local x=Instance.new("TextLabel",parent); x.BackgroundTransparency=1; x.Text=text; x.Size=size; x.Position=pos; x.TextColor3=color or Color3.new(1,1,1); x.Font=Enum.Font.GothamBold; x.TextScaled=true; return x end
+local function button(parent,text,size,pos,color) local x=Instance.new("TextButton",parent); x.Text=text; x.Size=size; x.Position=pos; x.BackgroundColor3=color; x.TextColor3=Color3.new(1,1,1); x.Font=Enum.Font.GothamBold; x.TextScaled=true; round(x); return x end
+local top=Instance.new("Frame",gui); top.Size=UDim2.fromOffset(440,82); top.Position=UDim2.fromOffset(16,16); top.BackgroundColor3=navy; round(top)
+label(top,"ISLAND SAGA • DRAGON REALM",UDim2.new(1,-16,0,28),UDim2.fromOffset(8,4),cyan)
+local stat=label(top,"LEVEL 1 • 750 BELI",UDim2.new(1,-16,0,24),UDim2.fromOffset(8,32),gold)
+local xpbg=Instance.new("Frame",top); xpbg.Size=UDim2.new(1,-20,0,10); xpbg.Position=UDim2.new(0,10,1,-16); xpbg.BackgroundColor3=Color3.fromRGB(45,55,70); round(xpbg)
+local xpf=Instance.new("Frame",xpbg); xpf.Size=UDim2.new(0,0,1,0); xpf.BackgroundColor3=cyan; round(xpf)
+local hpbg=Instance.new("Frame",gui); hpbg.Size=UDim2.fromOffset(250,24); hpbg.Position=UDim2.new(0,16,1,-44); hpbg.BackgroundColor3=Color3.fromRGB(60,25,30); round(hpbg)
+local hpf=Instance.new("Frame",hpbg); hpf.Size=UDim2.new(1,0,1,0); hpf.BackgroundColor3=Color3.fromRGB(50,220,110); round(hpf)
+local hpt=label(hpbg,"HP",UDim2.fromScale(1,1),UDim2.new(),Color3.new(1,1,1))
+local panel=Instance.new("Frame",gui); panel.Size=UDim2.fromOffset(250,220); panel.Position=UDim2.new(1,-268,0,16); panel.BackgroundColor3=navy; round(panel)
+label(panel,"ADVENTURER MENU",UDim2.new(1,-14,0,30),UDim2.fromOffset(7,6),cyan)
+local fruit=label(panel,"Fruit: None • Mastery 1",UDim2.new(1,-14,0,25),UDim2.fromOffset(7,38),gold)
+local g=button(panel,"GACHA • 250 BELI",UDim2.new(1,-16,0,38),UDim2.fromOffset(8,70),Color3.fromRGB(110,65,170))
+local q=button(panel,"BANDIT QUEST",UDim2.new(1,-16,0,38),UDim2.fromOffset(8,114),Color3.fromRGB(30,115,95))
+local tr=button(panel,"TRAIN +XP",UDim2.new(1,-16,0,34),UDim2.fromOffset(8,158),Color3.fromRGB(35,75,115))
+g.MouseButton1Click:Connect(function() action:FireServer("Gacha") end); q.MouseButton1Click:Connect(function() action:FireServer("Quest") end); tr.MouseButton1Click:Connect(function() action:FireServer("Train") end)
+local toast=label(gui,"Explore the island and find the Dragon Fruit!",UDim2.fromOffset(520,36),UDim2.new(.5,-260,1,-42),gold)
+local function say(s) toast.Text=s; toast.TextTransparency=0; task.delay(3,function() if toast.Text==s then toast.TextTransparency=1 end end) end
+local skills={"DragonForm","InfernoRing","DragonBreath","FlameBurst","FireDash","IceNova","FrostBolt","LightBeam","FlashStep","SmokeRing","MistRush"}
+local btns={}
+for i,s in ipairs(skills) do local b=button(gui,s,UDim2.fromOffset(128,31),UDim2.new(0,16,1,-150-(i-1)*35),Color3.fromRGB(28,48,76)); b.Visible=false; b.MouseButton1Click:Connect(function() action:FireServer("Ability",s) end); btns[s]=b end
+local map={Dragon={"DragonForm","InfernoRing","DragonBreath"},Flame={"FlameBurst","FireDash"},Ice={"IceNova","FrostBolt"},Light={"LightBeam","FlashStep"},Smoke={"SmokeRing","MistRush"}}
+local function refresh()
+ local ls=p:FindFirstChild("leaderstats"); local x=p:FindFirstChild("XP"); local f=p:FindFirstChild("EquippedFruit"); local m=p:FindFirstChild("Mastery")
+ if ls and x then stat.Text="LEVEL "..ls.Level.Value.." • "..ls.Beli.Value.." BELI"; xpf.Size=UDim2.new(math.clamp(x.Value/(100+(ls.Level.Value-1)*65),0,1),0,1,0) end
+ local name=f and f.Value or "None"; fruit.Text="Fruit: "..name.." • Mastery "..(m and m.Value or 1)
+ for _,b in pairs(btns) do b.Visible=false end; if map[name] then for _,s in ipairs(map[name]) do btns[s].Visible=true end end
+end
+task.spawn(function() local ls=p:WaitForChild("leaderstats"); local x=p:WaitForChild("XP"); ls.Level.Changed:Connect(refresh); ls.Beli.Changed:Connect(refresh); x.Changed:Connect(refresh); p:WaitForChild("EquippedFruit").Changed:Connect(refresh); p:WaitForChild("Mastery").Changed:Connect(refresh); refresh() end)
+local function bind(char) local h=char:WaitForChild("Humanoid"); local function update() local r=math.clamp(h.Health/math.max(h.MaxHealth,1),0,1); hpf.Size=UDim2.new(r,0,1,0); hpt.Text="HP "..math.floor(h.Health).." / "..math.floor(h.MaxHealth) end; h.HealthChanged:Connect(update); update() end
+if p.Character then task.spawn(bind,p.Character) end; p.CharacterAdded:Connect(bind)
+feedback.OnClientEvent:Connect(function(k,a,b) if k=="Toast" then say(a) elseif k=="Gacha" then say("GACHA: "..a.." ["..b.."]"); refresh() end end)
+UIS.InputBegan:Connect(function(i,processed) if processed then return end; local idx=i.KeyCode==Enum.KeyCode.Z and 1 or i.KeyCode==Enum.KeyCode.X and 2 or i.KeyCode==Enum.KeyCode.C and 3; if idx then local f=p:FindFirstChild("EquippedFruit"); local s=f and map[f.Value]; if s and s[idx] then action:FireServer("Ability",s[idx]) end end end)
+</ProtectedString>
+        </Properties>
+      </Item>
+    </Item>
+  </Item>
+</roblox>
