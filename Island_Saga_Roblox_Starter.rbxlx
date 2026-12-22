@@ -1,0 +1,1178 @@
+<?xml version="1.0" encoding="utf-8"?>
+<roblox version="4">
+  <External>nil</External>
+  <External>nil</External>
+  <Item class="Workspace" referent="RBX0">
+    <Properties>
+      <string name="Name">Workspace</string>
+    </Properties>
+    <Item class="Part" referent="RBX1">
+      <Properties>
+        <string name="Name">MainIsland</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <bool name="Locked">false</bool>
+        <Vector3 name="Position">
+          <X>0</X>
+          <Y>-3</Y>
+          <Z>0</Z>
+        </Vector3>
+        <Vector3 name="Size">
+          <X>180</X>
+          <Y>6</Y>
+          <Z>180</Z>
+        </Vector3>
+        <Color3 name="Color">
+          <R>0.25</R>
+          <G>0.62</G>
+          <B>0.34</B>
+        </Color3>
+        <token name="Material">Grass</token>
+        <float name="Transparency">0</float>
+        <token name="TopSurface">Smooth</token>
+        <token name="BottomSurface">Smooth</token>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX2">
+      <Properties>
+        <string name="Name">BeachSand</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <bool name="Locked">false</bool>
+        <Vector3 name="Position">
+          <X>0</X>
+          <Y>-2.4</Y>
+          <Z>0</Z>
+        </Vector3>
+        <Vector3 name="Size">
+          <X>190</X>
+          <Y>1</Y>
+          <Z>190</Z>
+        </Vector3>
+        <Color3 name="Color">
+          <R>0.86</R>
+          <G>0.75</G>
+          <B>0.48</B>
+        </Color3>
+        <token name="Material">Sand</token>
+        <float name="Transparency">0</float>
+        <token name="TopSurface">Smooth</token>
+        <token name="BottomSurface">Smooth</token>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX3">
+      <Properties>
+        <string name="Name">Plaza</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <bool name="Locked">false</bool>
+        <Vector3 name="Position">
+          <X>0</X>
+          <Y>0.2</Y>
+          <Z>0</Z>
+        </Vector3>
+        <Vector3 name="Size">
+          <X>48</X>
+          <Y>1</Y>
+          <Z>48</Z>
+        </Vector3>
+        <Color3 name="Color">
+          <R>0.72</R>
+          <G>0.76</G>
+          <B>0.82</B>
+        </Color3>
+        <token name="Material">Slate</token>
+        <float name="Transparency">0</float>
+        <token name="TopSurface">Smooth</token>
+        <token name="BottomSurface">Smooth</token>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX4">
+      <Properties>
+        <string name="Name">SpawnPad</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <bool name="Locked">false</bool>
+        <Vector3 name="Position">
+          <X>0</X>
+          <Y>1</Y>
+          <Z>0</Z>
+        </Vector3>
+        <Vector3 name="Size">
+          <X>14</X>
+          <Y>1</Y>
+          <Z>14</Z>
+        </Vector3>
+        <Color3 name="Color">
+          <R>0.18</R>
+          <G>0.75</G>
+          <B>1</B>
+        </Color3>
+        <token name="Material">Neon</token>
+        <float name="Transparency">0</float>
+        <token name="TopSurface">Smooth</token>
+        <token name="BottomSurface">Smooth</token>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX5">
+      <Properties>
+        <string name="Name">QuestHall</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <bool name="Locked">false</bool>
+        <Vector3 name="Position">
+          <X>-42</X>
+          <Y>8</Y>
+          <Z>-28</Z>
+        </Vector3>
+        <Vector3 name="Size">
+          <X>24</X>
+          <Y>16</Y>
+          <Z>20</Z>
+        </Vector3>
+        <Color3 name="Color">
+          <R>0.92</R>
+          <G>0.82</G>
+          <B>0.58</B>
+        </Color3>
+        <token name="Material">WoodPlanks</token>
+        <float name="Transparency">0</float>
+        <token name="TopSurface">Smooth</token>
+        <token name="BottomSurface">Smooth</token>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX6">
+      <Properties>
+        <string name="Name">SwordDojo</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <bool name="Locked">false</bool>
+        <Vector3 name="Position">
+          <X>42</X>
+          <Y>7</Y>
+          <Z>-28</Z>
+        </Vector3>
+        <Vector3 name="Size">
+          <X>22</X>
+          <Y>14</Y>
+          <Z>20</Z>
+        </Vector3>
+        <Color3 name="Color">
+          <R>0.65</R>
+          <G>0.72</G>
+          <B>0.82</B>
+        </Color3>
+        <token name="Material">Concrete</token>
+        <float name="Transparency">0</float>
+        <token name="TopSurface">Smooth</token>
+        <token name="BottomSurface">Smooth</token>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX7">
+      <Properties>
+        <string name="Name">Market</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <bool name="Locked">false</bool>
+        <Vector3 name="Position">
+          <X>-42</X>
+          <Y>6</Y>
+          <Z>30</Z>
+        </Vector3>
+        <Vector3 name="Size">
+          <X>22</X>
+          <Y>12</Y>
+          <Z>20</Z>
+        </Vector3>
+        <Color3 name="Color">
+          <R>0.88</R>
+          <G>0.55</G>
+          <B>0.28</B>
+        </Color3>
+        <token name="Material">Brick</token>
+        <float name="Transparency">0</float>
+        <token name="TopSurface">Smooth</token>
+        <token name="BottomSurface">Smooth</token>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX8">
+      <Properties>
+        <string name="Name">Harbor</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <bool name="Locked">false</bool>
+        <Vector3 name="Position">
+          <X>42</X>
+          <Y>3</Y>
+          <Z>32</Z>
+        </Vector3>
+        <Vector3 name="Size">
+          <X>28</X>
+          <Y>6</Y>
+          <Z>18</Z>
+        </Vector3>
+        <Color3 name="Color">
+          <R>0.42</R>
+          <G>0.62</G>
+          <B>0.76</B>
+        </Color3>
+        <token name="Material">WoodPlanks</token>
+        <float name="Transparency">0</float>
+        <token name="TopSurface">Smooth</token>
+        <token name="BottomSurface">Smooth</token>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX9">
+      <Properties>
+        <string name="Name">TreeTrunk1</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <bool name="Locked">false</bool>
+        <Vector3 name="Position">
+          <X>-70</X>
+          <Y>4</Y>
+          <Z>-60</Z>
+        </Vector3>
+        <Vector3 name="Size">
+          <X>3</X>
+          <Y>10</Y>
+          <Z>3</Z>
+        </Vector3>
+        <Color3 name="Color">
+          <R>0.35</R>
+          <G>0.2</G>
+          <B>0.1</B>
+        </Color3>
+        <token name="Material">Wood</token>
+        <float name="Transparency">0</float>
+        <token name="TopSurface">Smooth</token>
+        <token name="BottomSurface">Smooth</token>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX10">
+      <Properties>
+        <string name="Name">TreeCanopy1</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <bool name="Locked">false</bool>
+        <Vector3 name="Position">
+          <X>-70</X>
+          <Y>12</Y>
+          <Z>-60</Z>
+        </Vector3>
+        <Vector3 name="Size">
+          <X>13</X>
+          <Y>13</Y>
+          <Z>13</Z>
+        </Vector3>
+        <Color3 name="Color">
+          <R>0.12</R>
+          <G>0.48</G>
+          <B>0.2</B>
+        </Color3>
+        <token name="Material">Grass</token>
+        <float name="Transparency">0</float>
+        <token name="TopSurface">Smooth</token>
+        <token name="BottomSurface">Smooth</token>
+        <token name="Shape">Ball</token>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX11">
+      <Properties>
+        <string name="Name">TreeTrunk2</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <bool name="Locked">false</bool>
+        <Vector3 name="Position">
+          <X>-60</X>
+          <Y>4</Y>
+          <Z>55</Z>
+        </Vector3>
+        <Vector3 name="Size">
+          <X>3</X>
+          <Y>10</Y>
+          <Z>3</Z>
+        </Vector3>
+        <Color3 name="Color">
+          <R>0.35</R>
+          <G>0.2</G>
+          <B>0.1</B>
+        </Color3>
+        <token name="Material">Wood</token>
+        <float name="Transparency">0</float>
+        <token name="TopSurface">Smooth</token>
+        <token name="BottomSurface">Smooth</token>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX12">
+      <Properties>
+        <string name="Name">TreeCanopy2</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <bool name="Locked">false</bool>
+        <Vector3 name="Position">
+          <X>-60</X>
+          <Y>12</Y>
+          <Z>55</Z>
+        </Vector3>
+        <Vector3 name="Size">
+          <X>13</X>
+          <Y>13</Y>
+          <Z>13</Z>
+        </Vector3>
+        <Color3 name="Color">
+          <R>0.12</R>
+          <G>0.48</G>
+          <B>0.2</B>
+        </Color3>
+        <token name="Material">Grass</token>
+        <float name="Transparency">0</float>
+        <token name="TopSurface">Smooth</token>
+        <token name="BottomSurface">Smooth</token>
+        <token name="Shape">Ball</token>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX13">
+      <Properties>
+        <string name="Name">TreeTrunk3</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <bool name="Locked">false</bool>
+        <Vector3 name="Position">
+          <X>65</X>
+          <Y>4</Y>
+          <Z>-60</Z>
+        </Vector3>
+        <Vector3 name="Size">
+          <X>3</X>
+          <Y>10</Y>
+          <Z>3</Z>
+        </Vector3>
+        <Color3 name="Color">
+          <R>0.35</R>
+          <G>0.2</G>
+          <B>0.1</B>
+        </Color3>
+        <token name="Material">Wood</token>
+        <float name="Transparency">0</float>
+        <token name="TopSurface">Smooth</token>
+        <token name="BottomSurface">Smooth</token>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX14">
+      <Properties>
+        <string name="Name">TreeCanopy3</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <bool name="Locked">false</bool>
+        <Vector3 name="Position">
+          <X>65</X>
+          <Y>12</Y>
+          <Z>-60</Z>
+        </Vector3>
+        <Vector3 name="Size">
+          <X>13</X>
+          <Y>13</Y>
+          <Z>13</Z>
+        </Vector3>
+        <Color3 name="Color">
+          <R>0.12</R>
+          <G>0.48</G>
+          <B>0.2</B>
+        </Color3>
+        <token name="Material">Grass</token>
+        <float name="Transparency">0</float>
+        <token name="TopSurface">Smooth</token>
+        <token name="BottomSurface">Smooth</token>
+        <token name="Shape">Ball</token>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX15">
+      <Properties>
+        <string name="Name">TreeTrunk4</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <bool name="Locked">false</bool>
+        <Vector3 name="Position">
+          <X>70</X>
+          <Y>4</Y>
+          <Z>55</Z>
+        </Vector3>
+        <Vector3 name="Size">
+          <X>3</X>
+          <Y>10</Y>
+          <Z>3</Z>
+        </Vector3>
+        <Color3 name="Color">
+          <R>0.35</R>
+          <G>0.2</G>
+          <B>0.1</B>
+        </Color3>
+        <token name="Material">Wood</token>
+        <float name="Transparency">0</float>
+        <token name="TopSurface">Smooth</token>
+        <token name="BottomSurface">Smooth</token>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX16">
+      <Properties>
+        <string name="Name">TreeCanopy4</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <bool name="Locked">false</bool>
+        <Vector3 name="Position">
+          <X>70</X>
+          <Y>12</Y>
+          <Z>55</Z>
+        </Vector3>
+        <Vector3 name="Size">
+          <X>13</X>
+          <Y>13</Y>
+          <Z>13</Z>
+        </Vector3>
+        <Color3 name="Color">
+          <R>0.12</R>
+          <G>0.48</G>
+          <B>0.2</B>
+        </Color3>
+        <token name="Material">Grass</token>
+        <float name="Transparency">0</float>
+        <token name="TopSurface">Smooth</token>
+        <token name="BottomSurface">Smooth</token>
+        <token name="Shape">Ball</token>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX17">
+      <Properties>
+        <string name="Name">TreeTrunk5</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <bool name="Locked">false</bool>
+        <Vector3 name="Position">
+          <X>-75</X>
+          <Y>4</Y>
+          <Z>5</Z>
+        </Vector3>
+        <Vector3 name="Size">
+          <X>3</X>
+          <Y>10</Y>
+          <Z>3</Z>
+        </Vector3>
+        <Color3 name="Color">
+          <R>0.35</R>
+          <G>0.2</G>
+          <B>0.1</B>
+        </Color3>
+        <token name="Material">Wood</token>
+        <float name="Transparency">0</float>
+        <token name="TopSurface">Smooth</token>
+        <token name="BottomSurface">Smooth</token>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX18">
+      <Properties>
+        <string name="Name">TreeCanopy5</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <bool name="Locked">false</bool>
+        <Vector3 name="Position">
+          <X>-75</X>
+          <Y>12</Y>
+          <Z>5</Z>
+        </Vector3>
+        <Vector3 name="Size">
+          <X>13</X>
+          <Y>13</Y>
+          <Z>13</Z>
+        </Vector3>
+        <Color3 name="Color">
+          <R>0.12</R>
+          <G>0.48</G>
+          <B>0.2</B>
+        </Color3>
+        <token name="Material">Grass</token>
+        <float name="Transparency">0</float>
+        <token name="TopSurface">Smooth</token>
+        <token name="BottomSurface">Smooth</token>
+        <token name="Shape">Ball</token>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX19">
+      <Properties>
+        <string name="Name">TreeTrunk6</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <bool name="Locked">false</bool>
+        <Vector3 name="Position">
+          <X>75</X>
+          <Y>4</Y>
+          <Z>0</Z>
+        </Vector3>
+        <Vector3 name="Size">
+          <X>3</X>
+          <Y>10</Y>
+          <Z>3</Z>
+        </Vector3>
+        <Color3 name="Color">
+          <R>0.35</R>
+          <G>0.2</G>
+          <B>0.1</B>
+        </Color3>
+        <token name="Material">Wood</token>
+        <float name="Transparency">0</float>
+        <token name="TopSurface">Smooth</token>
+        <token name="BottomSurface">Smooth</token>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX20">
+      <Properties>
+        <string name="Name">TreeCanopy6</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <bool name="Locked">false</bool>
+        <Vector3 name="Position">
+          <X>75</X>
+          <Y>12</Y>
+          <Z>0</Z>
+        </Vector3>
+        <Vector3 name="Size">
+          <X>13</X>
+          <Y>13</Y>
+          <Z>13</Z>
+        </Vector3>
+        <Color3 name="Color">
+          <R>0.12</R>
+          <G>0.48</G>
+          <B>0.2</B>
+        </Color3>
+        <token name="Material">Grass</token>
+        <float name="Transparency">0</float>
+        <token name="TopSurface">Smooth</token>
+        <token name="BottomSurface">Smooth</token>
+        <token name="Shape">Ball</token>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX21">
+      <Properties>
+        <string name="Name">TreeTrunk7</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <bool name="Locked">false</bool>
+        <Vector3 name="Position">
+          <X>-5</X>
+          <Y>4</Y>
+          <Z>72</Z>
+        </Vector3>
+        <Vector3 name="Size">
+          <X>3</X>
+          <Y>10</Y>
+          <Z>3</Z>
+        </Vector3>
+        <Color3 name="Color">
+          <R>0.35</R>
+          <G>0.2</G>
+          <B>0.1</B>
+        </Color3>
+        <token name="Material">Wood</token>
+        <float name="Transparency">0</float>
+        <token name="TopSurface">Smooth</token>
+        <token name="BottomSurface">Smooth</token>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX22">
+      <Properties>
+        <string name="Name">TreeCanopy7</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <bool name="Locked">false</bool>
+        <Vector3 name="Position">
+          <X>-5</X>
+          <Y>12</Y>
+          <Z>72</Z>
+        </Vector3>
+        <Vector3 name="Size">
+          <X>13</X>
+          <Y>13</Y>
+          <Z>13</Z>
+        </Vector3>
+        <Color3 name="Color">
+          <R>0.12</R>
+          <G>0.48</G>
+          <B>0.2</B>
+        </Color3>
+        <token name="Material">Grass</token>
+        <float name="Transparency">0</float>
+        <token name="TopSurface">Smooth</token>
+        <token name="BottomSurface">Smooth</token>
+        <token name="Shape">Ball</token>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX23">
+      <Properties>
+        <string name="Name">TreeTrunk8</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <bool name="Locked">false</bool>
+        <Vector3 name="Position">
+          <X>10</X>
+          <Y>4</Y>
+          <Z>-72</Z>
+        </Vector3>
+        <Vector3 name="Size">
+          <X>3</X>
+          <Y>10</Y>
+          <Z>3</Z>
+        </Vector3>
+        <Color3 name="Color">
+          <R>0.35</R>
+          <G>0.2</G>
+          <B>0.1</B>
+        </Color3>
+        <token name="Material">Wood</token>
+        <float name="Transparency">0</float>
+        <token name="TopSurface">Smooth</token>
+        <token name="BottomSurface">Smooth</token>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX24">
+      <Properties>
+        <string name="Name">TreeCanopy8</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <bool name="Locked">false</bool>
+        <Vector3 name="Position">
+          <X>10</X>
+          <Y>12</Y>
+          <Z>-72</Z>
+        </Vector3>
+        <Vector3 name="Size">
+          <X>13</X>
+          <Y>13</Y>
+          <Z>13</Z>
+        </Vector3>
+        <Color3 name="Color">
+          <R>0.12</R>
+          <G>0.48</G>
+          <B>0.2</B>
+        </Color3>
+        <token name="Material">Grass</token>
+        <float name="Transparency">0</float>
+        <token name="TopSurface">Smooth</token>
+        <token name="BottomSurface">Smooth</token>
+        <token name="Shape">Ball</token>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX25">
+      <Properties>
+        <string name="Name">Ocean</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <bool name="Locked">false</bool>
+        <Vector3 name="Position">
+          <X>0</X>
+          <Y>-8</Y>
+          <Z>0</Z>
+        </Vector3>
+        <Vector3 name="Size">
+          <X>1200</X>
+          <Y>2</Y>
+          <Z>1200</Z>
+        </Vector3>
+        <Color3 name="Color">
+          <R>0.08</R>
+          <G>0.42</G>
+          <B>0.72</B>
+        </Color3>
+        <token name="Material">Water</token>
+        <float name="Transparency">0</float>
+        <token name="TopSurface">Smooth</token>
+        <token name="BottomSurface">Smooth</token>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX26">
+      <Properties>
+        <string name="Name">FarIsland1</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <bool name="Locked">false</bool>
+        <Vector3 name="Position">
+          <X>250</X>
+          <Y>-3</Y>
+          <Z>100</Z>
+        </Vector3>
+        <Vector3 name="Size">
+          <X>95</X>
+          <Y>6</Y>
+          <Z>95</Z>
+        </Vector3>
+        <Color3 name="Color">
+          <R>0.25</R>
+          <G>0.58</G>
+          <B>0.32</B>
+        </Color3>
+        <token name="Material">Grass</token>
+        <float name="Transparency">0</float>
+        <token name="TopSurface">Smooth</token>
+        <token name="BottomSurface">Smooth</token>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX27">
+      <Properties>
+        <string name="Name">FarIslandSand1</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <bool name="Locked">false</bool>
+        <Vector3 name="Position">
+          <X>250</X>
+          <Y>-2.5</Y>
+          <Z>100</Z>
+        </Vector3>
+        <Vector3 name="Size">
+          <X>102</X>
+          <Y>1</Y>
+          <Z>102</Z>
+        </Vector3>
+        <Color3 name="Color">
+          <R>0.86</R>
+          <G>0.75</G>
+          <B>0.48</B>
+        </Color3>
+        <token name="Material">Sand</token>
+        <float name="Transparency">0</float>
+        <token name="TopSurface">Smooth</token>
+        <token name="BottomSurface">Smooth</token>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX28">
+      <Properties>
+        <string name="Name">FarIsland2</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <bool name="Locked">false</bool>
+        <Vector3 name="Position">
+          <X>-260</X>
+          <Y>-3</Y>
+          <Z>-130</Z>
+        </Vector3>
+        <Vector3 name="Size">
+          <X>95</X>
+          <Y>6</Y>
+          <Z>95</Z>
+        </Vector3>
+        <Color3 name="Color">
+          <R>0.25</R>
+          <G>0.58</G>
+          <B>0.32</B>
+        </Color3>
+        <token name="Material">Grass</token>
+        <float name="Transparency">0</float>
+        <token name="TopSurface">Smooth</token>
+        <token name="BottomSurface">Smooth</token>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX29">
+      <Properties>
+        <string name="Name">FarIslandSand2</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <bool name="Locked">false</bool>
+        <Vector3 name="Position">
+          <X>-260</X>
+          <Y>-2.5</Y>
+          <Z>-130</Z>
+        </Vector3>
+        <Vector3 name="Size">
+          <X>102</X>
+          <Y>1</Y>
+          <Z>102</Z>
+        </Vector3>
+        <Color3 name="Color">
+          <R>0.86</R>
+          <G>0.75</G>
+          <B>0.48</B>
+        </Color3>
+        <token name="Material">Sand</token>
+        <float name="Transparency">0</float>
+        <token name="TopSurface">Smooth</token>
+        <token name="BottomSurface">Smooth</token>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX30">
+      <Properties>
+        <string name="Name">FarIsland3</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <bool name="Locked">false</bool>
+        <Vector3 name="Position">
+          <X>320</X>
+          <Y>-3</Y>
+          <Z>-240</Z>
+        </Vector3>
+        <Vector3 name="Size">
+          <X>95</X>
+          <Y>6</Y>
+          <Z>95</Z>
+        </Vector3>
+        <Color3 name="Color">
+          <R>0.25</R>
+          <G>0.58</G>
+          <B>0.32</B>
+        </Color3>
+        <token name="Material">Grass</token>
+        <float name="Transparency">0</float>
+        <token name="TopSurface">Smooth</token>
+        <token name="BottomSurface">Smooth</token>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX31">
+      <Properties>
+        <string name="Name">FarIslandSand3</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <bool name="Locked">false</bool>
+        <Vector3 name="Position">
+          <X>320</X>
+          <Y>-2.5</Y>
+          <Z>-240</Z>
+        </Vector3>
+        <Vector3 name="Size">
+          <X>102</X>
+          <Y>1</Y>
+          <Z>102</Z>
+        </Vector3>
+        <Color3 name="Color">
+          <R>0.86</R>
+          <G>0.75</G>
+          <B>0.48</B>
+        </Color3>
+        <token name="Material">Sand</token>
+        <float name="Transparency">0</float>
+        <token name="TopSurface">Smooth</token>
+        <token name="BottomSurface">Smooth</token>
+      </Properties>
+    </Item>
+    <Item class="SpawnLocation" referent="RBXSpawn">
+      <Properties>
+        <string name="Name">PlayerSpawn</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+      </Properties>
+    </Item>
+    <Item class="SpawnLocation" referent="RBXSpawn">
+      <Properties>
+        <string name="Name">PlayerSpawn</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <Vector3 name="Position">
+          <X>0</X>
+          <Y>2</Y>
+          <Z>0</Z>
+        </Vector3>
+        <Vector3 name="Size">
+          <X>8</X>
+          <Y>1</Y>
+          <Z>8</Z>
+        </Vector3>
+        <Color3 name="Color">
+          <R>0.1</R>
+          <G>0.8</G>
+          <B>1</B>
+        </Color3>
+        <token name="Material">Neon</token>
+        <bool name="Neutral">true</bool>
+        <double name="Duration">0</double>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX36">
+      <Properties>
+        <string name="Name">WelcomePillar</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <bool name="Locked">false</bool>
+        <Vector3 name="Position">
+          <X>0</X>
+          <Y>7</Y>
+          <Z>-24</Z>
+        </Vector3>
+        <Vector3 name="Size">
+          <X>18</X>
+          <Y>10</Y>
+          <Z>2</Z>
+        </Vector3>
+        <Color3 name="Color">
+          <R>0.1</R>
+          <G>0.25</G>
+          <B>0.4</B>
+        </Color3>
+        <token name="Material">SmoothPlastic</token>
+        <float name="Transparency">0</float>
+        <token name="TopSurface">Smooth</token>
+        <token name="BottomSurface">Smooth</token>
+      </Properties>
+    </Item>
+  </Item>
+  <Item class="Lighting" referent="RBXLighting">
+    <Properties>
+      <string name="Name">Lighting</string>
+      <float name="Brightness">2.2</float>
+      <double name="ClockTime">14.5</double>
+      <float name="EnvironmentDiffuseScale">0.45</float>
+      <float name="EnvironmentSpecularScale">0.5</float>
+      <Color3 name="Ambient">
+        <R>0.45</R>
+        <G>0.5</G>
+        <B>0.62</B>
+      </Color3>
+      <Color3 name="OutdoorAmbient">
+        <R>0.55</R>
+        <G>0.62</G>
+        <B>0.72</B>
+      </Color3>
+    </Properties>
+  </Item>
+  <Item class="ServerScriptService" referent="RBXSSS">
+    <Properties>
+      <string name="Name">ServerScriptService</string>
+    </Properties>
+    <Item class="Script" referent="RBX32">
+      <Properties>
+        <string name="Name">GameSystems</string>
+        <ProtectedString name="Source">-- ISLAND SAGA: sistemas base de nivel, monedas, misiones y combate
+local Players = game:GetService("Players")
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local remote = Instance.new("RemoteEvent"); remote.Name = "CombatRequest"; remote.Parent = ReplicatedStorage
+local questRemote = Instance.new("RemoteEvent"); questRemote.Name = "QuestRequest"; questRemote.Parent = ReplicatedStorage
+
+local function setupPlayer(player)
+    local stats = Instance.new("Folder"); stats.Name = "leaderstats"; stats.Parent = player
+    local level = Instance.new("IntValue"); level.Name = "Level"; level.Value = 1; level.Parent = stats
+    local coins = Instance.new("IntValue"); coins.Name = "Coins"; coins.Value = 100; coins.Parent = stats
+    local xp = Instance.new("IntValue"); xp.Name = "XP"; xp.Value = 0; xp.Parent = player
+    local quest = Instance.new("StringValue"); quest.Name = "ActiveQuest"; quest.Value = ""; quest.Parent = player
+end
+Players.PlayerAdded:Connect(setupPlayer)
+
+local function reward(player, amount)
+    local stats, xp = player:FindFirstChild("leaderstats"), player:FindFirstChild("XP")
+    if not stats or not xp then return end
+    xp.Value += amount; stats.Coins.Value += math.max(10, amount * 2)
+    local needed = stats.Level.Value * 100
+    while xp.Value &gt;= needed do
+        xp.Value -= needed; stats.Level.Value += 1; needed = stats.Level.Value * 100
+    end
+end
+
+questRemote.OnServerEvent:Connect(function(player, action)
+    if action == "Start" then player.ActiveQuest.Value = "Defeat 3 training dummies"
+    elseif action == "Complete" and player.ActiveQuest.Value == "Defeat 3 training dummies" then
+        reward(player, 50); player.ActiveQuest.Value = ""
+    end
+end)
+
+remote.OnServerEvent:Connect(function(player, target)
+    if typeof(target) ~= "Instance" or not target:IsA("Model") then return end
+    local character = player.Character
+    local rootPart = character and character:FindFirstChild("HumanoidRootPart")
+    local targetRoot, humanoid = target:FindFirstChild("HumanoidRootPart"), target:FindFirstChildOfClass("Humanoid")
+    if not rootPart or not targetRoot or not humanoid then return end
+    if (rootPart.Position - targetRoot.Position).Magnitude &gt; 13 or humanoid.Health &lt;= 0 then return end
+    humanoid:TakeDamage(20)
+    if humanoid.Health &lt;= 0 and not target:GetAttribute("Rewarded") then
+        target:SetAttribute("Rewarded", true); reward(player, 25)
+    end
+end)
+
+local function makeDummy(name, position)
+    local model = Instance.new("Model"); model.Name = name; model.Parent = workspace
+    local root = Instance.new("Part"); root.Name = "HumanoidRootPart"; root.Size = Vector3.new(2,2,1)
+    root.Position = position; root.Anchored = true; root.Transparency = 1; root.Parent = model
+    local body = Instance.new("Part"); body.Name = "Torso"; body.Size = Vector3.new(2,2,1)
+    body.Position = position + Vector3.new(0,1.5,0); body.Anchored = true
+    body.Color = Color3.fromRGB(80,155,210); body.Parent = model
+    local head = Instance.new("Part"); head.Name = "Head"; head.Shape = Enum.PartType.Ball
+    head.Size = Vector3.new(1.4,1.4,1.4); head.Position = position + Vector3.new(0,3.2,0)
+    head.Anchored = true; head.Color = Color3.fromRGB(235,195,155); head.Parent = model
+    local hum = Instance.new("Humanoid"); hum.MaxHealth = 100; hum.Health = 100; hum.Parent = model
+    model.PrimaryPart = root
+end
+makeDummy("TrainingDummyA", Vector3.new(18,3,18))
+makeDummy("TrainingDummyB", Vector3.new(24,3,18))
+makeDummy("TrainingDummyC", Vector3.new(18,3,25))
+</ProtectedString>
+      </Properties>
+    </Item>
+  </Item>
+  <Item class="StarterPack" referent="RBXStarterPack">
+    <Properties>
+      <string name="Name">StarterPack</string>
+    </Properties>
+    <Item class="Tool" referent="RBXSwordTool">
+      <Properties>
+        <string name="Name">Azure Katana</string>
+        <bool name="RequiresHandle">true</bool>
+        <bool name="CanBeDropped">false</bool>
+      </Properties>
+      <Item class="Part" referent="RBX33">
+        <Properties>
+          <string name="Name">Handle</string>
+          <bool name="Anchored">true</bool>
+          <bool name="CanCollide">true</bool>
+          <bool name="Locked">false</bool>
+          <Vector3 name="Position">
+            <X>0</X>
+            <Y>0</Y>
+            <Z>0</Z>
+          </Vector3>
+          <Vector3 name="Size">
+            <X>1</X>
+            <Y>4</Y>
+            <Z>1</Z>
+          </Vector3>
+          <Color3 name="Color">
+            <R>0.15</R>
+            <G>0.75</G>
+            <B>1</B>
+          </Color3>
+          <token name="Material">Metal</token>
+          <float name="Transparency">0</float>
+          <token name="TopSurface">Smooth</token>
+          <token name="BottomSurface">Smooth</token>
+        </Properties>
+      </Item>
+      <Item class="LocalScript" referent="RBX34">
+        <Properties>
+          <string name="Name">SwordClient</string>
+          <ProtectedString name="Source">local tool = script.Parent
+local Players = game:GetService("Players")
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local remote = ReplicatedStorage:WaitForChild("CombatRequest")
+local player = Players.LocalPlayer
+local cooldown = false
+tool.Activated:Connect(function()
+    if cooldown then return end
+    cooldown = true
+    local character = player.Character
+    local root = character and character:FindFirstChild("HumanoidRootPart")
+    if root then
+        local closest, distance = nil, 13
+        for _, obj in ipairs(workspace:GetChildren()) do
+            if obj:IsA("Model") and obj ~= character then
+                local hum, targetRoot = obj:FindFirstChildOfClass("Humanoid"), obj:FindFirstChild("HumanoidRootPart")
+                if hum and targetRoot then
+                    local d = (root.Position - targetRoot.Position).Magnitude
+                    if d &lt; distance then closest, distance = obj, d end
+                end
+            end
+        end
+        if closest then remote:FireServer(closest) end
+    end
+    task.wait(0.65); cooldown = false
+end)
+</ProtectedString>
+        </Properties>
+      </Item>
+    </Item>
+  </Item>
+  <Item class="StarterGui" referent="RBXStarterGui">
+    <Properties>
+      <string name="Name">StarterGui</string>
+    </Properties>
+    <Item class="ScreenGui" referent="RBXHUD">
+      <Properties>
+        <string name="Name">IslandSagaHUD</string>
+        <bool name="ResetOnSpawn">false</bool>
+      </Properties>
+      <Item class="TextLabel" referent="RBXTitle">
+        <Properties>
+          <string name="Name">Title</string>
+          <string name="Text">ISLAND SAGA  •  FIRST VOYAGE</string>
+          <UDim2 name="Size">
+            <X>
+              <S>0</S>
+              <O>420</O>
+            </X>
+            <Y>
+              <S>0</S>
+              <O>54</O>
+            </Y>
+          </UDim2>
+          <UDim2 name="Position">
+            <X>
+              <S>0</S>
+              <O>22</O>
+            </X>
+            <Y>
+              <S>0</S>
+              <O>20</O>
+            </Y>
+          </UDim2>
+          <Color3 name="BackgroundColor3">
+            <R>0.05</R>
+            <G>0.12</G>
+            <B>0.22</B>
+          </Color3>
+          <float name="BackgroundTransparency">0.12</float>
+          <Color3 name="TextColor3">
+            <R>0.55</R>
+            <G>0.9</G>
+            <B>1</B>
+          </Color3>
+          <bool name="TextScaled">true</bool>
+          <token name="Font">GothamBold</token>
+        </Properties>
+      </Item>
+      <Item class="TextLabel" referent="RBXHint">
+        <Properties>
+          <string name="Name">Hint</string>
+          <string name="Text">Explora • Entrena • Sube de nivel</string>
+          <UDim2 name="Size">
+            <X>
+              <S>0</S>
+              <O>360</O>
+            </X>
+            <Y>
+              <S>0</S>
+              <O>34</O>
+            </Y>
+          </UDim2>
+          <UDim2 name="Position">
+            <X>
+              <S>0</S>
+              <O>24</O>
+            </X>
+            <Y>
+              <S>0</S>
+              <O>82</O>
+            </Y>
+          </UDim2>
+          <float name="BackgroundTransparency">1</float>
+          <Color3 name="TextColor3">
+            <R>1</R>
+            <G>1</G>
+            <B>1</B>
+          </Color3>
+          <bool name="TextScaled">true</bool>
+          <token name="Font">GothamMedium</token>
+        </Properties>
+      </Item>
+      <Item class="LocalScript" referent="RBX35">
+        <Properties>
+          <string name="Name">HUDClient</string>
+          <ProtectedString name="Source">local Players = game:GetService("Players")
+local player = Players.LocalPlayer
+local gui = script.Parent
+local hint = gui:WaitForChild("Hint")
+local function refresh()
+    local stats, xp = player:FindFirstChild("leaderstats"), player:FindFirstChild("XP")
+    if stats and xp then hint.Text = "LEVEL " .. stats.Level.Value .. "   •   " .. stats.Coins.Value .. " COINS   •   " .. xp.Value .. " XP" end
+end
+task.spawn(function()
+    local stats = player:WaitForChild("leaderstats"); local xp = player:WaitForChild("XP")
+    stats.Level.Changed:Connect(refresh); stats.Coins.Changed:Connect(refresh); xp.Changed:Connect(refresh); refresh()
+end)
+</ProtectedString>
+        </Properties>
+      </Item>
+    </Item>
+  </Item>
+</roblox>
