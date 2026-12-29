@@ -1,0 +1,1141 @@
+<?xml version='1.0' encoding='utf-8'?>
+<roblox version="4">
+  <External>null</External>
+  <External>null</External>
+  <Item class="Workspace" referent="RBX0">
+    <Properties>
+      <string name="Name">Workspace</string>
+    </Properties>
+    <Item class="Model" referent="RBX1">
+      <Properties>
+        <string name="Name">FRUTA VENENO - 3D</string>
+        <Ref name="PrimaryPart">RBX2</Ref>
+      </Properties>
+      <Item class="Part" referent="RBX2">
+        <Properties>
+          <string name="Name">Cuerpo Veneno</string>
+          <bool name="Anchored">true</bool>
+          <bool name="CanCollide">false</bool>
+          <bool name="CanTouch">false</bool>
+          <bool name="CanQuery">false</bool>
+          <CoordinateFrame name="CFrame">
+            <X>0</X>
+            <Y>6</Y>
+            <Z>0</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <Vector3 name="Size">
+            <X>3.25</X>
+            <Y>3.55</Y>
+            <Z>3.05</Z>
+          </Vector3>
+          <Color3uint8 name="Color">(85, 205, 65)</Color3uint8>
+          <token name="Shape">0</token>
+          <token name="Material">256</token>
+          <float name="Transparency">0</float>
+          <float name="Reflectance">0.12</float>
+          <bool name="CastShadow">true</bool>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX3">
+        <Properties>
+          <string name="Name">Veta toxica 1</string>
+          <bool name="Anchored">true</bool>
+          <bool name="CanCollide">false</bool>
+          <bool name="CanTouch">false</bool>
+          <bool name="CanQuery">false</bool>
+          <CoordinateFrame name="CFrame">
+            <X>1.48</X>
+            <Y>6.0</Y>
+            <Z>0.0</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <Vector3 name="Size">
+            <X>0.52</X>
+            <Y>0.82</Y>
+            <Z>0.2</Z>
+          </Vector3>
+          <Color3uint8 name="Color">(115, 48, 160)</Color3uint8>
+          <token name="Shape">0</token>
+          <token name="Material">272</token>
+          <float name="Transparency">0.05</float>
+          <float name="Reflectance">0.12</float>
+          <bool name="CastShadow">true</bool>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX4">
+        <Properties>
+          <string name="Name">Veta toxica 2</string>
+          <bool name="Anchored">true</bool>
+          <bool name="CanCollide">false</bool>
+          <bool name="CanTouch">false</bool>
+          <bool name="CanQuery">false</bool>
+          <CoordinateFrame name="CFrame">
+            <X>1.2817175976009694</X>
+            <Y>6.3290896534380865</Y>
+            <Z>0.6899999999999998</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <Vector3 name="Size">
+            <X>0.52</X>
+            <Y>0.82</Y>
+            <Z>0.2</Z>
+          </Vector3>
+          <Color3uint8 name="Color">(115, 48, 160)</Color3uint8>
+          <token name="Shape">0</token>
+          <token name="Material">272</token>
+          <float name="Transparency">0.05</float>
+          <float name="Reflectance">0.12</float>
+          <bool name="CastShadow">true</bool>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX5">
+        <Properties>
+          <string name="Name">Veta toxica 3</string>
+          <bool name="Anchored">true</bool>
+          <bool name="CanCollide">false</bool>
+          <bool name="CanTouch">false</bool>
+          <bool name="CanQuery">false</bool>
+          <CoordinateFrame name="CFrame">
+            <X>0.7400000000000001</X>
+            <Y>6.3290896534380865</Y>
+            <Z>1.195115057222525</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <Vector3 name="Size">
+            <X>0.52</X>
+            <Y>0.82</Y>
+            <Z>0.2</Z>
+          </Vector3>
+          <Color3uint8 name="Color">(115, 48, 160)</Color3uint8>
+          <token name="Shape">0</token>
+          <token name="Material">272</token>
+          <float name="Transparency">0.05</float>
+          <float name="Reflectance">0.12</float>
+          <bool name="CastShadow">true</bool>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX6">
+        <Properties>
+          <string name="Name">Veta toxica 4</string>
+          <bool name="Anchored">true</bool>
+          <bool name="CanCollide">false</bool>
+          <bool name="CanTouch">false</bool>
+          <bool name="CanQuery">false</bool>
+          <CoordinateFrame name="CFrame">
+            <X>9.062386313690413e-17</X>
+            <Y>6.0</Y>
+            <Z>1.38</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <Vector3 name="Size">
+            <X>0.52</X>
+            <Y>0.82</Y>
+            <Z>0.2</Z>
+          </Vector3>
+          <Color3uint8 name="Color">(115, 48, 160)</Color3uint8>
+          <token name="Shape">0</token>
+          <token name="Material">272</token>
+          <float name="Transparency">0.05</float>
+          <float name="Reflectance">0.12</float>
+          <bool name="CastShadow">true</bool>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX7">
+        <Properties>
+          <string name="Name">Veta toxica 5</string>
+          <bool name="Anchored">true</bool>
+          <bool name="CanCollide">false</bool>
+          <bool name="CanTouch">false</bool>
+          <bool name="CanQuery">false</bool>
+          <CoordinateFrame name="CFrame">
+            <X>-0.7399999999999997</X>
+            <Y>5.6709103465619135</Y>
+            <Z>1.1951150572225253</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <Vector3 name="Size">
+            <X>0.52</X>
+            <Y>0.82</Y>
+            <Z>0.2</Z>
+          </Vector3>
+          <Color3uint8 name="Color">(115, 48, 160)</Color3uint8>
+          <token name="Shape">0</token>
+          <token name="Material">272</token>
+          <float name="Transparency">0.05</float>
+          <float name="Reflectance">0.12</float>
+          <bool name="CastShadow">true</bool>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX8">
+        <Properties>
+          <string name="Name">Veta toxica 6</string>
+          <bool name="Anchored">true</bool>
+          <bool name="CanCollide">false</bool>
+          <bool name="CanTouch">false</bool>
+          <bool name="CanQuery">false</bool>
+          <CoordinateFrame name="CFrame">
+            <X>-1.2817175976009694</X>
+            <Y>5.6709103465619135</Y>
+            <Z>0.6899999999999998</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <Vector3 name="Size">
+            <X>0.52</X>
+            <Y>0.82</Y>
+            <Z>0.2</Z>
+          </Vector3>
+          <Color3uint8 name="Color">(115, 48, 160)</Color3uint8>
+          <token name="Shape">0</token>
+          <token name="Material">272</token>
+          <float name="Transparency">0.05</float>
+          <float name="Reflectance">0.12</float>
+          <bool name="CastShadow">true</bool>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX9">
+        <Properties>
+          <string name="Name">Veta toxica 7</string>
+          <bool name="Anchored">true</bool>
+          <bool name="CanCollide">false</bool>
+          <bool name="CanTouch">false</bool>
+          <bool name="CanQuery">false</bool>
+          <CoordinateFrame name="CFrame">
+            <X>-1.48</X>
+            <Y>6.0</Y>
+            <Z>1.6900125828233474e-16</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <Vector3 name="Size">
+            <X>0.52</X>
+            <Y>0.82</Y>
+            <Z>0.2</Z>
+          </Vector3>
+          <Color3uint8 name="Color">(115, 48, 160)</Color3uint8>
+          <token name="Shape">0</token>
+          <token name="Material">272</token>
+          <float name="Transparency">0.05</float>
+          <float name="Reflectance">0.12</float>
+          <bool name="CastShadow">true</bool>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX10">
+        <Properties>
+          <string name="Name">Veta toxica 8</string>
+          <bool name="Anchored">true</bool>
+          <bool name="CanCollide">false</bool>
+          <bool name="CanTouch">false</bool>
+          <bool name="CanQuery">false</bool>
+          <CoordinateFrame name="CFrame">
+            <X>-1.2817175976009694</X>
+            <Y>6.3290896534380865</Y>
+            <Z>-0.6899999999999996</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <Vector3 name="Size">
+            <X>0.52</X>
+            <Y>0.82</Y>
+            <Z>0.2</Z>
+          </Vector3>
+          <Color3uint8 name="Color">(115, 48, 160)</Color3uint8>
+          <token name="Shape">0</token>
+          <token name="Material">272</token>
+          <float name="Transparency">0.05</float>
+          <float name="Reflectance">0.12</float>
+          <bool name="CastShadow">true</bool>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX11">
+        <Properties>
+          <string name="Name">Veta toxica 9</string>
+          <bool name="Anchored">true</bool>
+          <bool name="CanCollide">false</bool>
+          <bool name="CanTouch">false</bool>
+          <bool name="CanQuery">false</bool>
+          <CoordinateFrame name="CFrame">
+            <X>-0.7400000000000007</X>
+            <Y>6.3290896534380865</Y>
+            <Z>-1.1951150572225249</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <Vector3 name="Size">
+            <X>0.52</X>
+            <Y>0.82</Y>
+            <Z>0.2</Z>
+          </Vector3>
+          <Color3uint8 name="Color">(115, 48, 160)</Color3uint8>
+          <token name="Shape">0</token>
+          <token name="Material">272</token>
+          <float name="Transparency">0.05</float>
+          <float name="Reflectance">0.12</float>
+          <bool name="CastShadow">true</bool>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX12">
+        <Properties>
+          <string name="Name">Veta toxica 10</string>
+          <bool name="Anchored">true</bool>
+          <bool name="CanCollide">false</bool>
+          <bool name="CanTouch">false</bool>
+          <bool name="CanQuery">false</bool>
+          <CoordinateFrame name="CFrame">
+            <X>-2.718715894107124e-16</X>
+            <Y>6.0</Y>
+            <Z>-1.38</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <Vector3 name="Size">
+            <X>0.52</X>
+            <Y>0.82</Y>
+            <Z>0.2</Z>
+          </Vector3>
+          <Color3uint8 name="Color">(115, 48, 160)</Color3uint8>
+          <token name="Shape">0</token>
+          <token name="Material">272</token>
+          <float name="Transparency">0.05</float>
+          <float name="Reflectance">0.12</float>
+          <bool name="CastShadow">true</bool>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX13">
+        <Properties>
+          <string name="Name">Veta toxica 11</string>
+          <bool name="Anchored">true</bool>
+          <bool name="CanCollide">false</bool>
+          <bool name="CanTouch">false</bool>
+          <bool name="CanQuery">false</bool>
+          <CoordinateFrame name="CFrame">
+            <X>0.7400000000000001</X>
+            <Y>5.6709103465619135</Y>
+            <Z>-1.195115057222525</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <Vector3 name="Size">
+            <X>0.52</X>
+            <Y>0.82</Y>
+            <Z>0.2</Z>
+          </Vector3>
+          <Color3uint8 name="Color">(115, 48, 160)</Color3uint8>
+          <token name="Shape">0</token>
+          <token name="Material">272</token>
+          <float name="Transparency">0.05</float>
+          <float name="Reflectance">0.12</float>
+          <bool name="CastShadow">true</bool>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX14">
+        <Properties>
+          <string name="Name">Veta toxica 12</string>
+          <bool name="Anchored">true</bool>
+          <bool name="CanCollide">false</bool>
+          <bool name="CanTouch">false</bool>
+          <bool name="CanQuery">false</bool>
+          <CoordinateFrame name="CFrame">
+            <X>1.2817175976009687</X>
+            <Y>5.6709103465619135</Y>
+            <Z>-0.6900000000000006</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <Vector3 name="Size">
+            <X>0.52</X>
+            <Y>0.82</Y>
+            <Z>0.2</Z>
+          </Vector3>
+          <Color3uint8 name="Color">(115, 48, 160)</Color3uint8>
+          <token name="Shape">0</token>
+          <token name="Material">272</token>
+          <float name="Transparency">0.05</float>
+          <float name="Reflectance">0.12</float>
+          <bool name="CastShadow">true</bool>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX15">
+        <Properties>
+          <string name="Name">Corona superior</string>
+          <bool name="Anchored">true</bool>
+          <bool name="CanCollide">false</bool>
+          <bool name="CanTouch">false</bool>
+          <bool name="CanQuery">false</bool>
+          <CoordinateFrame name="CFrame">
+            <X>0</X>
+            <Y>7.72</Y>
+            <Z>0</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <Vector3 name="Size">
+            <X>1.05</X>
+            <Y>0.42</Y>
+            <Z>1.0</Z>
+          </Vector3>
+          <Color3uint8 name="Color">(48, 130, 48)</Color3uint8>
+          <token name="Shape">0</token>
+          <token name="Material">272</token>
+          <float name="Transparency">0</float>
+          <float name="Reflectance">0.12</float>
+          <bool name="CastShadow">true</bool>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX16">
+        <Properties>
+          <string name="Name">Tallo</string>
+          <bool name="Anchored">true</bool>
+          <bool name="CanCollide">false</bool>
+          <bool name="CanTouch">false</bool>
+          <bool name="CanQuery">false</bool>
+          <CoordinateFrame name="CFrame">
+            <X>0.05</X>
+            <Y>8.25</Y>
+            <Z>0</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <Vector3 name="Size">
+            <X>0.38</X>
+            <Y>1.0</Y>
+            <Z>0.38</Z>
+          </Vector3>
+          <Color3uint8 name="Color">(65, 125, 45)</Color3uint8>
+          <token name="Shape">0</token>
+          <token name="Material">256</token>
+          <float name="Transparency">0</float>
+          <float name="Reflectance">0.12</float>
+          <bool name="CastShadow">true</bool>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX17">
+        <Properties>
+          <string name="Name">Hoja izquierda</string>
+          <bool name="Anchored">true</bool>
+          <bool name="CanCollide">false</bool>
+          <bool name="CanTouch">false</bool>
+          <bool name="CanQuery">false</bool>
+          <CoordinateFrame name="CFrame">
+            <X>-0.55</X>
+            <Y>8.35</Y>
+            <Z>0</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <Vector3 name="Size">
+            <X>0.95</X>
+            <Y>0.24</Y>
+            <Z>0.48</Z>
+          </Vector3>
+          <Color3uint8 name="Color">(105, 220, 70)</Color3uint8>
+          <token name="Shape">0</token>
+          <token name="Material">256</token>
+          <float name="Transparency">0</float>
+          <float name="Reflectance">0.12</float>
+          <bool name="CastShadow">true</bool>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX18">
+        <Properties>
+          <string name="Name">Hoja derecha</string>
+          <bool name="Anchored">true</bool>
+          <bool name="CanCollide">false</bool>
+          <bool name="CanTouch">false</bool>
+          <bool name="CanQuery">false</bool>
+          <CoordinateFrame name="CFrame">
+            <X>0.55</X>
+            <Y>8.42</Y>
+            <Z>0</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <Vector3 name="Size">
+            <X>0.78</X>
+            <Y>0.22</Y>
+            <Z>0.42</Z>
+          </Vector3>
+          <Color3uint8 name="Color">(70, 170, 55)</Color3uint8>
+          <token name="Shape">0</token>
+          <token name="Material">256</token>
+          <float name="Transparency">0</float>
+          <float name="Reflectance">0.12</float>
+          <bool name="CastShadow">true</bool>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX19">
+        <Properties>
+          <string name="Name">Espina brillante 1</string>
+          <bool name="Anchored">true</bool>
+          <bool name="CanCollide">false</bool>
+          <bool name="CanTouch">false</bool>
+          <bool name="CanQuery">false</bool>
+          <CoordinateFrame name="CFrame">
+            <X>1.5244</X>
+            <Y>6.35</Y>
+            <Z>0.0</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <Vector3 name="Size">
+            <X>0.38</X>
+            <Y>0.38</Y>
+            <Z>0.38</Z>
+          </Vector3>
+          <Color3uint8 name="Color">(180, 255, 65)</Color3uint8>
+          <token name="Shape">0</token>
+          <token name="Material">272</token>
+          <float name="Transparency">0</float>
+          <float name="Reflectance">0.12</float>
+          <bool name="CastShadow">true</bool>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX20">
+        <Properties>
+          <string name="Name">Espina brillante 2</string>
+          <bool name="Anchored">true</bool>
+          <bool name="CanCollide">false</bool>
+          <bool name="CanTouch">false</bool>
+          <bool name="CanQuery">false</bool>
+          <CoordinateFrame name="CFrame">
+            <X>1.23326550622517</X>
+            <Y>5.891844051968769</Y>
+            <Z>0.8596947100029713</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <Vector3 name="Size">
+            <X>0.38</X>
+            <Y>0.38</Y>
+            <Z>0.38</Z>
+          </Vector3>
+          <Color3uint8 name="Color">(180, 255, 65)</Color3uint8>
+          <token name="Shape">0</token>
+          <token name="Material">272</token>
+          <float name="Transparency">0</float>
+          <float name="Reflectance">0.12</float>
+          <bool name="CastShadow">true</bool>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX21">
+        <Properties>
+          <string name="Name">Espina brillante 3</string>
+          <bool name="Anchored">true</bool>
+          <bool name="CanCollide">false</bool>
+          <bool name="CanTouch">false</bool>
+          <bool name="CanQuery">false</bool>
+          <CoordinateFrame name="CFrame">
+            <X>0.4710655062251699</X>
+            <Y>5.716844051968768</Y>
+            <Z>1.3910152607332915</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <Vector3 name="Size">
+            <X>0.38</X>
+            <Y>0.38</Y>
+            <Z>0.38</Z>
+          </Vector3>
+          <Color3uint8 name="Color">(180, 255, 65)</Color3uint8>
+          <token name="Shape">0</token>
+          <token name="Material">272</token>
+          <float name="Transparency">0</float>
+          <float name="Reflectance">0.12</float>
+          <bool name="CastShadow">true</bool>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX22">
+        <Properties>
+          <string name="Name">Espina brillante 4</string>
+          <bool name="Anchored">true</bool>
+          <bool name="CanCollide">false</bool>
+          <bool name="CanTouch">false</bool>
+          <bool name="CanQuery">false</bool>
+          <CoordinateFrame name="CFrame">
+            <X>-0.47106550622516974</X>
+            <Y>6.283155948031231</Y>
+            <Z>1.3910152607332917</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <Vector3 name="Size">
+            <X>0.38</X>
+            <Y>0.38</Y>
+            <Z>0.38</Z>
+          </Vector3>
+          <Color3uint8 name="Color">(180, 255, 65)</Color3uint8>
+          <token name="Shape">0</token>
+          <token name="Material">272</token>
+          <float name="Transparency">0</float>
+          <float name="Reflectance">0.12</float>
+          <bool name="CastShadow">true</bool>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX23">
+        <Properties>
+          <string name="Name">Espina brillante 5</string>
+          <bool name="Anchored">true</bool>
+          <bool name="CanCollide">false</bool>
+          <bool name="CanTouch">false</bool>
+          <bool name="CanQuery">false</bool>
+          <CoordinateFrame name="CFrame">
+            <X>-1.2332655062251698</X>
+            <Y>6.108155948031231</Y>
+            <Z>0.8596947100029714</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <Vector3 name="Size">
+            <X>0.38</X>
+            <Y>0.38</Y>
+            <Z>0.38</Z>
+          </Vector3>
+          <Color3uint8 name="Color">(180, 255, 65)</Color3uint8>
+          <token name="Shape">0</token>
+          <token name="Material">272</token>
+          <float name="Transparency">0</float>
+          <float name="Reflectance">0.12</float>
+          <bool name="CastShadow">true</bool>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX24">
+        <Properties>
+          <string name="Name">Espina brillante 6</string>
+          <bool name="Anchored">true</bool>
+          <bool name="CanCollide">false</bool>
+          <bool name="CanTouch">false</bool>
+          <bool name="CanQuery">false</bool>
+          <CoordinateFrame name="CFrame">
+            <X>-1.5244</X>
+            <Y>5.65</Y>
+            <Z>1.7911684084329188e-16</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <Vector3 name="Size">
+            <X>0.38</X>
+            <Y>0.38</Y>
+            <Z>0.38</Z>
+          </Vector3>
+          <Color3uint8 name="Color">(180, 255, 65)</Color3uint8>
+          <token name="Shape">0</token>
+          <token name="Material">272</token>
+          <float name="Transparency">0</float>
+          <float name="Reflectance">0.12</float>
+          <bool name="CastShadow">true</bool>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX25">
+        <Properties>
+          <string name="Name">Espina brillante 7</string>
+          <bool name="Anchored">true</bool>
+          <bool name="CanCollide">false</bool>
+          <bool name="CanTouch">false</bool>
+          <bool name="CanQuery">false</bool>
+          <CoordinateFrame name="CFrame">
+            <X>-1.23326550622517</X>
+            <Y>6.108155948031231</Y>
+            <Z>-0.8596947100029709</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <Vector3 name="Size">
+            <X>0.38</X>
+            <Y>0.38</Y>
+            <Z>0.38</Z>
+          </Vector3>
+          <Color3uint8 name="Color">(180, 255, 65)</Color3uint8>
+          <token name="Shape">0</token>
+          <token name="Material">272</token>
+          <float name="Transparency">0</float>
+          <float name="Reflectance">0.12</float>
+          <bool name="CastShadow">true</bool>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX26">
+        <Properties>
+          <string name="Name">Espina brillante 8</string>
+          <bool name="Anchored">true</bool>
+          <bool name="CanCollide">false</bool>
+          <bool name="CanTouch">false</bool>
+          <bool name="CanQuery">false</bool>
+          <CoordinateFrame name="CFrame">
+            <X>-0.47106550622517007</X>
+            <Y>6.283155948031232</Y>
+            <Z>-1.3910152607332915</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <Vector3 name="Size">
+            <X>0.38</X>
+            <Y>0.38</Y>
+            <Z>0.38</Z>
+          </Vector3>
+          <Color3uint8 name="Color">(180, 255, 65)</Color3uint8>
+          <token name="Shape">0</token>
+          <token name="Material">272</token>
+          <float name="Transparency">0</float>
+          <float name="Reflectance">0.12</float>
+          <bool name="CastShadow">true</bool>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX27">
+        <Properties>
+          <string name="Name">Espina brillante 9</string>
+          <bool name="Anchored">true</bool>
+          <bool name="CanCollide">false</bool>
+          <bool name="CanTouch">false</bool>
+          <bool name="CanQuery">false</bool>
+          <CoordinateFrame name="CFrame">
+            <X>0.4710655062251696</X>
+            <Y>5.716844051968769</Y>
+            <Z>-1.3910152607332917</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <Vector3 name="Size">
+            <X>0.38</X>
+            <Y>0.38</Y>
+            <Z>0.38</Z>
+          </Vector3>
+          <Color3uint8 name="Color">(180, 255, 65)</Color3uint8>
+          <token name="Shape">0</token>
+          <token name="Material">272</token>
+          <float name="Transparency">0</float>
+          <float name="Reflectance">0.12</float>
+          <bool name="CastShadow">true</bool>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX28">
+        <Properties>
+          <string name="Name">Espina brillante 10</string>
+          <bool name="Anchored">true</bool>
+          <bool name="CanCollide">false</bool>
+          <bool name="CanTouch">false</bool>
+          <bool name="CanQuery">false</bool>
+          <CoordinateFrame name="CFrame">
+            <X>1.2332655062251698</X>
+            <Y>5.891844051968768</Y>
+            <Z>-0.8596947100029716</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <Vector3 name="Size">
+            <X>0.38</X>
+            <Y>0.38</Y>
+            <Z>0.38</Z>
+          </Vector3>
+          <Color3uint8 name="Color">(180, 255, 65)</Color3uint8>
+          <token name="Shape">0</token>
+          <token name="Material">272</token>
+          <float name="Transparency">0</float>
+          <float name="Reflectance">0.12</float>
+          <bool name="CastShadow">true</bool>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX29">
+        <Properties>
+          <string name="Name">Gota venenosa 1</string>
+          <bool name="Anchored">true</bool>
+          <bool name="CanCollide">false</bool>
+          <bool name="CanTouch">false</bool>
+          <bool name="CanQuery">false</bool>
+          <CoordinateFrame name="CFrame">
+            <X>-1.0</X>
+            <Y>4.55</Y>
+            <Z>0.5</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <Vector3 name="Size">
+            <X>0.28</X>
+            <Y>0.48</Y>
+            <Z>0.28</Z>
+          </Vector3>
+          <Color3uint8 name="Color">(145, 255, 50)</Color3uint8>
+          <token name="Shape">0</token>
+          <token name="Material">272</token>
+          <float name="Transparency">0.08</float>
+          <float name="Reflectance">0.12</float>
+          <bool name="CastShadow">true</bool>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX30">
+        <Properties>
+          <string name="Name">Gota venenosa 2</string>
+          <bool name="Anchored">true</bool>
+          <bool name="CanCollide">false</bool>
+          <bool name="CanTouch">false</bool>
+          <bool name="CanQuery">false</bool>
+          <CoordinateFrame name="CFrame">
+            <X>0.7</X>
+            <Y>4.5</Y>
+            <Z>-0.8</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <Vector3 name="Size">
+            <X>0.28</X>
+            <Y>0.48</Y>
+            <Z>0.28</Z>
+          </Vector3>
+          <Color3uint8 name="Color">(145, 255, 50)</Color3uint8>
+          <token name="Shape">0</token>
+          <token name="Material">272</token>
+          <float name="Transparency">0.08</float>
+          <float name="Reflectance">0.12</float>
+          <bool name="CastShadow">true</bool>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX31">
+        <Properties>
+          <string name="Name">Gota venenosa 3</string>
+          <bool name="Anchored">true</bool>
+          <bool name="CanCollide">false</bool>
+          <bool name="CanTouch">false</bool>
+          <bool name="CanQuery">false</bool>
+          <CoordinateFrame name="CFrame">
+            <X>1.05</X>
+            <Y>5.0</Y>
+            <Z>0.65</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <Vector3 name="Size">
+            <X>0.28</X>
+            <Y>0.48</Y>
+            <Z>0.28</Z>
+          </Vector3>
+          <Color3uint8 name="Color">(145, 255, 50)</Color3uint8>
+          <token name="Shape">0</token>
+          <token name="Material">272</token>
+          <float name="Transparency">0.08</float>
+          <float name="Reflectance">0.12</float>
+          <bool name="CastShadow">true</bool>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX32">
+        <Properties>
+          <string name="Name">Gota venenosa 4</string>
+          <bool name="Anchored">true</bool>
+          <bool name="CanCollide">false</bool>
+          <bool name="CanTouch">false</bool>
+          <bool name="CanQuery">false</bool>
+          <CoordinateFrame name="CFrame">
+            <X>-0.3</X>
+            <Y>4.45</Y>
+            <Z>-1.0</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <Vector3 name="Size">
+            <X>0.28</X>
+            <Y>0.48</Y>
+            <Z>0.28</Z>
+          </Vector3>
+          <Color3uint8 name="Color">(145, 255, 50)</Color3uint8>
+          <token name="Shape">0</token>
+          <token name="Material">272</token>
+          <float name="Transparency">0.08</float>
+          <float name="Reflectance">0.12</float>
+          <bool name="CastShadow">true</bool>
+        </Properties>
+      </Item>
+      <Item class="Script" referent="RBX33">
+        <Properties>
+          <string name="Name">Veneno_Animaciones_VFX</string>
+          <ProtectedString name="Source">-- FRUTA VENENO: idle 3D + aura toxica + particulas
+local model = script.Parent
+local RunService = game:GetService("RunService")
+local TweenService = game:GetService("TweenService")
+local core = model:WaitForChild("Cuerpo Veneno")
+local base = core.CFrame
+local t = 0
+
+local light = Instance.new("PointLight")
+light.Name = "Aura Toxica"
+light.Color = Color3.fromRGB(125, 255, 55)
+light.Brightness = 2.8
+light.Range = 16
+light.Shadows = true
+light.Parent = core
+
+local attachment = Instance.new("Attachment")
+attachment.Name = "Toxina"
+attachment.Parent = core
+
+local particles = Instance.new("ParticleEmitter")
+particles.Name = "Motas de veneno"
+particles.Texture = "rbxasset://textures/particles/sparkles_main.dds"
+particles.Color = ColorSequence.new({ColorSequenceKeypoint.new(0, Color3.fromRGB(180,255,65)), ColorSequenceKeypoint.new(1, Color3.fromRGB(150,55,220))})
+particles.LightEmission = 0.9
+particles.Rate = 22
+particles.Lifetime = NumberRange.new(0.7, 1.5)
+particles.Speed = NumberRange.new(0.6, 2.1)
+particles.SpreadAngle = Vector2.new(180,180)
+particles.Rotation = NumberRange.new(0,360)
+particles.RotSpeed = NumberRange.new(-100,100)
+particles.Size = NumberSequence.new({NumberSequenceKeypoint.new(0,0.18),NumberSequenceKeypoint.new(0.5,0.11),NumberSequenceKeypoint.new(1,0)})
+particles.Transparency = NumberSequence.new({NumberSequenceKeypoint.new(0,0.12),NumberSequenceKeypoint.new(1,1)})
+particles.Parent = attachment
+
+local glow = Instance.new("Highlight")
+glow.Name = "Resplandor"
+glow.FillColor = Color3.fromRGB(120,255,45)
+glow.OutlineColor = Color3.fromRGB(190,90,255)
+glow.FillTransparency = 0.78
+glow.OutlineTransparency = 0.15
+glow.DepthMode = Enum.HighlightDepthMode.AlwaysOnTop
+glow.Parent = model
+
+local parts = {}
+for _,v in ipairs(model:GetChildren()) do
+    if v:IsA("BasePart") then
+        parts[#parts+1] = {part=v, offset=base:ToObjectSpace(v.CFrame)}
+    end
+end
+
+RunService.Heartbeat:Connect(function(dt)
+    if not model.Parent then return end
+    t += dt
+    local bob = math.sin(t*1.7)*0.28
+    local spin = CFrame.Angles(0, t*0.42, 0)
+    local pivot = CFrame.new(base.Position + Vector3.new(0,bob,0)) * spin
+    for _,data in ipairs(parts) do
+        if data.part.Parent then data.part.CFrame = pivot * data.offset end
+    end
+    light.Brightness = 2.4 + (math.sin(t*3)+1)*0.7
+end)
+
+-- Pulso inicial de aura
+TweenService:Create(glow, TweenInfo.new(1.4,Enum.EasingStyle.Sine,Enum.EasingDirection.InOut,-1,true), {FillTransparency=0.58,OutlineTransparency=0.02}):Play()
+</ProtectedString>
+        </Properties>
+      </Item>
+    </Item>
+  </Item>
+</roblox>
